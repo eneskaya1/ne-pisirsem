@@ -60,8 +60,9 @@ Short entries, newest at the bottom.
     muhallebi. Picking "Tatlı" or any meal type removes the penalty.
 21. **No web target.** Expo Go on iOS/Android is the MVP target. `expo-sqlite`'s storage needs extra setup on web
     (WASM and special HTTP headers), so `npm run web` is not supported and not tested.
-22. **No Maestro/Detox flows yet.** They need a device or emulator in CI. The critical flows (suggest → recipe → cook,
-    pantry ranking, menu → shopping list, language switch) are covered by router-level integration tests with
-    `expo-router/testing-library`, which render the real screens and navigation.
+22. **E2E with Maestro, against Expo Go.** Four flows in `.maestro/` (suggestion to cooking mode, pantry
+    matching, menu to shopping list, TR/EN switch) drive the real app on an Android emulator. All four passed on an
+    Android 14 emulator (Maestro 2.13.0, about 6 minutes). They are not in CI yet because that needs an emulator
+    runner. Jest router-level tests still cover the same flows on every `npm run check`.
 23. **Every recipe is `draft`.** Recipes were written from well-known traditional versions, not tested in a kitchen.
     The app shows a small "Taslak tarif" note on each one until someone reviews it.
