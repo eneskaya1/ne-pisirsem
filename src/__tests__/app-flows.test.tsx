@@ -14,6 +14,7 @@ beforeEach(async () => {
     favorites: [],
     history: [],
     pantry: [],
+    shopping: [],
   });
   useSessionStore.setState({ rejected: {}, seed: 1 });
   await act(() => i18n.changeLanguage('tr'));
@@ -164,5 +165,92 @@ describe('favorites and history', () => {
     // The engine tests cover many random seeds; here we check the wiring end to end.
     await renderRouter(APP, { initialUrl: '/suggest' });
     expect(screen.getByTestId('suggestion-name').props.children).not.toBe('Mercimek Çorbası');
+  });
+});
+
+describe('Sofra kur', () => {
+  it('builds a five-course menu, swaps a course and adds it all to the shopping list', async () => {
+    await renderRouter(APP, { initialUrl: '/menu' });
+    for (const c of ['corba', 'ana-yemek', 'pilav-makarna', 'meze-salata', 'tatli'])
+      expect(screen.getByTestId(`course-${c}`)).toBeTruthy();
+    const soupId = () =>
+      screen.getAllByTestId(/^menu-corba-/)[0]!.props.testID.replace('menu-corba-', '') as string;
+    const before = soupId();
+    await fireEvent.press(screen.getByTestId('swap-corba'));
+    expect(soupId()).not.toBe(before);
+
+    await fireEvent.press(screen.getByTestId('menu-add-all'));
+    const list = useUserStore.getState().shopping;
+    expect(list.length).toBeGreaterThan(5);
+    const keys = list.map((i) => `${i.ingredientId}|${i.unit}`);
+    expect(new Set(keys).size).toBe(keys.length); // duplicates were merged
+  });
+});
+
+describe('shopping list', () => {
+  it('adds only missing ingredients from a recipe and lets you check items off', async () => {
+    useUserStore.setState({ pantry: ['kirmizi-mercimek'] });
+    await renderRouter(APP, { initialUrl: '/recipe/mercimek-corbasi' });
+    await fireEvent.press(screen.getByTestId('add-to-list'));
+    const ids = useUserStore.getState().shopping.map((i) => i.ingredientId);
+    expect(ids).toEqual(['sogan', 'havuc', 'un', 'tereyagi', 'limon']);
+    expect(ids).not.toContain('kirmizi-mercimek'); // already have it
+    expect(ids).not.toContain('tuz'); // staple
+    expect(ids).not.toContain('patates'); // optional
+  });
+
+  it('checks off and removes bought items', async () => {
+    useUserStore.getState().addToShopping([
+      { ingredientId: 'sogan', amount: 1, unit: 'adet', recipeId: 'menemen' },
+      { ingredientId: 'sogan', amount: 2, unit: 'adet', recipeId: 'karniyarik' },
+      { ingredientId: 'yumurta', amount: 4, unit: 'adet', recipeId: 'menemen' },
+    ]);
+    await renderRouter(APP, { initialUrl: '/shopping' });
+    expect(screen.getByText('2 ürün alınacak')).toBeTruthy();
+    expect(screen.getByText(/Menemen, Karnıyarık/)).toBeTruthy();
+    await fireEvent.press(screen.getByTestId('shop-sogan'));
+    expect(screen.getByText('1 ürün alınacak')).toBeTruthy();
+    await fireEvent.press(screen.getByTestId('remove-checked'));
+    expect(useUserStore.getState().shopping.map((i) => i.ingredientId)).toEqual(['yumurta']);
+  });
+
+  it('shows an empty state', async () => {
+    await renderRouter(APP, { initialUrl: '/shopping' });
+    expect(screen.getByTestId('shopping-empty')).toBeTruthy();
+  });
+});
+
+describe('cooking mode', () => {
+  afterEach(() => {
+    jest.useRealTimers();
+  });
+
+  it('walks through steps, runs a timer and records the dish when finished', async () => {
+    jest.useFakeTimers({ now: new Date('2026-07-01T12:00:00Z') });
+    await renderRouter(APP, { initialUrl: '/cook/tavuk-sote' });
+    expect(screen.getByTestId('cook-progress').props.children[0]).toBe('Adım 1 / 4');
+    expect(screen.getByTestId('timer-clock').props.children).toBe('06:00');
+
+    await fireEvent.press(screen.getByTestId('timer-start'));
+    await act(async () => {
+      jest.advanceTimersByTime(61_000);
+    });
+    expect(screen.getByTestId('timer-clock').props.children).toBe('04:59');
+    await fireEvent.press(screen.getByTestId('timer-toggle')); // pause
+    await act(async () => {
+      jest.advanceTimersByTime(30_000);
+    });
+    expect(screen.getByTestId('timer-clock').props.children).toBe('04:59');
+    await fireEvent.press(screen.getByTestId('timer-toggle')); // resume
+    await act(async () => {
+      jest.advanceTimersByTime(300_000);
+    });
+    expect(screen.getByTestId('timer-done')).toBeTruthy();
+
+    for (let i = 0; i < 3; i++) await fireEvent.press(screen.getByTestId('cook-next'));
+    expect(screen.getByTestId('cook-progress').props.children[0]).toBe('Adım 4 / 4');
+    await fireEvent.press(screen.getByTestId('cook-next')); // finish
+    await fireEvent.press(screen.getByTestId('star-4'));
+    expect(useUserStore.getState().history[0]).toMatchObject({ recipeId: 'tavuk-sote', rating: 4 });
   });
 });

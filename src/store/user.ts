@@ -2,7 +2,8 @@ import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 
 import type { Lang } from '@/i18n';
-import { EMPTY_FILTERS, type CookedEntry, type Filters } from '@/types';
+import { addToShoppingList, type ShoppingInput } from '@/engine/shopping';
+import { EMPTY_FILTERS, type CookedEntry, type Filters, type ShoppingItem } from '@/types';
 
 import { kvStorage } from './storage';
 
@@ -12,6 +13,7 @@ export interface UserState {
   favorites: string[];
   history: CookedEntry[];
   pantry: string[];
+  shopping: ShoppingItem[];
 
   setLanguage: (lang: Lang) => void;
   setFilters: (filters: Filters) => void;
@@ -21,7 +23,14 @@ export interface UserState {
   removeHistoryEntry: (at: number) => void;
   togglePantry: (ingredientId: string) => void;
   clearPantry: () => void;
+  addToShopping: (inputs: ShoppingInput[]) => void;
+  toggleShoppingItem: (id: string) => void;
+  removeCheckedShopping: () => void;
+  clearShopping: () => void;
 }
+
+let idCounter = 0;
+const newId = () => `${Date.now().toString(36)}-${(idCounter++).toString(36)}`;
 
 export const useUserStore = create<UserState>()(
   persist(
@@ -31,6 +40,7 @@ export const useUserStore = create<UserState>()(
       favorites: [],
       history: [],
       pantry: [],
+      shopping: [],
 
       setLanguage: (language) => set({ language }),
       setFilters: (filters) => set({ filters }),
@@ -50,6 +60,14 @@ export const useUserStore = create<UserState>()(
           pantry: s.pantry.includes(id) ? s.pantry.filter((p) => p !== id) : [...s.pantry, id],
         })),
       clearPantry: () => set({ pantry: [] }),
+      addToShopping: (inputs) =>
+        set((s) => ({ shopping: addToShoppingList(s.shopping, inputs, newId) })),
+      toggleShoppingItem: (id) =>
+        set((s) => ({
+          shopping: s.shopping.map((i) => (i.id === id ? { ...i, checked: !i.checked } : i)),
+        })),
+      removeCheckedShopping: () => set((s) => ({ shopping: s.shopping.filter((i) => !i.checked) })),
+      clearShopping: () => set({ shopping: [] }),
     }),
     {
       name: 'ne-pisirsem/user',

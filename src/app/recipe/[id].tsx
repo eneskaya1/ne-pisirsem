@@ -8,6 +8,7 @@ import { INGREDIENTS_BY_ID, RECIPES_BY_ID } from '@data/index';
 import { RatingModal } from '@/components/RatingModal';
 import { RecipeCard, RecipeThumb } from '@/components/RecipeCard';
 import { Button, Card, EmptyState, Screen, SectionTitle } from '@/components/ui';
+import { recipeToShopping } from '@/engine/shopping';
 import { metricHint, scaleAmount } from '@/engine/units';
 import { useLang } from '@/hooks/useLang';
 import { formatQuantity, ingredientName, recipeDescription } from '@/i18n/format';
@@ -22,6 +23,8 @@ export default function RecipeScreen() {
   const isFav = useUserStore((s) => s.favorites.includes(id ?? ''));
   const toggleFavorite = useUserStore((s) => s.toggleFavorite);
   const markCooked = useUserStore((s) => s.markCooked);
+  const pantry = useUserStore((s) => s.pantry);
+  const addToShopping = useUserStore((s) => s.addToShopping);
   const [servings, setServings] = useState(recipe?.servings ?? 4);
   const [rating, setRating] = useState(false);
   const [toast, setToast] = useState<string | null>(null);
@@ -164,6 +167,22 @@ export default function RecipeScreen() {
             </View>
           );
         })}
+        <Button
+          variant="secondary"
+          icon="🛒"
+          label={t('recipe.addToList')}
+          onPress={() => {
+            // Only what the user doesn't already have (per "Dolapta ne var?").
+            const have = new Set(pantry);
+            const only = new Set(
+              recipe.ingredients.map((ri) => ri.ingredientId).filter((ingId) => !have.has(ingId)),
+            );
+            const inputs = recipeToShopping(recipe, INGREDIENTS_BY_ID, { servings, only });
+            addToShopping(inputs);
+            setToast(t('recipe.addedToList', { count: inputs.length }));
+          }}
+          testID="add-to-list"
+        />
       </Card>
 
       <Card>

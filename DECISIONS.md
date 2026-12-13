@@ -17,9 +17,10 @@ Short entries, newest at the bottom.
    Conversion to base units (1 su bardağı = 200 ml, 1 yemek kaşığı = 15 ml, 1 tatlı kaşığı = 10 ml, 1 çay kaşığı = 5 ml)
    is used for display ("≈ 200 ml") and for merging shopping-list lines. Count-like units only merge with the same unit.
 7. **Validator runs with `tsx`**, so it reuses the same TypeScript types and unit table as the app.
-8. **Menu balance rule.** Weight points light=1, medium=2, heavy=3. At most one heavy course per menu; the
-   ana yemek's weight decides how heavy the other courses may be. No two courses may share a "main ingredient"
-   (the first non-staple protein or vegetable listed in `mainIngredient`, falling back to the first non-staple ingredient).
+8. **Menu balance rule.** Weight points light=1, medium=2, heavy=3. A menu may have at most one heavy course and at most
+   9 points in total (e.g. heavy main + medium pilaf + three light courses = 8). No two courses may share a
+   `mainIngredient`, an explicit field on each recipe. The builder is greedy (main course first) but only accepts a dish
+   if the remaining courses can still be filled with light dishes, so it does not paint itself into a corner.
 9. **"Not this one" penalty is session-only** (kept in memory, not persisted), as the brief says.
 10. **Recency.** A dish cooked within the last 7 days is removed outright if any other dish passes the filters;
     if nothing else remains, it is allowed back with a heavy score penalty. This meets "never twice within 7 days when
@@ -38,3 +39,11 @@ Short entries, newest at the bottom.
     Both skip the dish currently on screen, so the user always sees a change.
 16. **Touch targets are 48 pt** (meets both Apple's 44 pt and Android's 48 dp). Text uses system font scaling;
     containers use `minHeight`, never fixed heights.
+17. **Menus only honour the diet filter.** Time, region, difficulty and meal-type filters describe a single dish; applying them
+    to five different courses mostly produces empty menus. Vegetarian/vegan is a hard requirement for the whole table, so it applies.
+18. **Shopping list merging.** Lines merge when the ingredient is the same and the units are compatible (same unit, or
+    both weight / both volume, converted via the unit table). Checked-off lines are never merged into, so buying more of
+    something you already ticked shows up as a new line. "Add to list" on a recipe skips pantry staples, optional
+    ingredients and anything selected in "Dolapta ne var?".
+19. **Timers** store an end timestamp instead of counting down, so they stay correct if the app is backgrounded. The phone
+    vibrates when a timer ends while the app is open. Background notifications need `expo-notifications` and are left for later.
