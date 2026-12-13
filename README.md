@@ -13,7 +13,8 @@ npm start          # scan the QR code: Camera app on iOS, Expo Go on Android
 ```
 
 Phone and computer must be on the same network. If they can't see each other, use `npx expo start --tunnel`.
-An Android emulator works too (`npm run android`). The web target is not supported (see DECISIONS.md #20).
+An Android emulator works too (`npm run android`). On Windows, double-click **`start-emulator.bat`**: it boots the
+`nepisirsem_api34` emulator (or reuses a running one), waits for Android, then starts Expo and opens the app. The web target is not supported (see DECISIONS.md #20).
 
 ## What's inside
 
