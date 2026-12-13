@@ -49,6 +49,16 @@ it('creates the Android channel before asking', async () => {
   );
 });
 
+it('still asks for permission when the channel cannot be created (seen in Expo Go)', async () => {
+  const original = Platform.OS;
+  Object.defineProperty(Platform, 'OS', { value: 'android', configurable: true });
+  n.setNotificationChannelAsync.mockRejectedValueOnce(new Error('NullPointerException'));
+  n.getPermissionsAsync.mockResolvedValue({ granted: false, canAskAgain: true } as never);
+  await expect(ensureTimerAlerts('Timers')).resolves.toBe(true);
+  Object.defineProperty(Platform, 'OS', { value: original, configurable: true });
+  expect(n.requestPermissionsAsync).toHaveBeenCalled();
+});
+
 it('asks for permission when not yet granted', async () => {
   n.getPermissionsAsync.mockResolvedValue({ granted: false, canAskAgain: true } as never);
   await expect(ensureTimerAlerts('Timers')).resolves.toBe(true);

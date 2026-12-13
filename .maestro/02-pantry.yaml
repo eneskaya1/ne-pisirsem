@@ -1,0 +1,32 @@
+# "Dolapta ne var?": pick ingredients by search, see a ranked dish.
+appId: host.exp.exponent
+name: Pantry matching
+tags: [smoke]
+---
+- runFlow: _open-app.yaml
+- tapOn:
+    id: tile-pantry
+- assertVisible:
+    id: pantry-screen
+- tapOn:
+    id: pantry-search
+- inputText: yumurta
+- tapOn:
+    id: ing-yumurta
+- eraseText
+- inputText: domates
+- tapOn:
+    id: ing-domates
+- eraseText
+- inputText: sivri biber
+- tapOn:
+    id: ing-sivri-biber
+- hideKeyboard
+- scrollUntilVisible:
+    element:
+      id: pantry-result-menemen
+- tapOn:
+    id: pantry-result-menemen
+- assertVisible:
+    id: recipe-screen
+- assertVisible: Menemen

@@ -17,6 +17,11 @@ import { Platform } from 'react-native';
  */
 
 const CHANNEL_ID = 'cooking-timers';
+
+/** Failures are non-fatal (timers still work in the app), but say why in development. */
+function warn(step: string, error: unknown): void {
+  if (__DEV__) console.warn(`[timerAlerts] ${step} failed:`, error);
+}
 let setup: Promise<boolean> | null = null;
 
 async function doSetup(channelName: string): Promise<boolean> {
@@ -29,13 +34,17 @@ async function doSetup(channelName: string): Promise<boolean> {
     }),
   });
   if (Platform.OS === 'android') {
-    // Android 13+ only shows the permission prompt once a channel exists.
-    await setNotificationChannelAsync(CHANNEL_ID, {
-      name: channelName,
-      importance: AndroidImportance.HIGH,
-      vibrationPattern: [0, 600, 300, 600],
-      sound: 'default',
-    });
+    // Android 13+ only shows the permission prompt once a channel exists. The channel uses the
+    // system sound by default; `sound: 'default'` is not a valid value here (it crashes natively).
+    try {
+      await setNotificationChannelAsync(CHANNEL_ID, {
+        name: channelName,
+        importance: AndroidImportance.HIGH,
+      });
+    } catch (e) {
+      // Not fatal: Android falls back to its "Miscellaneous" channel.
+      warn('channel', e);
+    }
   }
   const current = await getPermissionsAsync();
   if (current.granted) return true;
@@ -46,7 +55,10 @@ async function doSetup(channelName: string): Promise<boolean> {
 
 /** Sets up the handler/channel and asks for permission once per app run. Never throws. */
 export function ensureTimerAlerts(channelName: string): Promise<boolean> {
-  setup ??= doSetup(channelName).catch(() => false);
+  setup ??= doSetup(channelName).catch((e: unknown) => {
+    warn('setup', e);
+    return false;
+  });
   return setup;
 }
 
@@ -66,7 +78,8 @@ export async function scheduleTimerAlert(
         channelId: CHANNEL_ID,
       },
     });
-  } catch {
+  } catch (e) {
+    warn('schedule', e);
     return null;
   }
 }

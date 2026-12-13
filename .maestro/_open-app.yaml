@@ -1,0 +1,10 @@
+# Opens the app in Expo Go from the local dev server (see .maestro/README.md).
+appId: host.exp.exponent
+---
+- launchApp:
+    appId: host.exp.exponent
+- openLink: ${EXPO_URL || 'exp://127.0.0.1:8081'}
+- extendedWaitUntil:
+    visible:
+      id: home-screen
+    timeout: 120000

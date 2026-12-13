@@ -15,6 +15,11 @@ export const SUGGESTION_WEIGHTS = {
   recencyPenalty: 6,
   /** Subtracted for every "Not this one" tap in this session. */
   notThisOnePenalty: 3,
+  /**
+   * Subtracted from side dishes and desserts (salads, pilafs, sweets) when no meal type is
+   * filtered, so "What should I cook today?" leads with a meal. They stay one quick chip away.
+   */
+  sideDishPenalty: 2,
   /** Upper bound of the random term, drawn uniformly from [0, randomness). */
   randomness: 1,
   /** Window for the recency rule, in days. */

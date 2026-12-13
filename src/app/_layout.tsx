@@ -8,6 +8,9 @@ import { deviceLanguage } from '@/i18n'; // importing also initialises i18next
 import { useUserStore } from '@/store/user';
 import { colors } from '@/theme';
 
+/** Deep links (e.g. a timer notification or a shared recipe) keep Home underneath, so Back works. */
+export const unstable_settings = { anchor: 'index' };
+
 export default function RootLayout() {
   const { t, i18n } = useTranslation();
   const language = useUserStore((s) => s.language);

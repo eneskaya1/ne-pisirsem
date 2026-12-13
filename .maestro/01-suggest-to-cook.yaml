@@ -1,0 +1,37 @@
+# Critical path: one tap to a suggestion, open the recipe, scale it, cook it.
+appId: host.exp.exponent
+name: Suggest → recipe → cooking mode
+tags: [smoke]
+---
+- runFlow: _open-app.yaml
+- tapOn:
+    id: suggest-button
+- assertVisible:
+    id: suggestion-name
+- assertVisible:
+    id: suggestion-reason
+- tapOn:
+    id: not-this
+- assertVisible:
+    id: suggestion-name
+- tapOn:
+    id: go-to-recipe
+- assertVisible:
+    id: recipe-screen
+- tapOn:
+    id: servings-inc
+- scrollUntilVisible:
+    element:
+      id: start-cooking
+- tapOn:
+    id: start-cooking
+- assertVisible:
+    id: cook-screen
+- tapOn:
+    id: cook-next
+- assertVisible:
+    id: cook-step-text
+- tapOn:
+    id: cook-exit
+- assertVisible:
+    id: recipe-screen

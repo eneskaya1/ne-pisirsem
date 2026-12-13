@@ -1,0 +1,13 @@
+# TR ↔ EN switch; dish names stay Turkish.
+appId: host.exp.exponent
+name: Language switch
+tags: [smoke]
+---
+- runFlow: _open-app.yaml
+- assertVisible: Bugün ne pişirsem?
+- tapOn:
+    id: language-toggle
+- assertVisible: What should I cook today?
+- tapOn:
+    id: language-toggle
+- assertVisible: Bugün ne pişirsem?

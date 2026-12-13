@@ -1,3 +1,5 @@
+import { RECIPES } from '@data/index';
+
 import { SUGGESTION_WEIGHTS } from '@/config/suggestion';
 import { EMPTY_FILTERS, type CookedEntry } from '@/types';
 
@@ -233,6 +235,31 @@ describe('seededRandom', () => {
       expect(x).toBe(b());
       expect(x).toBeGreaterThanOrEqual(0);
       expect(x).toBeLessThan(1);
+    }
+  });
+});
+
+describe('side dishes when no meal type is chosen', () => {
+  const main = makeRecipe({ id: 'main', season: ['kis'] });
+  const dessert = makeRecipe({ id: 'dessert', mealType: ['tatli'], season: ['kis'] });
+  const both = makeRecipe({ id: 'both', mealType: ['meze-salata', 'ana-yemek'], season: ['kis'] });
+
+  it('ranks a dessert below a meal when unfiltered', () => {
+    const d = scoreRecipe(dessert, ctx());
+    expect(scoreRecipe(main, ctx()).score - d.score).toBe(SUGGESTION_WEIGHTS.sideDishPenalty);
+    expect(scoreRecipe(both, ctx()).score).toBe(scoreRecipe(main, ctx()).score);
+  });
+
+  it('does not penalise sides once the user picks a meal type', () => {
+    const filtered = ctx({ filters: { ...EMPTY_FILTERS, mealTypes: ['tatli'] } });
+    expect(scoreRecipe(dessert, filtered).score).toBe(scoreRecipe(main, filtered).score);
+  });
+
+  it('leads with a meal on real data for every seed', () => {
+    const sides = new Set(['tatli', 'meze-salata', 'pilav-makarna']);
+    for (let seed = 0; seed < 50; seed++) {
+      const [top] = suggest(RECIPES, ctx({ random: seededRandom(seed), ingredients: new Map() }));
+      expect(top!.recipe.mealType.every((m) => sides.has(m))).toBe(false);
     }
   });
 });

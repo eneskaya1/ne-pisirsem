@@ -1,5 +1,5 @@
 import { SUGGESTION_WEIGHTS, type SuggestionWeights } from '@/config/suggestion';
-import type { CookedEntry, Filters, Ingredient, Recipe, Season } from '@/types';
+import type { CookedEntry, Filters, Ingredient, MealType, Recipe, Season } from '@/types';
 
 import { applyFilters, totalMinutes } from './filters';
 import { matchPantry, type PantryMatch } from './pantry';
@@ -66,6 +66,15 @@ export function isRecentlyCooked(
   return d !== null && d < days;
 }
 
+/** Meal types that make a meal on their own; everything else is a side or a dessert. */
+const MEAL_COURSES: ReadonlySet<MealType> = new Set<MealType>([
+  'kahvalti',
+  'corba',
+  'ana-yemek',
+  'zeytinyagli',
+  'hamur-isi',
+]);
+
 /** Score one recipe. Pure apart from `ctx.random`. */
 export function scoreRecipe(recipe: Recipe, ctx: SuggestContext): Suggestion {
   const w = ctx.weights ?? SUGGESTION_WEIGHTS;
@@ -104,6 +113,10 @@ export function scoreRecipe(recipe: Recipe, ctx: SuggestContext): Suggestion {
   if (days !== null && days < w.recencyDays) {
     score -= w.recencyPenalty;
     reasons.push({ code: 'recentlyCooked', daysAgo: Math.floor(days) });
+  }
+
+  if (ctx.filters.mealTypes.length === 0 && !recipe.mealType.some((m) => MEAL_COURSES.has(m))) {
+    score -= w.sideDishPenalty;
   }
 
   score -= (ctx.rejected[recipe.id] ?? 0) * w.notThisOnePenalty;

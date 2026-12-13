@@ -51,10 +51,17 @@ Short entries, newest at the bottom.
     and leaving cook mode cancel it. In the foreground the system banner is suppressed so the alert doesn't appear twice.
     Permission is asked the first time a timer starts, not at launch. If it's refused, timers still work in the app.
     Local notifications work in Expo Go; push notifications are not used.
-20. **No web target.** Expo Go on iOS/Android is the MVP target. `expo-sqlite`'s storage needs extra setup on web
+    Verified on an Android 14 emulator: the alert arrives with the app in the background. Android schedules it as an
+    _inexact_ alarm, so it can be up to ~2 minutes late. A standalone build could request `SCHEDULE_EXACT_ALARM`; not
+    done yet. Creating the named notification channel fails inside Expo Go (native NullPointerException, even with
+    a minimal config). That failure is caught: permission is still requested and Android uses its default channel.
+20. **Unfiltered suggestions lead with a meal.** With no meal type chosen, dishes that are only a side or dessert
+    (salad/meze, pilaf/pasta, tatlı) get `sideDishPenalty` (2). Found on the emulator: the first suggestion was
+    muhallebi. Picking "Tatlı" or any meal type removes the penalty.
+21. **No web target.** Expo Go on iOS/Android is the MVP target. `expo-sqlite`'s storage needs extra setup on web
     (WASM and special HTTP headers), so `npm run web` is not supported and not tested.
-21. **No Maestro/Detox flows yet.** They need a device or emulator in CI. The critical flows (suggest → recipe → cook,
+22. **No Maestro/Detox flows yet.** They need a device or emulator in CI. The critical flows (suggest → recipe → cook,
     pantry ranking, menu → shopping list, language switch) are covered by router-level integration tests with
     `expo-router/testing-library`, which render the real screens and navigation.
-22. **Every recipe is `draft`.** Recipes were written from well-known traditional versions, not tested in a kitchen.
+23. **Every recipe is `draft`.** Recipes were written from well-known traditional versions, not tested in a kitchen.
     The app shows a small "Taslak tarif" note on each one until someone reviews it.

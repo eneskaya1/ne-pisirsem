@@ -1,0 +1,24 @@
+# "Sofra kur": build a menu, send it to the shopping list, tick an item.
+appId: host.exp.exponent
+name: Menu → shopping list
+tags: [smoke]
+---
+- runFlow: _open-app.yaml
+- tapOn:
+    id: tile-menu
+- assertVisible:
+    id: menu-screen
+- scrollUntilVisible:
+    element:
+      id: menu-add-all
+- tapOn:
+    id: menu-add-all
+- back
+- scrollUntilVisible:
+    element:
+      text: Alışveriş listesi
+- tapOn: Alışveriş listesi
+- assertVisible:
+    id: shopping-screen
+- assertNotVisible:
+    id: shopping-empty
