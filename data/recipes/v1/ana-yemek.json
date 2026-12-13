@@ -15,22 +15,76 @@
       "prepMin": 20,
       "cookMin": 45,
       "servings": 4,
-      "diet": { "vegetarian": false, "vegan": false, "glutenFree": true },
+      "diet": {
+        "vegetarian": false,
+        "vegan": false,
+        "glutenFree": true
+      },
       "meatType": "kiyma",
       "mainIngredient": "patlican",
       "ingredients": [
-        { "ingredientId": "patlican", "amount": 6, "unit": "adet", "note": "kemer patlıcan" },
-        { "ingredientId": "kiyma", "amount": 300, "unit": "gr" },
-        { "ingredientId": "sogan", "amount": 1, "unit": "adet" },
-        { "ingredientId": "sarimsak", "amount": 2, "unit": "diş" },
-        { "ingredientId": "domates", "amount": 2, "unit": "adet" },
-        { "ingredientId": "sivri-biber", "amount": 4, "unit": "adet" },
-        { "ingredientId": "domates-salcasi", "amount": 1, "unit": "yemek kaşığı" },
-        { "ingredientId": "maydanoz", "amount": 0.5, "unit": "demet" },
-        { "ingredientId": "sivi-yag", "amount": 1, "unit": "su bardağı", "note": "kızartmak için" },
-        { "ingredientId": "su", "amount": 1, "unit": "su bardağı" },
-        { "ingredientId": "tuz", "amount": 1, "unit": "çay kaşığı" },
-        { "ingredientId": "karabiber", "amount": 0.5, "unit": "çay kaşığı" }
+        {
+          "ingredientId": "patlican",
+          "amount": 6,
+          "unit": "adet",
+          "note": "kemer patlıcan"
+        },
+        {
+          "ingredientId": "kiyma",
+          "amount": 300,
+          "unit": "gr"
+        },
+        {
+          "ingredientId": "sogan",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "sarimsak",
+          "amount": 2,
+          "unit": "diş"
+        },
+        {
+          "ingredientId": "domates",
+          "amount": 2,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "sivri-biber",
+          "amount": 4,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "domates-salcasi",
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "maydanoz",
+          "amount": 0.5,
+          "unit": "demet"
+        },
+        {
+          "ingredientId": "sivi-yag",
+          "amount": 1,
+          "unit": "su bardağı",
+          "note": "kızartmak için"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 1,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "karabiber",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        }
       ],
       "steps": [
         {
@@ -98,7 +152,11 @@
       "prepMin": 15,
       "cookMin": 90,
       "servings": 5,
-      "diet": { "vegetarian": false, "vegan": false, "glutenFree": true },
+      "diet": {
+        "vegetarian": false,
+        "vegan": false,
+        "glutenFree": true
+      },
       "meatType": "dana",
       "mainIngredient": "kuru-fasulye",
       "ingredients": [
@@ -108,14 +166,47 @@
           "unit": "su bardağı",
           "note": "bir gece önceden ıslatılmış"
         },
-        { "ingredientId": "dana-kusbasi", "amount": 250, "unit": "gr" },
-        { "ingredientId": "sogan", "amount": 1, "unit": "adet" },
-        { "ingredientId": "domates-salcasi", "amount": 1, "unit": "yemek kaşığı" },
-        { "ingredientId": "biber-salcasi", "amount": 1, "unit": "yemek kaşığı" },
-        { "ingredientId": "sivi-yag", "amount": 3, "unit": "yemek kaşığı" },
-        { "ingredientId": "su", "amount": 5, "unit": "su bardağı", "note": "sıcak" },
-        { "ingredientId": "pul-biber", "amount": 1, "unit": "çay kaşığı" },
-        { "ingredientId": "tuz", "amount": 1, "unit": "tatlı kaşığı" }
+        {
+          "ingredientId": "dana-kusbasi",
+          "amount": 250,
+          "unit": "gr"
+        },
+        {
+          "ingredientId": "sogan",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "domates-salcasi",
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "biber-salcasi",
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "sivi-yag",
+          "amount": 3,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 5,
+          "unit": "su bardağı",
+          "note": "sıcak"
+        },
+        {
+          "ingredientId": "pul-biber",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        }
       ],
       "steps": [
         {
@@ -178,24 +269,87 @@
       "prepMin": 30,
       "cookMin": 80,
       "servings": 4,
-      "diet": { "vegetarian": false, "vegan": false, "glutenFree": false },
+      "diet": {
+        "vegetarian": false,
+        "vegan": false,
+        "glutenFree": false
+      },
       "meatType": "kuzu",
       "mainIngredient": "kuzu-kusbasi",
       "ingredients": [
-        { "ingredientId": "kuzu-kusbasi", "amount": 500, "unit": "gr" },
-        { "ingredientId": "sogan", "amount": 1, "unit": "adet" },
-        { "ingredientId": "domates", "amount": 2, "unit": "adet" },
-        { "ingredientId": "domates-salcasi", "amount": 1, "unit": "yemek kaşığı" },
-        { "ingredientId": "sivri-biber", "amount": 2, "unit": "adet" },
-        { "ingredientId": "patlican", "amount": 5, "unit": "adet", "note": "közlük" },
-        { "ingredientId": "tereyagi", "amount": 3, "unit": "yemek kaşığı" },
-        { "ingredientId": "un", "amount": 2, "unit": "yemek kaşığı" },
-        { "ingredientId": "sut", "amount": 1.5, "unit": "su bardağı" },
-        { "ingredientId": "kasar-peyniri", "amount": 80, "unit": "gr", "note": "rendelenmiş" },
-        { "ingredientId": "sivi-yag", "amount": 2, "unit": "yemek kaşığı" },
-        { "ingredientId": "su", "amount": 2, "unit": "su bardağı", "note": "sıcak" },
-        { "ingredientId": "tuz", "amount": 1, "unit": "çay kaşığı" },
-        { "ingredientId": "karabiber", "amount": 0.5, "unit": "çay kaşığı" }
+        {
+          "ingredientId": "kuzu-kusbasi",
+          "amount": 500,
+          "unit": "gr"
+        },
+        {
+          "ingredientId": "sogan",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "domates",
+          "amount": 2,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "domates-salcasi",
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "sivri-biber",
+          "amount": 2,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "patlican",
+          "amount": 5,
+          "unit": "adet",
+          "note": "közlük"
+        },
+        {
+          "ingredientId": "tereyagi",
+          "amount": 3,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "un",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "sut",
+          "amount": 1.5,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "kasar-peyniri",
+          "amount": 80,
+          "unit": "gr",
+          "note": "rendelenmiş"
+        },
+        {
+          "ingredientId": "sivi-yag",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 2,
+          "unit": "su bardağı",
+          "note": "sıcak"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "karabiber",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        }
       ],
       "steps": [
         {
@@ -267,29 +421,87 @@
       "prepMin": 25,
       "cookMin": 40,
       "servings": 4,
-      "diet": { "vegetarian": false, "vegan": false, "glutenFree": false },
+      "diet": {
+        "vegetarian": false,
+        "vegan": false,
+        "glutenFree": false
+      },
       "meatType": "kiyma",
       "mainIngredient": "kiyma",
       "ingredients": [
-        { "ingredientId": "kiyma", "amount": 500, "unit": "gr" },
-        { "ingredientId": "bayat-ekmek", "amount": 2, "unit": "dilim" },
-        { "ingredientId": "sogan", "amount": 1, "unit": "adet", "note": "rendelenmiş" },
-        { "ingredientId": "sarimsak", "amount": 2, "unit": "diş" },
-        { "ingredientId": "yumurta", "amount": 1, "unit": "adet" },
-        { "ingredientId": "kimyon", "amount": 1, "unit": "çay kaşığı" },
-        { "ingredientId": "patates", "amount": 3, "unit": "adet" },
-        { "ingredientId": "sivri-biber", "amount": 4, "unit": "adet" },
-        { "ingredientId": "domates", "amount": 2, "unit": "adet" },
-        { "ingredientId": "domates-salcasi", "amount": 1, "unit": "yemek kaşığı" },
+        {
+          "ingredientId": "kiyma",
+          "amount": 500,
+          "unit": "gr"
+        },
+        {
+          "ingredientId": "bayat-ekmek",
+          "amount": 2,
+          "unit": "dilim"
+        },
+        {
+          "ingredientId": "sogan",
+          "amount": 1,
+          "unit": "adet",
+          "note": "rendelenmiş"
+        },
+        {
+          "ingredientId": "sarimsak",
+          "amount": 2,
+          "unit": "diş"
+        },
+        {
+          "ingredientId": "yumurta",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "kimyon",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "patates",
+          "amount": 3,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "sivri-biber",
+          "amount": 4,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "domates",
+          "amount": 2,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "domates-salcasi",
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
         {
           "ingredientId": "sivi-yag",
           "amount": 0.5,
           "unit": "su bardağı",
           "note": "kızartmak için"
         },
-        { "ingredientId": "su", "amount": 1.5, "unit": "su bardağı", "note": "sıcak" },
-        { "ingredientId": "tuz", "amount": 1, "unit": "tatlı kaşığı" },
-        { "ingredientId": "karabiber", "amount": 0.5, "unit": "çay kaşığı" }
+        {
+          "ingredientId": "su",
+          "amount": 1.5,
+          "unit": "su bardağı",
+          "note": "sıcak"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        {
+          "ingredientId": "karabiber",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        }
       ],
       "steps": [
         {
@@ -344,21 +556,70 @@
       "prepMin": 10,
       "cookMin": 20,
       "servings": 4,
-      "diet": { "vegetarian": false, "vegan": false, "glutenFree": true },
+      "diet": {
+        "vegetarian": false,
+        "vegan": false,
+        "glutenFree": true
+      },
       "meatType": "tavuk",
       "mainIngredient": "tavuk-gogsu",
       "ingredients": [
-        { "ingredientId": "tavuk-gogsu", "amount": 600, "unit": "gr", "note": "kuşbaşı doğranmış" },
-        { "ingredientId": "sogan", "amount": 1, "unit": "adet" },
-        { "ingredientId": "sivri-biber", "amount": 3, "unit": "adet" },
-        { "ingredientId": "kapya-biber", "amount": 1, "unit": "adet" },
-        { "ingredientId": "domates", "amount": 2, "unit": "adet" },
-        { "ingredientId": "domates-salcasi", "amount": 1, "unit": "tatlı kaşığı" },
-        { "ingredientId": "sarimsak", "amount": 2, "unit": "diş" },
-        { "ingredientId": "sivi-yag", "amount": 3, "unit": "yemek kaşığı" },
-        { "ingredientId": "kekik", "amount": 1, "unit": "çay kaşığı" },
-        { "ingredientId": "tuz", "amount": 1, "unit": "çay kaşığı" },
-        { "ingredientId": "karabiber", "amount": 0.5, "unit": "çay kaşığı" }
+        {
+          "ingredientId": "tavuk-gogsu",
+          "amount": 600,
+          "unit": "gr",
+          "note": "kuşbaşı doğranmış"
+        },
+        {
+          "ingredientId": "sogan",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "sivri-biber",
+          "amount": 3,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "kapya-biber",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "domates",
+          "amount": 2,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "domates-salcasi",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        {
+          "ingredientId": "sarimsak",
+          "amount": 2,
+          "unit": "diş"
+        },
+        {
+          "ingredientId": "sivi-yag",
+          "amount": 3,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "kekik",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "karabiber",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        }
       ],
       "steps": [
         {
@@ -392,6 +653,1298 @@
       "pairsWith": ["bulgur-pilavi", "cacik"],
       "weight": "medium",
       "tags": ["pratik", "hafta içi", "tek tava"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "etli-yaprak-sarma",
+      "slug": "etli-yaprak-sarma",
+      "name_tr": "Etli Yaprak Sarma",
+      "name_en": "Vine Leaves Stuffed with Meat and Rice",
+      "description_tr": "Kıymalı pirinç harcıyla sarılan, sıcak yenen asma yaprağı sarması.",
+      "description_en": "Vine leaves rolled around a filling of ground meat and rice, cooked in butter and served warm.",
+      "mealType": ["ana-yemek"],
+      "region": "Genel",
+      "season": ["ilkbahar", "yaz", "sonbahar", "kis"],
+      "difficulty": 3,
+      "prepMin": 45,
+      "cookMin": 45,
+      "servings": 6,
+      "diet": {
+        "vegetarian": false,
+        "vegan": false,
+        "glutenFree": true
+      },
+      "meatType": "kiyma",
+      "mainIngredient": "asma-yapragi",
+      "ingredients": [
+        {
+          "ingredientId": "asma-yapragi",
+          "amount": 250,
+          "unit": "gr",
+          "note": "salamura"
+        },
+        {
+          "ingredientId": "kiyma",
+          "amount": 250,
+          "unit": "gr"
+        },
+        {
+          "ingredientId": "pirinc",
+          "amount": 1,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "sogan",
+          "amount": 1,
+          "unit": "adet",
+          "note": "rendelenmiş"
+        },
+        {
+          "ingredientId": "domates-salcasi",
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "kuru-nane",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        {
+          "ingredientId": "tereyagi",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "limon",
+          "amount": 0.5,
+          "unit": "adet",
+          "note": "suyu"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 2.5,
+          "unit": "su bardağı",
+          "note": "sıcak"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        {
+          "ingredientId": "karabiber",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Yaprakları kaynar suda 2 dakika haşlayıp tuzunu almak için soğuk suya alın.",
+          "text_en": "Blanch the vine leaves in boiling water for 2 minutes, then rinse in cold water to remove the brine.",
+          "timerSec": 120
+        },
+        {
+          "order": 2,
+          "text_tr": "Kıyma, pirinç, soğan, salça, nane, tuz ve karabiberi yoğurun.",
+          "text_en": "Mix the meat, rice, onion, tomato paste, mint, salt and pepper."
+        },
+        {
+          "order": 3,
+          "text_tr": "Yaprakların mat yüzüne harçtan koyup kenarlarını kapatarak sıkıca sarın.",
+          "text_en": "Place a little filling on the matte side of each leaf, fold in the sides and roll up tightly."
+        },
+        {
+          "order": 4,
+          "text_tr": "Sarmaları tencereye sık dizin, tereyağı ve limonu ekleyin. Üzerine ters bir tabak kapatın.",
+          "text_en": "Pack the rolls tightly in a pot, add the butter and lemon juice, and weigh them down with an upturned plate."
+        },
+        {
+          "order": 5,
+          "text_tr": "Sıcak suyu ekleyip kısık ateşte 40 dakika pişirin, 10 dakika dinlendirin.",
+          "text_en": "Add the hot water and cook on low heat for 40 minutes, then rest for 10 minutes.",
+          "timerSec": 2400
+        }
+      ],
+      "tips_tr": ["Ters tabak, sarmaların pişerken açılmasını önler."],
+      "tips_en": ["The upturned plate stops the rolls from unravelling as they cook."],
+      "serving_tr": "Sarımsaklı yoğurtla sıcak servis edin.",
+      "serving_en": "Serve warm with garlic yogurt.",
+      "pairsWith": ["mercimek-corbasi"],
+      "weight": "medium",
+      "tags": ["klasik", "misafir", "bayram"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "etli-nohut",
+      "slug": "etli-nohut",
+      "name_tr": "Etli Nohut",
+      "name_en": "Chickpea Stew with Beef",
+      "description_tr": "Kuşbaşı etle salçalı sosta pişen nohut yemeği.",
+      "description_en": "Chickpeas stewed with diced beef in a tomato and pepper paste sauce.",
+      "mealType": ["ana-yemek"],
+      "region": "Genel",
+      "season": ["sonbahar", "kis"],
+      "difficulty": 1,
+      "prepMin": 15,
+      "cookMin": 75,
+      "servings": 5,
+      "diet": {
+        "vegetarian": false,
+        "vegan": false,
+        "glutenFree": true
+      },
+      "meatType": "dana",
+      "mainIngredient": "nohut",
+      "ingredients": [
+        {
+          "ingredientId": "nohut",
+          "amount": 2,
+          "unit": "su bardağı",
+          "note": "bir gece önceden ıslatılmış"
+        },
+        {
+          "ingredientId": "dana-kusbasi",
+          "amount": 250,
+          "unit": "gr"
+        },
+        {
+          "ingredientId": "sogan",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "domates-salcasi",
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "biber-salcasi",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        {
+          "ingredientId": "sivi-yag",
+          "amount": 3,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 5,
+          "unit": "su bardağı",
+          "note": "sıcak"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        {
+          "ingredientId": "karabiber",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Eti yağda suyunu çekene kadar kavurun, soğanı ekleyip 3 dakika daha kavurun.",
+          "text_en": "Brown the beef in oil until the juices evaporate, add the onion and cook 3 more minutes.",
+          "timerSec": 180
+        },
+        {
+          "order": 2,
+          "text_tr": "Salçaları ekleyip 2 dakika çevirin.",
+          "text_en": "Add the pastes and stir for 2 minutes.",
+          "timerSec": 120
+        },
+        {
+          "order": 3,
+          "text_tr": "Süzülmüş nohut ve sıcak suyu ekleyin. Kapağı kapalı, kısık ateşte 70 dakika pişirin.",
+          "text_en": "Add the drained chickpeas and hot water. Cover and simmer for 70 minutes.",
+          "timerSec": 4200
+        },
+        {
+          "order": 4,
+          "text_tr": "Nohutlar yumuşayınca tuz ve karabiberi ekleyin.",
+          "text_en": "When the chickpeas are tender, season with salt and pepper."
+        }
+      ],
+      "tips_tr": ["Düdüklü tencerede 25 dakikada pişer."],
+      "tips_en": ["In a pressure cooker it takes about 25 minutes."],
+      "serving_tr": "Pirinç pilavı ve turşuyla.",
+      "serving_en": "With rice pilaf and pickles.",
+      "pairsWith": ["pirinc-pilavi"],
+      "weight": "heavy",
+      "tags": ["klasik", "kış", "bakliyat"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "tas-kebabi",
+      "slug": "tas-kebabi",
+      "name_tr": "Tas Kebabı",
+      "name_en": "Tas Kebabı (Beef Stew)",
+      "description_tr": "Yumuşacık kuşbaşı etin domatesli sosta ağır ağır piştiği yemek.",
+      "description_en": "Tender diced beef slowly braised with onion and tomato.",
+      "mealType": ["ana-yemek"],
+      "region": "Genel",
+      "season": ["sonbahar", "kis"],
+      "difficulty": 2,
+      "prepMin": 15,
+      "cookMin": 90,
+      "servings": 4,
+      "diet": {
+        "vegetarian": false,
+        "vegan": false,
+        "glutenFree": true
+      },
+      "meatType": "dana",
+      "mainIngredient": "dana-kusbasi",
+      "ingredients": [
+        {
+          "ingredientId": "dana-kusbasi",
+          "amount": 600,
+          "unit": "gr"
+        },
+        {
+          "ingredientId": "sogan",
+          "amount": 2,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "domates",
+          "amount": 2,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "domates-salcasi",
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "sivri-biber",
+          "amount": 2,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "tereyagi",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 2,
+          "unit": "su bardağı",
+          "note": "sıcak"
+        },
+        {
+          "ingredientId": "kekik",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        {
+          "ingredientId": "karabiber",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Eti tereyağında suyunu salıp çekene kadar kavurun.",
+          "text_en": "Brown the beef in butter until it releases and reabsorbs its juices."
+        },
+        {
+          "order": 2,
+          "text_tr": "Soğanı ekleyip 5 dakika, salçayı ekleyip 2 dakika kavurun.",
+          "text_en": "Add the onions and cook 5 minutes, then the tomato paste for 2 minutes.",
+          "timerSec": 420
+        },
+        {
+          "order": 3,
+          "text_tr": "Domates, biber ve sıcak suyu ekleyin. Kısık ateşte 80 dakika, et yumuşayana kadar pişirin.",
+          "text_en": "Add the tomatoes, peppers and hot water. Simmer for 80 minutes until the meat is tender.",
+          "timerSec": 4800
+        },
+        {
+          "order": 4,
+          "text_tr": "Tuz, karabiber ve kekikle tatlandırın.",
+          "text_en": "Season with salt, pepper and thyme."
+        }
+      ],
+      "tips_tr": ["Sulanırsa kapağı açık 10 dakika daha pişirip sosu koyulaştırın."],
+      "tips_en": ["If it's too thin, cook uncovered for 10 more minutes to reduce the sauce."],
+      "serving_tr": "Pirinç pilavı veya patates püresiyle.",
+      "serving_en": "With rice pilaf or mashed potatoes.",
+      "pairsWith": ["pirinc-pilavi", "domates-corbasi", "haydari"],
+      "weight": "heavy",
+      "tags": ["klasik", "lokanta"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "turlu",
+      "slug": "turlu",
+      "name_tr": "Türlü",
+      "name_en": "Türlü (Mixed Vegetable Stew)",
+      "description_tr": "Yaz sebzelerinin domatesle bir arada piştiği renkli sebze yemeği.",
+      "description_en": "A colourful stew of summer vegetables cooked together with tomato.",
+      "mealType": ["ana-yemek"],
+      "region": "Genel",
+      "season": ["yaz", "sonbahar"],
+      "difficulty": 1,
+      "prepMin": 20,
+      "cookMin": 40,
+      "servings": 5,
+      "diet": {
+        "vegetarian": true,
+        "vegan": true,
+        "glutenFree": true
+      },
+      "meatType": "yok",
+      "mainIngredient": "kabak",
+      "ingredients": [
+        {
+          "ingredientId": "patlican",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "kabak",
+          "amount": 2,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "patates",
+          "amount": 2,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "taze-fasulye",
+          "amount": 200,
+          "unit": "gr"
+        },
+        {
+          "ingredientId": "sivri-biber",
+          "amount": 3,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "domates",
+          "amount": 3,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "sogan",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "domates-salcasi",
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "zeytinyagi",
+          "amount": 0.5,
+          "unit": "çay bardağı"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 1,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Bütün sebzeleri iri küp doğrayın.",
+          "text_en": "Cut all the vegetables into large cubes."
+        },
+        {
+          "order": 2,
+          "text_tr": "Yağda soğanı 3 dakika kavurun, salçayı ekleyip 1 dakika çevirin.",
+          "text_en": "Sauté the onion in oil for 3 minutes, add the tomato paste and stir 1 minute.",
+          "timerSec": 240
+        },
+        {
+          "order": 3,
+          "text_tr": "Sertten yumuşağa doğru sebzeleri ekleyin: fasulye, patates, patlıcan, kabak, biber ve domates.",
+          "text_en": "Add the vegetables from firmest to softest: beans, potatoes, eggplant, zucchini, peppers and tomatoes."
+        },
+        {
+          "order": 4,
+          "text_tr": "Suyu ve tuzu ekleyip kapağı kapalı, kısık ateşte 35 dakika pişirin.",
+          "text_en": "Add the water and salt, cover and cook on low heat for 35 minutes.",
+          "timerSec": 2100
+        }
+      ],
+      "tips_tr": ["İsterseniz 250 gr kuşbaşı eti önce kavurup etli türlü yapabilirsiniz."],
+      "tips_en": ["For a meat version, brown 250 g diced beef first."],
+      "serving_tr": "Pilav ve yoğurtla.",
+      "serving_en": "With pilaf and yogurt.",
+      "pairsWith": ["bulgur-pilavi"],
+      "weight": "medium",
+      "tags": ["yaz", "sebze", "vegan"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "ali-nazik",
+      "slug": "ali-nazik",
+      "name_tr": "Ali Nazik",
+      "name_en": "Ali Nazik (Lamb on Smoky Eggplant Yogurt)",
+      "description_tr": "Közlenmiş patlıcanlı sarımsaklı yoğurt üzerinde tereyağlı kuzu. Gaziantep'ten.",
+      "description_en": "Buttery sautéed lamb over smoky eggplant mixed with garlic yogurt, from Gaziantep.",
+      "mealType": ["ana-yemek"],
+      "region": "Güneydoğu",
+      "season": ["yaz", "sonbahar"],
+      "difficulty": 2,
+      "prepMin": 25,
+      "cookMin": 30,
+      "servings": 4,
+      "diet": {
+        "vegetarian": false,
+        "vegan": false,
+        "glutenFree": true
+      },
+      "meatType": "kuzu",
+      "mainIngredient": "kuzu-kusbasi",
+      "ingredients": [
+        {
+          "ingredientId": "patlican",
+          "amount": 4,
+          "unit": "adet",
+          "note": "közlük"
+        },
+        {
+          "ingredientId": "yogurt",
+          "amount": 2,
+          "unit": "su bardağı",
+          "note": "süzme olursa daha iyi"
+        },
+        {
+          "ingredientId": "sarimsak",
+          "amount": 2,
+          "unit": "diş"
+        },
+        {
+          "ingredientId": "kuzu-kusbasi",
+          "amount": 400,
+          "unit": "gr",
+          "note": "küçük doğranmış"
+        },
+        {
+          "ingredientId": "tereyagi",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "sivri-biber",
+          "amount": 2,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "domates",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "pul-biber",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Patlıcanları közleyip soyun ve bıçakla ince kıyın.",
+          "text_en": "Char the eggplants, peel them and chop finely with a knife."
+        },
+        {
+          "order": 2,
+          "text_tr": "Patlıcanı ezilmiş sarımsak, yoğurt ve tuzla karıştırıp tabağa yayın.",
+          "text_en": "Mix the eggplant with crushed garlic, yogurt and salt, and spread it on a platter."
+        },
+        {
+          "order": 3,
+          "text_tr": "Eti tereyağında yüksek ateşte suyunu çekene kadar 10 dakika soteleyin.",
+          "text_en": "Sauté the lamb in butter over high heat for 10 minutes until the juices evaporate.",
+          "timerSec": 600
+        },
+        {
+          "order": 4,
+          "text_tr": "Doğranmış biber ve domatesi ekleyip 5 dakika pişirin, pul biberle tatlandırın.",
+          "text_en": "Add the chopped pepper and tomato, cook for 5 minutes and season with chili flakes.",
+          "timerSec": 300
+        },
+        {
+          "order": 5,
+          "text_tr": "Eti patlıcanlı yoğurdun üzerine yerleştirip sıcak servis edin.",
+          "text_en": "Spoon the lamb over the eggplant yogurt and serve hot."
+        }
+      ],
+      "tips_tr": ["Patlıcanı ocak ateşinde közlemek dumanlı aromayı verir."],
+      "tips_en": ["Charring the eggplant over an open flame gives the smoky flavour."],
+      "serving_tr": "Lavaş ve közlenmiş biberle.",
+      "serving_en": "With lavash and roasted peppers.",
+      "pairsWith": ["ezogelin-corbasi", "gavurdagi-salatasi", "bulgur-pilavi"],
+      "weight": "heavy",
+      "tags": ["antep", "kebap"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "hamsi-tava",
+      "slug": "hamsi-tava",
+      "name_tr": "Hamsi Tava",
+      "name_en": "Pan-fried Anchovies",
+      "description_tr": "Mısır ununa bulanıp tavada kızartılan Karadeniz hamsisi.",
+      "description_en": "Black Sea anchovies dredged in cornmeal and fried crisp in a pan.",
+      "mealType": ["ana-yemek"],
+      "region": "Karadeniz",
+      "season": ["sonbahar", "kis"],
+      "difficulty": 2,
+      "prepMin": 20,
+      "cookMin": 10,
+      "servings": 3,
+      "diet": {
+        "vegetarian": false,
+        "vegan": false,
+        "glutenFree": true
+      },
+      "meatType": "balik",
+      "mainIngredient": "hamsi",
+      "ingredients": [
+        {
+          "ingredientId": "hamsi",
+          "amount": 750,
+          "unit": "gr",
+          "note": "temizlenmiş"
+        },
+        {
+          "ingredientId": "misir-unu",
+          "amount": 1,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "sivi-yag",
+          "amount": 1,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        {
+          "ingredientId": "limon",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "sogan",
+          "amount": 1,
+          "unit": "adet",
+          "note": "servis için",
+          "optional": true
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Hamsilerin başını ve kılçığını ayıklayın, yıkayıp süzün ve tuzlayın.",
+          "text_en": "Remove the heads and backbones from the anchovies, rinse, drain and salt them."
+        },
+        {
+          "order": 2,
+          "text_tr": "Hamsileri mısır ununa bulayıp fazlasını silkeleyin.",
+          "text_en": "Toss the anchovies in cornmeal and shake off the excess."
+        },
+        {
+          "order": 3,
+          "text_tr": "Tavaya yelpaze şeklinde dizip kızgın yağda iki yüzünü 2'şer dakika kızartın.",
+          "text_en": "Arrange them in a fan in the pan and fry in hot oil for 2 minutes per side.",
+          "timerSec": 240
+        }
+      ],
+      "tips_tr": ["Hamsi en lezzetli kasım-şubat arasında olur."],
+      "tips_en": ["Anchovies are at their best from November to February."],
+      "serving_tr": "Limon, soğan ve mısır ekmeğiyle.",
+      "serving_en": "With lemon, sliced onion and cornbread.",
+      "pairsWith": ["coban-salatasi", "lahana-corbasi"],
+      "weight": "medium",
+      "tags": ["karadeniz", "balık", "kış"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "levrek-bugulama",
+      "slug": "levrek-bugulama",
+      "name_tr": "Levrek Buğulama",
+      "name_en": "Steamed Sea Bass with Vegetables",
+      "description_tr": "Domates, soğan ve biberle kendi buharında pişen hafif balık yemeği.",
+      "description_en": "Sea bass gently steamed in its own juices with tomato, onion and pepper.",
+      "mealType": ["ana-yemek"],
+      "region": "Ege",
+      "season": ["sonbahar", "kis", "ilkbahar"],
+      "difficulty": 2,
+      "prepMin": 15,
+      "cookMin": 25,
+      "servings": 2,
+      "diet": {
+        "vegetarian": false,
+        "vegan": false,
+        "glutenFree": true
+      },
+      "meatType": "balik",
+      "mainIngredient": "levrek",
+      "ingredients": [
+        {
+          "ingredientId": "levrek",
+          "amount": 2,
+          "unit": "adet",
+          "note": "fileto veya bütün"
+        },
+        {
+          "ingredientId": "domates",
+          "amount": 2,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "sogan",
+          "amount": 1,
+          "unit": "adet",
+          "note": "halka doğranmış"
+        },
+        {
+          "ingredientId": "sivri-biber",
+          "amount": 2,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "sarimsak",
+          "amount": 3,
+          "unit": "diş"
+        },
+        {
+          "ingredientId": "defne-yapragi",
+          "amount": 2,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "limon",
+          "amount": 0.5,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "zeytinyagi",
+          "amount": 3,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "maydanoz",
+          "amount": 0.25,
+          "unit": "demet"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 0.5,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Geniş tencerenin dibine soğan halkalarını ve sarımsağı yayın.",
+          "text_en": "Spread the onion rings and garlic over the bottom of a wide pan."
+        },
+        {
+          "order": 2,
+          "text_tr": "Balıkları tuzlayıp üzerine yerleştirin. Domates, biber, defne ve limon dilimlerini ekleyin.",
+          "text_en": "Salt the fish and lay it on top. Add the tomato, pepper, bay leaves and lemon slices."
+        },
+        {
+          "order": 3,
+          "text_tr": "Zeytinyağı ve suyu gezdirip kapağı kapalı, kısık ateşte 20 dakika pişirin.",
+          "text_en": "Drizzle with the olive oil and water, cover and cook on low heat for 20 minutes.",
+          "timerSec": 1200
+        },
+        {
+          "order": 4,
+          "text_tr": "Maydanoz serpip servis edin.",
+          "text_en": "Sprinkle with parsley and serve."
+        }
+      ],
+      "tips_tr": ["Kapağı sık açmayın; buhar kaçarsa balık kurur."],
+      "tips_en": ["Don't keep lifting the lid; if the steam escapes, the fish dries out."],
+      "serving_tr": "Roka salatası ve ekmekle.",
+      "serving_en": "With rocket salad and bread.",
+      "pairsWith": [],
+      "weight": "light",
+      "tags": ["ege", "balık", "hafif"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "musakka",
+      "slug": "musakka",
+      "name_tr": "Patlıcan Musakka",
+      "name_en": "Turkish Eggplant Moussaka",
+      "description_tr": "Kızarmış patlıcanlarla kıymanın domatesli sosta katmanlandığı ev yemeği.",
+      "description_en": "Fried eggplant layered with spiced ground beef and baked in tomato sauce (no béchamel, Turkish style).",
+      "mealType": ["ana-yemek"],
+      "region": "Genel",
+      "season": ["yaz", "sonbahar"],
+      "difficulty": 2,
+      "prepMin": 25,
+      "cookMin": 40,
+      "servings": 4,
+      "diet": {
+        "vegetarian": false,
+        "vegan": false,
+        "glutenFree": true
+      },
+      "meatType": "kiyma",
+      "mainIngredient": "patlican",
+      "ingredients": [
+        {
+          "ingredientId": "patlican",
+          "amount": 4,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "kiyma",
+          "amount": 300,
+          "unit": "gr"
+        },
+        {
+          "ingredientId": "sogan",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "sivri-biber",
+          "amount": 3,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "domates",
+          "amount": 2,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "domates-salcasi",
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "sivi-yag",
+          "amount": 1,
+          "unit": "su bardağı",
+          "note": "kızartmak için"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 1,
+          "unit": "su bardağı",
+          "note": "sıcak"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        {
+          "ingredientId": "karabiber",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Patlıcanları alacalı soyup küp doğrayın, tuzlu suda 20 dakika bekletip kurulayın.",
+          "text_en": "Peel the eggplants in stripes, cube them, soak in salted water for 20 minutes and pat dry.",
+          "timerSec": 1200
+        },
+        {
+          "order": 2,
+          "text_tr": "Patlıcanları kızartıp kağıt havluya alın.",
+          "text_en": "Fry the eggplant cubes and drain on paper towels."
+        },
+        {
+          "order": 3,
+          "text_tr": "Kıymayı soğanla kavurun, biber ve domatesi ekleyip 5 dakika pişirin.",
+          "text_en": "Cook the meat with the onion, add the pepper and tomatoes and cook for 5 minutes.",
+          "timerSec": 300
+        },
+        {
+          "order": 4,
+          "text_tr": "Patlıcanları kıymalı harçla karıştırıp tepsiye alın. Salçayı sıcak suyla açıp dökün.",
+          "text_en": "Mix the eggplant with the meat in a baking dish. Thin the tomato paste with hot water and pour over."
+        },
+        {
+          "order": 5,
+          "text_tr": "180°C fırında 30 dakika pişirin.",
+          "text_en": "Bake at 180°C for 30 minutes.",
+          "timerSec": 1800
+        }
+      ],
+      "tips_tr": ["Patlıcanları fırında közleyerek daha hafif yapabilirsiniz."],
+      "tips_en": ["Roast the eggplant instead of frying for a lighter dish."],
+      "serving_tr": "Pirinç pilavı ve cacıkla.",
+      "serving_en": "With rice pilaf and cacık.",
+      "pairsWith": ["pirinc-pilavi", "cacik"],
+      "weight": "heavy",
+      "tags": ["yaz", "fırın"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "kadinbudu-kofte",
+      "slug": "kadinbudu-kofte",
+      "name_tr": "Kadınbudu Köfte",
+      "name_en": "Kadınbudu Köfte (Rice and Meat Croquettes)",
+      "description_tr": "Pirinçli kıymanın yumurtaya bulanıp kızartıldığı yumuşak köfte.",
+      "description_en": "Soft croquettes of ground beef and rice, dipped in egg and fried. The name means 'lady's thigh'.",
+      "mealType": ["ana-yemek"],
+      "region": "Marmara",
+      "season": ["ilkbahar", "yaz", "sonbahar", "kis"],
+      "difficulty": 2,
+      "prepMin": 30,
+      "cookMin": 20,
+      "servings": 4,
+      "diet": {
+        "vegetarian": false,
+        "vegan": false,
+        "glutenFree": false
+      },
+      "meatType": "kiyma",
+      "mainIngredient": "kiyma",
+      "ingredients": [
+        {
+          "ingredientId": "kiyma",
+          "amount": 500,
+          "unit": "gr"
+        },
+        {
+          "ingredientId": "pirinc",
+          "amount": 0.5,
+          "unit": "su bardağı",
+          "note": "haşlanmış"
+        },
+        {
+          "ingredientId": "sogan",
+          "amount": 1,
+          "unit": "adet",
+          "note": "rendelenmiş"
+        },
+        {
+          "ingredientId": "yumurta",
+          "amount": 3,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "un",
+          "amount": 0.5,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "kimyon",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "sivi-yag",
+          "amount": 1,
+          "unit": "su bardağı",
+          "note": "kızartmak için"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        {
+          "ingredientId": "karabiber",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Kıymanın yarısını soğanla suyunu çekene kadar kavurup soğutun.",
+          "text_en": "Cook half of the meat with the onion until dry, then let it cool."
+        },
+        {
+          "order": 2,
+          "text_tr": "Pişmiş ve çiğ kıyma, pirinç, 1 yumurta, kimyon, tuz ve karabiberi yoğurun.",
+          "text_en": "Knead the cooked and raw meat with the rice, 1 egg, cumin, salt and pepper."
+        },
+        {
+          "order": 3,
+          "text_tr": "Yassı oval köfteler yapın, una ve çırpılmış yumurtaya bulayın.",
+          "text_en": "Shape flat ovals, dredge them in flour, then dip in the beaten eggs."
+        },
+        {
+          "order": 4,
+          "text_tr": "Orta ateşte iki yüzü kızarana kadar 4'er dakika kızartın.",
+          "text_en": "Fry over medium heat for 4 minutes per side until golden.",
+          "timerSec": 480
+        }
+      ],
+      "tips_tr": ["Kıymanın yarısını önceden pişirmek köfteyi yumuşacık yapar."],
+      "tips_en": ["Pre-cooking half the meat is what makes these so soft."],
+      "serving_tr": "Patates kızartması ve salatayla.",
+      "serving_en": "With chips and salad.",
+      "pairsWith": ["coban-salatasi"],
+      "weight": "heavy",
+      "tags": ["istanbul", "köfte"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "etli-biber-dolmasi",
+      "slug": "etli-biber-dolmasi",
+      "name_tr": "Etli Biber Dolması",
+      "name_en": "Stuffed Peppers with Meat",
+      "description_tr": "Kıymalı pirinç harcıyla doldurulmuş, sıcak yenen biber dolması.",
+      "description_en": "Bell peppers filled with ground meat and rice, cooked in a light tomato broth and served warm.",
+      "mealType": ["ana-yemek"],
+      "region": "Genel",
+      "season": ["yaz", "sonbahar"],
+      "difficulty": 2,
+      "prepMin": 25,
+      "cookMin": 45,
+      "servings": 4,
+      "diet": {
+        "vegetarian": false,
+        "vegan": false,
+        "glutenFree": true
+      },
+      "meatType": "kiyma",
+      "mainIngredient": "dolmalik-biber",
+      "ingredients": [
+        {
+          "ingredientId": "dolmalik-biber",
+          "amount": 8,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "kiyma",
+          "amount": 250,
+          "unit": "gr"
+        },
+        {
+          "ingredientId": "pirinc",
+          "amount": 0.75,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "sogan",
+          "amount": 1,
+          "unit": "adet",
+          "note": "rendelenmiş"
+        },
+        {
+          "ingredientId": "domates",
+          "amount": 2,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "domates-salcasi",
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "maydanoz",
+          "amount": 0.5,
+          "unit": "demet"
+        },
+        {
+          "ingredientId": "kuru-nane",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "tereyagi",
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 2,
+          "unit": "su bardağı",
+          "note": "sıcak"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        {
+          "ingredientId": "karabiber",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Biberlerin şapkalarını kesip çekirdeklerini çıkarın.",
+          "text_en": "Cut the tops off the peppers and remove the seeds."
+        },
+        {
+          "order": 2,
+          "text_tr": "Kıyma, pirinç, soğan, 1 rendelenmiş domates, salçanın yarısı, maydanoz, nane, tuz ve karabiberi yoğurun.",
+          "text_en": "Mix the meat, rice, onion, 1 grated tomato, half the tomato paste, parsley, mint, salt and pepper."
+        },
+        {
+          "order": 3,
+          "text_tr": "Biberleri harçla dörtte üçüne kadar doldurup şapkalarını kapatın, tencereye dik dizin.",
+          "text_en": "Fill the peppers three-quarters full, put the tops back on and stand them upright in a pot."
+        },
+        {
+          "order": 4,
+          "text_tr": "Kalan salçayı ve diğer rendelenmiş domatesi sıcak su ve tereyağıyla karıştırıp tencereye dökün.",
+          "text_en": "Mix the remaining tomato paste and grated tomato with the hot water and butter, and pour into the pot."
+        },
+        {
+          "order": 5,
+          "text_tr": "Kapağı kapalı, kısık ateşte pirinç pişene kadar 40 dakika pişirin.",
+          "text_en": "Cover and cook on low heat for 40 minutes until the rice is done.",
+          "timerSec": 2400
+        }
+      ],
+      "tips_tr": ["Pirinç pişerken şişer; biberleri tepeleme doldurmayın."],
+      "tips_en": ["Rice swells as it cooks, so don't overfill the peppers."],
+      "serving_tr": "Sarımsaklı yoğurtla sıcak servis edin.",
+      "serving_en": "Serve warm with garlic yogurt.",
+      "pairsWith": ["mercimek-corbasi"],
+      "weight": "heavy",
+      "tags": ["klasik", "yaz", "dolma"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "ispanak-yemegi",
+      "slug": "ispanak-yemegi",
+      "name_tr": "Ispanak Yemeği",
+      "name_en": "Spinach Stew with Rice",
+      "description_tr": "Soğan, salça ve bir avuç pirinçle pişen zeytinyağlı ıspanak; yoğurtla yenir.",
+      "description_en": "Spinach cooked with onion, tomato paste and a little rice in olive oil, eaten with yogurt.",
+      "mealType": ["ana-yemek"],
+      "region": "Genel",
+      "season": ["sonbahar", "kis", "ilkbahar"],
+      "difficulty": 1,
+      "prepMin": 15,
+      "cookMin": 25,
+      "servings": 4,
+      "diet": {
+        "vegetarian": true,
+        "vegan": true,
+        "glutenFree": true
+      },
+      "meatType": "yok",
+      "mainIngredient": "ispanak",
+      "ingredients": [
+        {
+          "ingredientId": "ispanak",
+          "amount": 1,
+          "unit": "kg"
+        },
+        {
+          "ingredientId": "sogan",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "pirinc",
+          "amount": 3,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "domates-salcasi",
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "zeytinyagi",
+          "amount": 4,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 1,
+          "unit": "su bardağı",
+          "note": "sıcak"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        {
+          "ingredientId": "pul-biber",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Ispanakları bol suda birkaç kez yıkayıp iri doğrayın.",
+          "text_en": "Wash the spinach several times in plenty of water and chop roughly."
+        },
+        {
+          "order": 2,
+          "text_tr": "Yağda soğanı 4 dakika kavurun, salçayı ekleyip 1 dakika çevirin.",
+          "text_en": "Sauté the onion in oil for 4 minutes, add the tomato paste and stir for 1 minute.",
+          "timerSec": 300
+        },
+        {
+          "order": 3,
+          "text_tr": "Ispanak, pirinç, sıcak su ve tuzu ekleyin. Kapağı kapalı 20 dakika pişirin.",
+          "text_en": "Add the spinach, rice, hot water and salt. Cover and cook for 20 minutes.",
+          "timerSec": 1200
+        }
+      ],
+      "tips_tr": ["Ispanak çok su salar; az su koymak yeterlidir."],
+      "tips_en": ["Spinach releases a lot of water, so you only need a little."],
+      "serving_tr": "Sarımsaklı yoğurtla.",
+      "serving_en": "With garlic yogurt.",
+      "pairsWith": [],
+      "weight": "light",
+      "tags": ["sebze", "vegan", "kış", "ekonomik"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "mucver",
+      "slug": "mucver",
+      "name_tr": "Kabak Mücver",
+      "name_en": "Zucchini Fritters",
+      "description_tr": "Rendelenmiş kabak, peynir ve dereotuyla yapılan kızartma.",
+      "description_en": "Fritters of grated zucchini, white cheese and dill.",
+      "mealType": ["meze-salata", "ana-yemek"],
+      "region": "Genel",
+      "season": ["yaz"],
+      "difficulty": 1,
+      "prepMin": 20,
+      "cookMin": 15,
+      "servings": 4,
+      "diet": {
+        "vegetarian": true,
+        "vegan": false,
+        "glutenFree": false
+      },
+      "meatType": "yok",
+      "mainIngredient": "kabak",
+      "ingredients": [
+        {
+          "ingredientId": "kabak",
+          "amount": 3,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "yumurta",
+          "amount": 2,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "un",
+          "amount": 5,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "beyaz-peynir",
+          "amount": 100,
+          "unit": "gr"
+        },
+        {
+          "ingredientId": "yesil-sogan",
+          "amount": 3,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "dereotu",
+          "amount": 0.5,
+          "unit": "demet"
+        },
+        {
+          "ingredientId": "taze-nane",
+          "amount": 0.25,
+          "unit": "demet",
+          "optional": true
+        },
+        {
+          "ingredientId": "sivi-yag",
+          "amount": 0.5,
+          "unit": "su bardağı",
+          "note": "kızartmak için"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "karabiber",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Kabakları rendeleyip tuzlayın, 10 dakika bekletip suyunu iyice sıkın.",
+          "text_en": "Grate and salt the zucchini, leave for 10 minutes, then squeeze out all the water.",
+          "timerSec": 600
+        },
+        {
+          "order": 2,
+          "text_tr": "Kabak, yumurta, un, ufalanmış peynir, doğranmış yeşillik ve karabiberi karıştırın.",
+          "text_en": "Mix the zucchini with the eggs, flour, crumbled cheese, chopped herbs and pepper."
+        },
+        {
+          "order": 3,
+          "text_tr": "Kızgın yağa kaşıkla bırakıp iki yüzünü 2-3 dakika kızartın.",
+          "text_en": "Drop spoonfuls into hot oil and fry for 2–3 minutes per side.",
+          "timerSec": 150
+        }
+      ],
+      "tips_tr": ["Kabağın suyunu iyice sıkmazsanız mücver dağılır."],
+      "tips_en": ["Squeeze the zucchini well or the fritters will fall apart."],
+      "serving_tr": "Sarımsaklı yoğurtla.",
+      "serving_en": "With garlic yogurt.",
+      "pairsWith": [],
+      "weight": "medium",
+      "tags": ["yaz", "sebze", "meze"],
       "imageUrl": null,
       "reviewStatus": "draft"
     }

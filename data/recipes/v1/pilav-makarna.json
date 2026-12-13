@@ -15,7 +15,11 @@
       "prepMin": 20,
       "cookMin": 20,
       "servings": 4,
-      "diet": { "vegetarian": true, "vegan": false, "glutenFree": false },
+      "diet": {
+        "vegetarian": true,
+        "vegan": false,
+        "glutenFree": false
+      },
       "meatType": "yok",
       "mainIngredient": "pirinc",
       "ingredients": [
@@ -25,16 +29,32 @@
           "unit": "su bardağı",
           "note": "baldo veya osmancık"
         },
-        { "ingredientId": "sehriye", "amount": 2, "unit": "yemek kaşığı" },
-        { "ingredientId": "tereyagi", "amount": 2, "unit": "yemek kaşığı" },
-        { "ingredientId": "sivi-yag", "amount": 1, "unit": "yemek kaşığı" },
+        {
+          "ingredientId": "sehriye",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "tereyagi",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "sivi-yag",
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
         {
           "ingredientId": "su",
           "amount": 3,
           "unit": "su bardağı",
           "note": "sıcak, veya tavuk suyu"
         },
-        { "ingredientId": "tuz", "amount": 1, "unit": "tatlı kaşığı" }
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        }
       ],
       "steps": [
         {
@@ -97,18 +117,56 @@
       "prepMin": 10,
       "cookMin": 20,
       "servings": 4,
-      "diet": { "vegetarian": true, "vegan": true, "glutenFree": false },
+      "diet": {
+        "vegetarian": true,
+        "vegan": true,
+        "glutenFree": false
+      },
       "meatType": "yok",
       "mainIngredient": "bulgur",
       "ingredients": [
-        { "ingredientId": "bulgur", "amount": 2, "unit": "su bardağı" },
-        { "ingredientId": "sogan", "amount": 1, "unit": "adet" },
-        { "ingredientId": "sivri-biber", "amount": 2, "unit": "adet" },
-        { "ingredientId": "domates", "amount": 2, "unit": "adet", "note": "rendelenmiş" },
-        { "ingredientId": "biber-salcasi", "amount": 1, "unit": "yemek kaşığı" },
-        { "ingredientId": "sivi-yag", "amount": 3, "unit": "yemek kaşığı" },
-        { "ingredientId": "su", "amount": 3, "unit": "su bardağı", "note": "sıcak" },
-        { "ingredientId": "tuz", "amount": 1, "unit": "tatlı kaşığı" }
+        {
+          "ingredientId": "bulgur",
+          "amount": 2,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "sogan",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "sivri-biber",
+          "amount": 2,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "domates",
+          "amount": 2,
+          "unit": "adet",
+          "note": "rendelenmiş"
+        },
+        {
+          "ingredientId": "biber-salcasi",
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "sivi-yag",
+          "amount": 3,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 3,
+          "unit": "su bardağı",
+          "note": "sıcak"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        }
       ],
       "steps": [
         {
@@ -143,6 +201,524 @@
       "pairsWith": ["tavuk-sote", "cacik"],
       "weight": "medium",
       "tags": ["ekonomik", "vegan", "garnitür"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "hamsili-pilav",
+      "slug": "hamsili-pilav",
+      "name_tr": "Hamsili Pilav",
+      "name_en": "Anchovy-wrapped Rice Pilaf",
+      "description_tr": "Baharatlı iç pilavın hamsiyle kaplanıp fırında piştiği Karadeniz klasiği.",
+      "description_en": "A Black Sea classic: spiced rice pilaf baked inside a shell of anchovies.",
+      "mealType": ["pilav-makarna"],
+      "region": "Karadeniz",
+      "season": ["sonbahar", "kis"],
+      "difficulty": 3,
+      "prepMin": 40,
+      "cookMin": 40,
+      "servings": 6,
+      "diet": {
+        "vegetarian": false,
+        "vegan": false,
+        "glutenFree": true
+      },
+      "meatType": "balik",
+      "mainIngredient": "hamsi",
+      "ingredients": [
+        {
+          "ingredientId": "hamsi",
+          "amount": 750,
+          "unit": "gr",
+          "note": "kılçığı ayıklanmış, açılmış"
+        },
+        {
+          "ingredientId": "pirinc",
+          "amount": 2,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "sogan",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "cam-fistigi",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "kus-uzumu",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "tarcin",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "yenibahar",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "dereotu",
+          "amount": 0.5,
+          "unit": "demet"
+        },
+        {
+          "ingredientId": "tereyagi",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 2.5,
+          "unit": "su bardağı",
+          "note": "sıcak"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        {
+          "ingredientId": "karabiber",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Tereyağında soğan ve çam fıstığını 4 dakika kavurun, pirinci ekleyip 2 dakika çevirin.",
+          "text_en": "Cook the onion and pine nuts in butter for 4 minutes, add the rice and stir for 2 minutes.",
+          "timerSec": 360
+        },
+        {
+          "order": 2,
+          "text_tr": "Kuş üzümü, baharatlar, tuz ve sıcak suyu ekleyip pirinç suyunu çekene kadar 10 dakika pişirin. Dereotunu karıştırın.",
+          "text_en": "Add the currants, spices, salt and hot water and cook for 10 minutes until absorbed. Stir in the dill.",
+          "timerSec": 600
+        },
+        {
+          "order": 3,
+          "text_tr": "Yağlanmış kalıbı hamsilerle, derileri dışta kalacak şekilde kaplayın.",
+          "text_en": "Line a greased dish with the anchovies, skin side facing out."
+        },
+        {
+          "order": 4,
+          "text_tr": "Pilavı doldurup üzerini hamsiyle kapatın. 200°C fırında 25 dakika pişirin.",
+          "text_en": "Fill with the pilaf and cover with more anchovies. Bake at 200°C for 25 minutes.",
+          "timerSec": 1500
+        },
+        {
+          "order": 5,
+          "text_tr": "10 dakika dinlendirip servis tabağına ters çevirin.",
+          "text_en": "Rest for 10 minutes, then turn out onto a serving plate.",
+          "timerSec": 600
+        }
+      ],
+      "tips_tr": ["Pirinci yarı pişmiş bırakın; fırında tamamlanır."],
+      "tips_en": ["Leave the rice slightly underdone; it finishes in the oven."],
+      "serving_tr": "Roka ve limonla.",
+      "serving_en": "With rocket and lemon.",
+      "pairsWith": [],
+      "weight": "heavy",
+      "tags": ["karadeniz", "balık", "özel gün"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "ic-pilav",
+      "slug": "ic-pilav",
+      "name_tr": "İç Pilav",
+      "name_en": "İç Pilav (Spiced Rice with Pine Nuts)",
+      "description_tr": "Çam fıstığı, kuş üzümü ve baharatlarla İstanbul usulü pilav.",
+      "description_en": "Istanbul-style rice pilaf with pine nuts, currants, allspice and cinnamon.",
+      "mealType": ["pilav-makarna"],
+      "region": "Marmara",
+      "season": ["ilkbahar", "yaz", "sonbahar", "kis"],
+      "difficulty": 2,
+      "prepMin": 20,
+      "cookMin": 25,
+      "servings": 5,
+      "diet": {
+        "vegetarian": true,
+        "vegan": false,
+        "glutenFree": true
+      },
+      "meatType": "yok",
+      "mainIngredient": "pirinc",
+      "ingredients": [
+        {
+          "ingredientId": "pirinc",
+          "amount": 2,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "sogan",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "cam-fistigi",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "kus-uzumu",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "yenibahar",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "tarcin",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "seker",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "tereyagi",
+          "amount": 3,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "dereotu",
+          "amount": 0.25,
+          "unit": "demet"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 3,
+          "unit": "su bardağı",
+          "note": "sıcak"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        {
+          "ingredientId": "karabiber",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Pirinci 20 dakika ılık tuzlu suda bekletip yıkayın.",
+          "text_en": "Soak the rice in warm salted water for 20 minutes, then rinse.",
+          "timerSec": 1200
+        },
+        {
+          "order": 2,
+          "text_tr": "Tereyağında çam fıstığını kızartın, soğanı ekleyip 4 dakika kavurun.",
+          "text_en": "Toast the pine nuts in butter, add the onion and cook for 4 minutes.",
+          "timerSec": 240
+        },
+        {
+          "order": 3,
+          "text_tr": "Pirinci ekleyip 3 dakika kavurun. Kuş üzümü, baharatlar, şeker, tuz ve sıcak suyu ekleyin.",
+          "text_en": "Add the rice and stir for 3 minutes. Add the currants, spices, sugar, salt and hot water.",
+          "timerSec": 180
+        },
+        {
+          "order": 4,
+          "text_tr": "Kısık ateşte 15 dakika pişirip dereotu ekleyin ve 10 dakika demlendirin.",
+          "text_en": "Cook on low heat for 15 minutes, add the dill and rest for 10 minutes.",
+          "timerSec": 900
+        }
+      ],
+      "tips_tr": ["Geleneksel tarifte tavuk ciğeri de eklenir."],
+      "tips_en": ["The traditional version also includes chicken livers."],
+      "serving_tr": "Fırın tavuk veya hindiyle.",
+      "serving_en": "With roast chicken or turkey.",
+      "pairsWith": [],
+      "weight": "medium",
+      "tags": ["istanbul", "bayram", "misafir"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "nohutlu-pilav",
+      "slug": "nohutlu-pilav",
+      "name_tr": "Nohutlu Pilav",
+      "name_en": "Rice Pilaf with Chickpeas",
+      "description_tr": "Tereyağlı pirinç pilavına haşlanmış nohut eklenerek yapılan doyurucu pilav.",
+      "description_en": "Buttery rice pilaf with chickpeas, a filling street-food favourite.",
+      "mealType": ["pilav-makarna"],
+      "region": "Genel",
+      "season": ["ilkbahar", "yaz", "sonbahar", "kis"],
+      "difficulty": 1,
+      "prepMin": 20,
+      "cookMin": 20,
+      "servings": 4,
+      "diet": {
+        "vegetarian": true,
+        "vegan": false,
+        "glutenFree": true
+      },
+      "meatType": "yok",
+      "mainIngredient": "nohut",
+      "ingredients": [
+        {
+          "ingredientId": "pirinc",
+          "amount": 2,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "nohut",
+          "amount": 1,
+          "unit": "su bardağı",
+          "note": "haşlanmış"
+        },
+        {
+          "ingredientId": "tereyagi",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 3,
+          "unit": "su bardağı",
+          "note": "sıcak, veya tavuk suyu"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        {
+          "ingredientId": "karabiber",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Pirinci 15 dakika ılık tuzlu suda bekletip yıkayın.",
+          "text_en": "Soak the rice in warm salted water for 15 minutes, then rinse.",
+          "timerSec": 900
+        },
+        {
+          "order": 2,
+          "text_tr": "Tereyağında pirinci 3 dakika kavurun, nohudu ekleyin.",
+          "text_en": "Toast the rice in butter for 3 minutes and add the chickpeas.",
+          "timerSec": 180
+        },
+        {
+          "order": 3,
+          "text_tr": "Sıcak suyu ve tuzu ekleyip kısık ateşte 15 dakika pişirin, 10 dakika demlendirin.",
+          "text_en": "Add the hot water and salt, cook on low heat for 15 minutes, then rest 10 minutes.",
+          "timerSec": 900
+        }
+      ],
+      "tips_tr": ["Tavuk suyuyla pişirirseniz sokak pilavı lezzetine yaklaşır."],
+      "tips_en": ["Cook it in chicken stock for that street-vendor flavour."],
+      "serving_tr": "Ayran ve turşuyla.",
+      "serving_en": "With ayran and pickles.",
+      "pairsWith": [],
+      "weight": "medium",
+      "tags": ["ekonomik", "sokak lezzeti"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cevizli-eriste",
+      "slug": "cevizli-eriste",
+      "name_tr": "Cevizli Erişte",
+      "name_en": "Erişte with Butter and Walnuts",
+      "description_tr": "Ev yapımı erişte, tereyağı ve cevizle; İç Anadolu sofralarından.",
+      "description_en": "Turkish egg noodles tossed with browned butter and walnuts, from Central Anatolia.",
+      "mealType": ["pilav-makarna"],
+      "region": "İç Anadolu",
+      "season": ["sonbahar", "kis"],
+      "difficulty": 1,
+      "prepMin": 5,
+      "cookMin": 15,
+      "servings": 4,
+      "diet": {
+        "vegetarian": true,
+        "vegan": false,
+        "glutenFree": false
+      },
+      "meatType": "yok",
+      "mainIngredient": "eriste",
+      "ingredients": [
+        {
+          "ingredientId": "eriste",
+          "amount": 250,
+          "unit": "gr"
+        },
+        {
+          "ingredientId": "tereyagi",
+          "amount": 3,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "ceviz",
+          "amount": 0.5,
+          "unit": "su bardağı",
+          "note": "iri kırılmış"
+        },
+        {
+          "ingredientId": "beyaz-peynir",
+          "amount": 50,
+          "unit": "gr",
+          "optional": true
+        },
+        {
+          "ingredientId": "su",
+          "amount": 2,
+          "unit": "lt"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Erişteyi tuzlu kaynar suda 10 dakika haşlayıp süzün.",
+          "text_en": "Boil the noodles in salted water for 10 minutes and drain.",
+          "timerSec": 600
+        },
+        {
+          "order": 2,
+          "text_tr": "Tereyağını köpürene kadar ısıtıp cevizi 2 dakika kavurun.",
+          "text_en": "Heat the butter until foaming and toast the walnuts in it for 2 minutes.",
+          "timerSec": 120
+        },
+        {
+          "order": 3,
+          "text_tr": "Erişteyi ekleyip karıştırın; isterseniz ufalanmış peynir serpin.",
+          "text_en": "Toss in the noodles; crumble cheese over if you like."
+        }
+      ],
+      "tips_tr": ["Erişteyi süzdükten sonra yıkamayın, tereyağı daha iyi tutar."],
+      "tips_en": ["Don't rinse the noodles after draining; the butter clings better."],
+      "serving_tr": "Yoğurtlu bir salatayla.",
+      "serving_en": "With a yogurt-based salad.",
+      "pairsWith": [],
+      "weight": "medium",
+      "tags": ["pratik", "kış"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "firin-makarna",
+      "slug": "firin-makarna",
+      "name_tr": "Fırın Makarna",
+      "name_en": "Baked Pasta with Cheese",
+      "description_tr": "Sütlü, yumurtalı sosla fırında pişen peynirli makarna.",
+      "description_en": "Pasta baked in a milk and egg custard with white cheese and a golden kashar top.",
+      "mealType": ["pilav-makarna"],
+      "region": "Genel",
+      "season": ["ilkbahar", "yaz", "sonbahar", "kis"],
+      "difficulty": 2,
+      "prepMin": 20,
+      "cookMin": 35,
+      "servings": 6,
+      "diet": {
+        "vegetarian": true,
+        "vegan": false,
+        "glutenFree": false
+      },
+      "meatType": "yok",
+      "mainIngredient": "makarna",
+      "ingredients": [
+        {
+          "ingredientId": "makarna",
+          "amount": 500,
+          "unit": "gr"
+        },
+        {
+          "ingredientId": "sut",
+          "amount": 2,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "yumurta",
+          "amount": 2,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "un",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "tereyagi",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "beyaz-peynir",
+          "amount": 150,
+          "unit": "gr"
+        },
+        {
+          "ingredientId": "kasar-peyniri",
+          "amount": 100,
+          "unit": "gr",
+          "note": "rendelenmiş"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 3,
+          "unit": "lt"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Makarnayı tuzlu suda yarı pişene kadar 6 dakika haşlayıp süzün.",
+          "text_en": "Boil the pasta in salted water for 6 minutes until half-cooked, then drain.",
+          "timerSec": 360
+        },
+        {
+          "order": 2,
+          "text_tr": "Tereyağında unu kavurun, sütü ekleyip koyulaşana kadar karıştırın. Ocaktan alıp yumurtaları çırparak ekleyin.",
+          "text_en": "Cook the flour in butter, whisk in the milk until thick, then take off the heat and beat in the eggs."
+        },
+        {
+          "order": 3,
+          "text_tr": "Makarna, sos ve beyaz peyniri karıştırıp tepsiye yayın, üzerine kaşar serpin.",
+          "text_en": "Mix the pasta, sauce and white cheese, spread in a dish and top with kashar."
+        },
+        {
+          "order": 4,
+          "text_tr": "180°C fırında üzeri kızarana kadar 30 dakika pişirin.",
+          "text_en": "Bake at 180°C for 30 minutes until golden on top.",
+          "timerSec": 1800
+        }
+      ],
+      "tips_tr": ["Biraz ılınınca dilimlerseniz dağılmaz."],
+      "tips_en": ["Let it cool a little before slicing so it holds together."],
+      "serving_tr": "Ayran ve salatayla.",
+      "serving_en": "With ayran and salad.",
+      "pairsWith": [],
+      "weight": "heavy",
+      "tags": ["çocuklar sever", "fırın"],
       "imageUrl": null,
       "reviewStatus": "draft"
     }

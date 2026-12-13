@@ -8,27 +8,73 @@
       "name_en": "İmam Bayıldı (Stuffed Eggplant in Olive Oil)",
       "description_tr": "Soğan, domates ve sarımsakla doldurulmuş, zeytinyağında pişmiş patlıcan. Soğuk servis edilir.",
       "description_en": "Eggplants filled with onion, tomato and garlic, slowly cooked in olive oil and served cold.",
-      "mealType": ["zeytinyagli"],
+      "mealType": ["zeytinyagli", "ana-yemek"],
       "region": "Ege",
       "season": ["yaz", "sonbahar"],
       "difficulty": 2,
       "prepMin": 25,
       "cookMin": 45,
       "servings": 4,
-      "diet": { "vegetarian": true, "vegan": true, "glutenFree": true },
+      "diet": {
+        "vegetarian": true,
+        "vegan": true,
+        "glutenFree": true
+      },
       "meatType": "yok",
       "mainIngredient": "patlican",
       "ingredients": [
-        { "ingredientId": "patlican", "amount": 4, "unit": "adet", "note": "kemer patlıcan" },
-        { "ingredientId": "sogan", "amount": 3, "unit": "adet", "note": "piyazlık doğranmış" },
-        { "ingredientId": "sarimsak", "amount": 6, "unit": "diş" },
-        { "ingredientId": "domates", "amount": 3, "unit": "adet" },
-        { "ingredientId": "sivri-biber", "amount": 2, "unit": "adet" },
-        { "ingredientId": "maydanoz", "amount": 0.5, "unit": "demet" },
-        { "ingredientId": "zeytinyagi", "amount": 0.75, "unit": "su bardağı" },
-        { "ingredientId": "seker", "amount": 1, "unit": "çay kaşığı" },
-        { "ingredientId": "su", "amount": 0.5, "unit": "su bardağı" },
-        { "ingredientId": "tuz", "amount": 1, "unit": "tatlı kaşığı" }
+        {
+          "ingredientId": "patlican",
+          "amount": 4,
+          "unit": "adet",
+          "note": "kemer patlıcan"
+        },
+        {
+          "ingredientId": "sogan",
+          "amount": 3,
+          "unit": "adet",
+          "note": "piyazlık doğranmış"
+        },
+        {
+          "ingredientId": "sarimsak",
+          "amount": 6,
+          "unit": "diş"
+        },
+        {
+          "ingredientId": "domates",
+          "amount": 3,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "sivri-biber",
+          "amount": 2,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "maydanoz",
+          "amount": 0.5,
+          "unit": "demet"
+        },
+        {
+          "ingredientId": "zeytinyagi",
+          "amount": 0.75,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "seker",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 0.5,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        }
       ],
       "steps": [
         {
@@ -96,17 +142,49 @@
       "prepMin": 15,
       "cookMin": 45,
       "servings": 4,
-      "diet": { "vegetarian": true, "vegan": true, "glutenFree": true },
+      "diet": {
+        "vegetarian": true,
+        "vegan": true,
+        "glutenFree": true
+      },
       "meatType": "yok",
       "mainIngredient": "taze-fasulye",
       "ingredients": [
-        { "ingredientId": "taze-fasulye", "amount": 750, "unit": "gr" },
-        { "ingredientId": "sogan", "amount": 2, "unit": "adet" },
-        { "ingredientId": "domates", "amount": 3, "unit": "adet" },
-        { "ingredientId": "zeytinyagi", "amount": 0.5, "unit": "su bardağı" },
-        { "ingredientId": "seker", "amount": 1, "unit": "tatlı kaşığı" },
-        { "ingredientId": "su", "amount": 0.5, "unit": "su bardağı" },
-        { "ingredientId": "tuz", "amount": 1, "unit": "tatlı kaşığı" }
+        {
+          "ingredientId": "taze-fasulye",
+          "amount": 750,
+          "unit": "gr"
+        },
+        {
+          "ingredientId": "sogan",
+          "amount": 2,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "domates",
+          "amount": 3,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "zeytinyagi",
+          "amount": 0.5,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "seker",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 0.5,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        }
       ],
       "steps": [
         {
@@ -145,6 +223,716 @@
       "pairsWith": ["izmir-kofte", "pirinc-pilavi"],
       "weight": "light",
       "tags": ["zeytinyağlı", "vegan", "yaz"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "zeytinyagli-yaprak-sarma",
+      "slug": "zeytinyagli-yaprak-sarma",
+      "name_tr": "Zeytinyağlı Yaprak Sarma",
+      "name_en": "Vine Leaves Stuffed with Rice",
+      "description_tr": "Çam fıstıklı, kuş üzümlü, baharatlı pirinçle sarılan soğuk yaprak sarma.",
+      "description_en": "Vine leaves rolled around spiced rice with pine nuts and currants, cooked in olive oil and served cold.",
+      "mealType": ["zeytinyagli"],
+      "region": "Ege",
+      "season": ["ilkbahar", "yaz", "sonbahar", "kis"],
+      "difficulty": 3,
+      "prepMin": 60,
+      "cookMin": 45,
+      "servings": 8,
+      "diet": {
+        "vegetarian": true,
+        "vegan": true,
+        "glutenFree": true
+      },
+      "meatType": "yok",
+      "mainIngredient": "asma-yapragi",
+      "ingredients": [
+        {
+          "ingredientId": "asma-yapragi",
+          "amount": 300,
+          "unit": "gr",
+          "note": "salamura"
+        },
+        {
+          "ingredientId": "pirinc",
+          "amount": 1.5,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "sogan",
+          "amount": 3,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "cam-fistigi",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "kus-uzumu",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "domates-salcasi",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        {
+          "ingredientId": "tarcin",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "yenibahar",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "kuru-nane",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        {
+          "ingredientId": "seker",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        {
+          "ingredientId": "zeytinyagi",
+          "amount": 0.75,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "limon",
+          "amount": 1,
+          "unit": "adet",
+          "note": "suyu"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 2.5,
+          "unit": "su bardağı",
+          "note": "sıcak"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Yaprakları kaynar suda 2 dakika haşlayıp soğuk sudan geçirin.",
+          "text_en": "Blanch the leaves in boiling water for 2 minutes and rinse in cold water.",
+          "timerSec": 120
+        },
+        {
+          "order": 2,
+          "text_tr": "Zeytinyağının yarısında soğanı 8 dakika kavurun, çam fıstığını ekleyip 2 dakika çevirin.",
+          "text_en": "Cook the onions in half the olive oil for 8 minutes, add the pine nuts and stir 2 more minutes.",
+          "timerSec": 600
+        },
+        {
+          "order": 3,
+          "text_tr": "Pirinç, salça, kuş üzümü, baharatlar, şeker ve tuzu ekleyip 1 su bardağı suyla pirinç suyunu çekene kadar pişirin. Soğutun.",
+          "text_en": "Add the rice, tomato paste, currants, spices, sugar and salt with 1 cup of water and cook until absorbed. Let cool."
+        },
+        {
+          "order": 4,
+          "text_tr": "Yaprakları harçla ince ince sarın, tencereye sık dizin.",
+          "text_en": "Roll the leaves thinly around the filling and pack them tightly in a pot."
+        },
+        {
+          "order": 5,
+          "text_tr": "Kalan yağ, limon ve sıcak suyu ekleyip ters tabak kapatın. Kısık ateşte 40 dakika pişirin, tencerede soğutun.",
+          "text_en": "Add the remaining oil, lemon juice and hot water, weigh down with a plate, and cook on low heat for 40 minutes. Cool in the pot.",
+          "timerSec": 2400
+        }
+      ],
+      "tips_tr": ["Sarmalar ne kadar ince sarılırsa o kadar zarif olur."],
+      "tips_en": ["The thinner you roll them, the more elegant they are."],
+      "serving_tr": "Soğuk, limon dilimleriyle.",
+      "serving_en": "Cold, with lemon wedges.",
+      "pairsWith": [],
+      "weight": "medium",
+      "tags": ["zeytinyağlı", "vegan", "misafir"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "zeytinyagli-enginar",
+      "slug": "zeytinyagli-enginar",
+      "name_tr": "Zeytinyağlı Enginar",
+      "name_en": "Artichokes in Olive Oil",
+      "description_tr": "Bezelye, havuç ve dereotuyla pişen, limonlu bahar enginarı.",
+      "description_en": "Spring artichoke hearts with peas, carrots and dill, cooked in lemony olive oil.",
+      "mealType": ["zeytinyagli"],
+      "region": "Ege",
+      "season": ["ilkbahar"],
+      "difficulty": 2,
+      "prepMin": 20,
+      "cookMin": 35,
+      "servings": 4,
+      "diet": {
+        "vegetarian": true,
+        "vegan": true,
+        "glutenFree": true
+      },
+      "meatType": "yok",
+      "mainIngredient": "enginar",
+      "ingredients": [
+        {
+          "ingredientId": "enginar",
+          "amount": 6,
+          "unit": "adet",
+          "note": "temizlenmiş çanak"
+        },
+        {
+          "ingredientId": "bezelye",
+          "amount": 1,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "havuc",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "patates",
+          "amount": 1,
+          "unit": "adet",
+          "optional": true
+        },
+        {
+          "ingredientId": "yesil-sogan",
+          "amount": 4,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "dereotu",
+          "amount": 0.5,
+          "unit": "demet"
+        },
+        {
+          "ingredientId": "limon",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "zeytinyagi",
+          "amount": 0.5,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "seker",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        {
+          "ingredientId": "un",
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 1.5,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Enginarları un ve limonlu suda bekletin ki kararmasınlar.",
+          "text_en": "Keep the artichokes in water with flour and lemon juice so they don't darken."
+        },
+        {
+          "order": 2,
+          "text_tr": "Zeytinyağında yeşil soğan ve havucu 3 dakika çevirin, bezelyeyi ekleyin.",
+          "text_en": "Sauté the spring onions and carrot in olive oil for 3 minutes, then add the peas.",
+          "timerSec": 180
+        },
+        {
+          "order": 3,
+          "text_tr": "Enginarları tencereye dizip ortalarına sebzeleri koyun. Su, şeker, tuz ve yarım limonun suyunu ekleyin.",
+          "text_en": "Arrange the artichokes in the pot and fill their centres with the vegetables. Add the water, sugar, salt and the juice of half a lemon."
+        },
+        {
+          "order": 4,
+          "text_tr": "Kapağı kapalı, kısık ateşte 30 dakika pişirin. Dereotu serpip tencerede soğutun.",
+          "text_en": "Cover and cook on low heat for 30 minutes. Sprinkle with dill and cool in the pot.",
+          "timerSec": 1800
+        }
+      ],
+      "tips_tr": ["Enginar kesildiği anda limonlu suya girmeli."],
+      "tips_en": ["Put the artichokes into lemon water the moment they're cut."],
+      "serving_tr": "Soğuk, dereotuyla.",
+      "serving_en": "Cold, with fresh dill.",
+      "pairsWith": [],
+      "weight": "light",
+      "tags": ["bahar", "zeytinyağlı", "vegan"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "barbunya-pilaki",
+      "slug": "barbunya-pilaki",
+      "name_tr": "Barbunya Pilaki",
+      "name_en": "Borlotti Beans in Olive Oil",
+      "description_tr": "Havuç, patates ve sarımsakla zeytinyağında pişen soğuk barbunya.",
+      "description_en": "Borlotti beans cooked with carrot, potato and garlic in olive oil, served cold.",
+      "mealType": ["zeytinyagli"],
+      "region": "Marmara",
+      "season": ["yaz", "sonbahar", "kis"],
+      "difficulty": 1,
+      "prepMin": 15,
+      "cookMin": 50,
+      "servings": 5,
+      "diet": {
+        "vegetarian": true,
+        "vegan": true,
+        "glutenFree": true
+      },
+      "meatType": "yok",
+      "mainIngredient": "barbunya",
+      "ingredients": [
+        {
+          "ingredientId": "barbunya",
+          "amount": 2,
+          "unit": "su bardağı",
+          "note": "taze veya ıslatılmış kuru"
+        },
+        {
+          "ingredientId": "sogan",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "havuc",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "patates",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "sarimsak",
+          "amount": 4,
+          "unit": "diş"
+        },
+        {
+          "ingredientId": "domates",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "domates-salcasi",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        {
+          "ingredientId": "zeytinyagi",
+          "amount": 0.5,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "seker",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 2,
+          "unit": "su bardağı",
+          "note": "sıcak"
+        },
+        {
+          "ingredientId": "maydanoz",
+          "amount": 0.5,
+          "unit": "demet"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Kuru barbunya kullanıyorsanız 30 dakika ön haşlama yapın.",
+          "text_en": "If using dried beans, pre-boil them for 30 minutes.",
+          "timerSec": 1800
+        },
+        {
+          "order": 2,
+          "text_tr": "Zeytinyağında soğan ve sarımsağı 3 dakika kavurun, salça ve domatesi ekleyin.",
+          "text_en": "Sauté the onion and garlic in olive oil for 3 minutes, then add the tomato paste and tomato.",
+          "timerSec": 180
+        },
+        {
+          "order": 3,
+          "text_tr": "Barbunya, küp havuç, patates, şeker, tuz ve sıcak suyu ekleyip kısık ateşte 40 dakika pişirin.",
+          "text_en": "Add the beans, diced carrot and potato, sugar, salt and hot water and simmer for 40 minutes.",
+          "timerSec": 2400
+        },
+        {
+          "order": 4,
+          "text_tr": "Tencerede soğutup maydanozla servis edin.",
+          "text_en": "Cool in the pot and serve with parsley."
+        }
+      ],
+      "tips_tr": ["Barbunyanın kabuğu sertleşmesin diye tuzu pişmeye yakın ekleyebilirsiniz."],
+      "tips_en": ["Add the salt towards the end so the bean skins stay tender."],
+      "serving_tr": "Soğuk, limon sıkarak.",
+      "serving_en": "Cold, with a squeeze of lemon.",
+      "pairsWith": [],
+      "weight": "medium",
+      "tags": ["zeytinyağlı", "vegan", "meyhane"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "zeytinyagli-pirasa",
+      "slug": "zeytinyagli-pirasa",
+      "name_tr": "Zeytinyağlı Pırasa",
+      "name_en": "Leeks in Olive Oil",
+      "description_tr": "Havuç ve bir avuç pirinçle pişen, limonlu kış zeytinyağlısı.",
+      "description_en": "A winter olive-oil dish of leeks with carrot and a little rice, finished with lemon.",
+      "mealType": ["zeytinyagli"],
+      "region": "Genel",
+      "season": ["kis", "sonbahar"],
+      "difficulty": 1,
+      "prepMin": 15,
+      "cookMin": 30,
+      "servings": 4,
+      "diet": {
+        "vegetarian": true,
+        "vegan": true,
+        "glutenFree": true
+      },
+      "meatType": "yok",
+      "mainIngredient": "pirasa",
+      "ingredients": [
+        {
+          "ingredientId": "pirasa",
+          "amount": 1,
+          "unit": "kg"
+        },
+        {
+          "ingredientId": "havuc",
+          "amount": 2,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "sogan",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "pirinc",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "zeytinyagi",
+          "amount": 0.5,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "seker",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "limon",
+          "amount": 0.5,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 1,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Pırasaları 2 cm'lik halkalar halinde doğrayıp iyice yıkayın.",
+          "text_en": "Slice the leeks into 2 cm rounds and wash them thoroughly."
+        },
+        {
+          "order": 2,
+          "text_tr": "Zeytinyağında soğan ve havucu 5 dakika çevirin.",
+          "text_en": "Cook the onion and carrot in olive oil for 5 minutes.",
+          "timerSec": 300
+        },
+        {
+          "order": 3,
+          "text_tr": "Pırasa, pirinç, şeker, tuz ve suyu ekleyip kapağı kapalı 25 dakika pişirin.",
+          "text_en": "Add the leeks, rice, sugar, salt and water. Cover and cook for 25 minutes.",
+          "timerSec": 1500
+        },
+        {
+          "order": 4,
+          "text_tr": "Limon suyunu ekleyip tencerede soğutun.",
+          "text_en": "Add the lemon juice and let it cool in the pot."
+        }
+      ],
+      "tips_tr": ["Pırasanın katları arasında toprak kalır; halkaları suda bekleterek yıkayın."],
+      "tips_en": ["Soil hides between leek layers, so soak the slices before rinsing."],
+      "serving_tr": "Soğuk, limonla.",
+      "serving_en": "Cold, with lemon.",
+      "pairsWith": [],
+      "weight": "light",
+      "tags": ["kış", "zeytinyağlı", "vegan"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "zeytinyagli-biber-dolmasi",
+      "slug": "zeytinyagli-biber-dolmasi",
+      "name_tr": "Zeytinyağlı Biber Dolması",
+      "name_en": "Peppers Stuffed with Spiced Rice",
+      "description_tr": "Çam fıstıklı, kuş üzümlü pirinçle doldurulup soğuk yenen biberler.",
+      "description_en": "Peppers filled with rice, pine nuts and currants, cooked in olive oil and eaten cold.",
+      "mealType": ["zeytinyagli"],
+      "region": "Marmara",
+      "season": ["yaz", "sonbahar"],
+      "difficulty": 2,
+      "prepMin": 30,
+      "cookMin": 40,
+      "servings": 6,
+      "diet": {
+        "vegetarian": true,
+        "vegan": true,
+        "glutenFree": true
+      },
+      "meatType": "yok",
+      "mainIngredient": "dolmalik-biber",
+      "ingredients": [
+        {
+          "ingredientId": "dolmalik-biber",
+          "amount": 10,
+          "unit": "adet",
+          "note": "küçük"
+        },
+        {
+          "ingredientId": "pirinc",
+          "amount": 1.5,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "sogan",
+          "amount": 2,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "cam-fistigi",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "kus-uzumu",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "domates",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "tarcin",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "yenibahar",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "kuru-nane",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        {
+          "ingredientId": "seker",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        {
+          "ingredientId": "zeytinyagi",
+          "amount": 0.5,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 2,
+          "unit": "su bardağı",
+          "note": "sıcak"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Soğanı zeytinyağında 6 dakika kavurun, çam fıstığını ekleyip 2 dakika çevirin.",
+          "text_en": "Cook the onion in olive oil for 6 minutes, add the pine nuts and stir 2 more minutes.",
+          "timerSec": 480
+        },
+        {
+          "order": 2,
+          "text_tr": "Pirinç, kuş üzümü, baharatlar, şeker ve tuzu ekleyip 1 su bardağı suyla 5 dakika pişirin.",
+          "text_en": "Add the rice, currants, spices, sugar and salt with 1 cup of water and cook for 5 minutes.",
+          "timerSec": 300
+        },
+        {
+          "order": 3,
+          "text_tr": "Biberleri harçla doldurup domates dilimiyle kapatın, tencereye dizin.",
+          "text_en": "Fill the peppers, cap each with a tomato slice and stand them in a pot."
+        },
+        {
+          "order": 4,
+          "text_tr": "Kalan sıcak suyu ekleyip kısık ateşte 35 dakika pişirin. Tencerede soğutun.",
+          "text_en": "Add the remaining hot water and cook on low heat for 35 minutes. Cool in the pot.",
+          "timerSec": 2100
+        }
+      ],
+      "tips_tr": ["Harcı yarı pişmiş haliyle doldurun; pirinç tencerede pişmeye devam eder."],
+      "tips_en": ["Stuff the peppers with half-cooked rice; it finishes cooking in the pot."],
+      "serving_tr": "Soğuk, limonla.",
+      "serving_en": "Cold, with lemon.",
+      "pairsWith": [],
+      "weight": "medium",
+      "tags": ["zeytinyağlı", "vegan", "yaz"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "zeytinyagli-kereviz",
+      "slug": "zeytinyagli-kereviz",
+      "name_tr": "Zeytinyağlı Kereviz",
+      "name_en": "Celeriac in Olive Oil",
+      "description_tr": "Havuç ve patatesle limonlu sosta pişen kış kerevizi.",
+      "description_en": "Celeriac with carrot and potato in a lemony olive-oil sauce, a winter classic.",
+      "mealType": ["zeytinyagli"],
+      "region": "Marmara",
+      "season": ["kis"],
+      "difficulty": 1,
+      "prepMin": 20,
+      "cookMin": 30,
+      "servings": 4,
+      "diet": {
+        "vegetarian": true,
+        "vegan": true,
+        "glutenFree": true
+      },
+      "meatType": "yok",
+      "mainIngredient": "kereviz",
+      "ingredients": [
+        {
+          "ingredientId": "kereviz",
+          "amount": 2,
+          "unit": "adet",
+          "note": "orta boy"
+        },
+        {
+          "ingredientId": "havuc",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "patates",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "sogan",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "limon",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "zeytinyagi",
+          "amount": 0.5,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "seker",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        {
+          "ingredientId": "dereotu",
+          "amount": 0.25,
+          "unit": "demet"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 1.5,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Kerevizleri soyup iri küp doğrayın ve limonlu suda bekletin.",
+          "text_en": "Peel the celeriac, cut into large cubes and keep in lemon water."
+        },
+        {
+          "order": 2,
+          "text_tr": "Zeytinyağında soğanı 3 dakika çevirin, havuç ve patatesi ekleyin.",
+          "text_en": "Sauté the onion in olive oil for 3 minutes, then add the carrot and potato.",
+          "timerSec": 180
+        },
+        {
+          "order": 3,
+          "text_tr": "Kereviz, şeker, tuz, limon suyu ve suyu ekleyip kapağı kapalı 25 dakika pişirin.",
+          "text_en": "Add the celeriac, sugar, salt, lemon juice and water. Cover and cook for 25 minutes.",
+          "timerSec": 1500
+        },
+        {
+          "order": 4,
+          "text_tr": "Dereotu serpip tencerede soğutun.",
+          "text_en": "Sprinkle with dill and cool in the pot."
+        }
+      ],
+      "tips_tr": ["Kereviz kesilince çabuk kararır; limonlu suyu hazır tutun."],
+      "tips_en": ["Celeriac browns quickly once cut, so have the lemon water ready."],
+      "serving_tr": "Soğuk, dereotuyla.",
+      "serving_en": "Cold, with dill.",
+      "pairsWith": [],
+      "weight": "light",
+      "tags": ["kış", "zeytinyağlı", "vegan"],
       "imageUrl": null,
       "reviewStatus": "draft"
     }

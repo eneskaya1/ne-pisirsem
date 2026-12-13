@@ -15,13 +15,30 @@
       "prepMin": 5,
       "cookMin": 12,
       "servings": 2,
-      "diet": { "vegetarian": true, "vegan": false, "glutenFree": true },
+      "diet": {
+        "vegetarian": true,
+        "vegan": false,
+        "glutenFree": true
+      },
       "meatType": "yok",
       "mainIngredient": "yumurta",
       "ingredients": [
-        { "ingredientId": "yumurta", "amount": 4, "unit": "adet" },
-        { "ingredientId": "domates", "amount": 3, "unit": "adet", "note": "olgun" },
-        { "ingredientId": "sivri-biber", "amount": 3, "unit": "adet" },
+        {
+          "ingredientId": "yumurta",
+          "amount": 4,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "domates",
+          "amount": 3,
+          "unit": "adet",
+          "note": "olgun"
+        },
+        {
+          "ingredientId": "sivri-biber",
+          "amount": 3,
+          "unit": "adet"
+        },
         {
           "ingredientId": "sogan",
           "amount": 1,
@@ -29,10 +46,26 @@
           "note": "isteğe bağlı",
           "optional": true
         },
-        { "ingredientId": "tereyagi", "amount": 1, "unit": "yemek kaşığı" },
-        { "ingredientId": "sivi-yag", "amount": 1, "unit": "yemek kaşığı" },
-        { "ingredientId": "tuz", "amount": 0.5, "unit": "çay kaşığı" },
-        { "ingredientId": "pul-biber", "amount": 0.5, "unit": "çay kaşığı" }
+        {
+          "ingredientId": "tereyagi",
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "sivi-yag",
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "pul-biber",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        }
       ],
       "steps": [
         {
@@ -94,14 +127,34 @@
       "prepMin": 2,
       "cookMin": 8,
       "servings": 2,
-      "diet": { "vegetarian": false, "vegan": false, "glutenFree": true },
+      "diet": {
+        "vegetarian": false,
+        "vegan": false,
+        "glutenFree": true
+      },
       "meatType": "dana",
       "mainIngredient": "sucuk",
       "ingredients": [
-        { "ingredientId": "sucuk", "amount": 100, "unit": "gr" },
-        { "ingredientId": "yumurta", "amount": 4, "unit": "adet" },
-        { "ingredientId": "tereyagi", "amount": 1, "unit": "tatlı kaşığı" },
-        { "ingredientId": "tuz", "amount": 1, "unit": "tutam" }
+        {
+          "ingredientId": "sucuk",
+          "amount": 100,
+          "unit": "gr"
+        },
+        {
+          "ingredientId": "yumurta",
+          "amount": 4,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "tereyagi",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "tutam"
+        }
       ],
       "steps": [
         {
@@ -151,23 +204,55 @@
       "prepMin": 5,
       "cookMin": 10,
       "servings": 2,
-      "diet": { "vegetarian": true, "vegan": false, "glutenFree": true },
+      "diet": {
+        "vegetarian": true,
+        "vegan": false,
+        "glutenFree": true
+      },
       "meatType": "yok",
       "mainIngredient": "yumurta",
       "ingredients": [
-        { "ingredientId": "yumurta", "amount": 4, "unit": "adet" },
+        {
+          "ingredientId": "yumurta",
+          "amount": 4,
+          "unit": "adet"
+        },
         {
           "ingredientId": "yogurt",
           "amount": 1.5,
           "unit": "su bardağı",
           "note": "oda sıcaklığında"
         },
-        { "ingredientId": "sarimsak", "amount": 1, "unit": "diş" },
-        { "ingredientId": "sirke", "amount": 2, "unit": "yemek kaşığı" },
-        { "ingredientId": "tereyagi", "amount": 2, "unit": "yemek kaşığı" },
-        { "ingredientId": "pul-biber", "amount": 1, "unit": "çay kaşığı" },
-        { "ingredientId": "tuz", "amount": 0.5, "unit": "çay kaşığı" },
-        { "ingredientId": "su", "amount": 1, "unit": "lt" }
+        {
+          "ingredientId": "sarimsak",
+          "amount": 1,
+          "unit": "diş"
+        },
+        {
+          "ingredientId": "sirke",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "tereyagi",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "pul-biber",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 1,
+          "unit": "lt"
+        }
       ],
       "steps": [
         {
@@ -210,6 +295,328 @@
       "pairsWith": [],
       "weight": "light",
       "tags": ["kahvaltı", "saray mutfağı"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "pisi",
+      "slug": "pisi",
+      "name_tr": "Pişi",
+      "name_en": "Pişi (Fried Dough)",
+      "description_tr": "Mayalı hamurdan kızartılan, kabarık ve yumuşacık kahvaltılık.",
+      "description_en": "Puffy rounds of yeasted dough fried until golden, a weekend breakfast treat.",
+      "mealType": ["kahvalti"],
+      "region": "Genel",
+      "season": ["ilkbahar", "yaz", "sonbahar", "kis"],
+      "difficulty": 2,
+      "prepMin": 60,
+      "cookMin": 15,
+      "servings": 4,
+      "diet": {
+        "vegetarian": true,
+        "vegan": true,
+        "glutenFree": false
+      },
+      "meatType": "yok",
+      "mainIngredient": "un",
+      "ingredients": [
+        {
+          "ingredientId": "un",
+          "amount": 3,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "kuru-maya",
+          "amount": 1,
+          "unit": "paket"
+        },
+        {
+          "ingredientId": "seker",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 1.25,
+          "unit": "su bardağı",
+          "note": "ılık"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "sivi-yag",
+          "amount": 2,
+          "unit": "su bardağı",
+          "note": "kızartmak için"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Maya ve şekeri ılık suda eritin. Un ve tuzu ekleyip yumuşak bir hamur yoğurun.",
+          "text_en": "Dissolve the yeast and sugar in the warm water. Add the flour and salt and knead a soft dough."
+        },
+        {
+          "order": 2,
+          "text_tr": "Üzerini örtüp ılık yerde 45 dakika mayalandırın.",
+          "text_en": "Cover and leave in a warm place to rise for 45 minutes.",
+          "timerSec": 2700
+        },
+        {
+          "order": 3,
+          "text_tr": "Yağlı elle ceviz büyüklüğünde parçalar koparıp elinizde inceltin, ortasını parmakla delin.",
+          "text_en": "With oiled hands, pull off walnut-sized pieces, flatten them and poke a hole in the middle."
+        },
+        {
+          "order": 4,
+          "text_tr": "Kızgın yağda iki yüzünü 1-2 dakika kızartıp kağıt havluya alın.",
+          "text_en": "Fry in hot oil for 1–2 minutes per side and drain on paper towels.",
+          "timerSec": 90
+        }
+      ],
+      "tips_tr": ["Yağ yeterince kızgın değilse pişi yağ çeker."],
+      "tips_en": ["If the oil isn't hot enough, the pişi soaks it up."],
+      "serving_tr": "Beyaz peynir, reçel ve çayla sıcak servis edin.",
+      "serving_en": "Serve hot with white cheese, jam and tea.",
+      "pairsWith": [],
+      "weight": "medium",
+      "tags": ["hafta sonu", "kahvaltı", "vegan"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "kuymak",
+      "slug": "kuymak",
+      "name_tr": "Kuymak",
+      "name_en": "Kuymak (Cheese Cornmeal)",
+      "description_tr": "Mısır unu, tereyağı ve kolot peyniriyle yapılan, uzayan Karadeniz kahvaltısı.",
+      "description_en": "A Black Sea breakfast of cornmeal cooked in butter with stretchy cheese.",
+      "mealType": ["kahvalti"],
+      "region": "Karadeniz",
+      "season": ["sonbahar", "kis", "ilkbahar"],
+      "difficulty": 2,
+      "prepMin": 5,
+      "cookMin": 15,
+      "servings": 3,
+      "diet": {
+        "vegetarian": true,
+        "vegan": false,
+        "glutenFree": true
+      },
+      "meatType": "yok",
+      "mainIngredient": "misir-unu",
+      "ingredients": [
+        {
+          "ingredientId": "tereyagi",
+          "amount": 3,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "misir-unu",
+          "amount": 3,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "kasar-peyniri",
+          "amount": 200,
+          "unit": "gr",
+          "note": "kolot veya tel peynir"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 1,
+          "unit": "su bardağı",
+          "note": "ılık"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "tutam"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Tereyağını tavada eritip mısır ununu kokusu çıkana kadar 2 dakika kavurun.",
+          "text_en": "Melt the butter in a pan and toast the cornmeal for 2 minutes until fragrant.",
+          "timerSec": 120
+        },
+        {
+          "order": 2,
+          "text_tr": "Suyu ekleyip koyulaşana kadar karıştırın.",
+          "text_en": "Add the water and stir until it thickens."
+        },
+        {
+          "order": 3,
+          "text_tr": "Peyniri ekleyin; peynir eriyip yağını salana kadar karıştırmadan 8 dakika kısık ateşte pişirin.",
+          "text_en": "Add the cheese and cook on low heat without stirring for 8 minutes, until it melts and releases its butter.",
+          "timerSec": 480
+        }
+      ],
+      "tips_tr": ["Peyniri ekledikten sonra karıştırmayın; uzaması böyle olur."],
+      "tips_en": ["Don't stir after adding the cheese; that's how it gets its stretch."],
+      "serving_tr": "Tavada, ekmek banarak.",
+      "serving_en": "Straight from the pan, with bread for dipping.",
+      "pairsWith": [],
+      "weight": "heavy",
+      "tags": ["karadeniz", "kahvaltı"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "patatesli-yumurta",
+      "slug": "patatesli-yumurta",
+      "name_tr": "Patatesli Yumurta",
+      "name_en": "Eggs with Potatoes",
+      "description_tr": "Küp patatesler kızarınca üzerine yumurta kırılan pratik kahvaltılık.",
+      "description_en": "Diced potatoes fried until golden, then cooked with eggs. A quick, filling breakfast.",
+      "mealType": ["kahvalti"],
+      "region": "Genel",
+      "season": ["ilkbahar", "yaz", "sonbahar", "kis"],
+      "difficulty": 1,
+      "prepMin": 5,
+      "cookMin": 15,
+      "servings": 2,
+      "diet": {
+        "vegetarian": true,
+        "vegan": false,
+        "glutenFree": true
+      },
+      "meatType": "yok",
+      "mainIngredient": "patates",
+      "ingredients": [
+        {
+          "ingredientId": "patates",
+          "amount": 2,
+          "unit": "adet",
+          "note": "küp doğranmış"
+        },
+        {
+          "ingredientId": "yumurta",
+          "amount": 3,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "sogan",
+          "amount": 0.5,
+          "unit": "adet",
+          "optional": true
+        },
+        {
+          "ingredientId": "sivi-yag",
+          "amount": 3,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "pul-biber",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Patatesleri yağda, ara ara çevirerek yumuşayıp kızarana kadar 10 dakika pişirin.",
+          "text_en": "Cook the potatoes in the oil, turning now and then, for 10 minutes until tender and golden.",
+          "timerSec": 600
+        },
+        {
+          "order": 2,
+          "text_tr": "Kullanıyorsanız soğanı ekleyip 2 dakika çevirin.",
+          "text_en": "If using, add the onion and cook 2 minutes.",
+          "timerSec": 120
+        },
+        {
+          "order": 3,
+          "text_tr": "Yumurtaları kırın, tuz ve pul biberi serpip kapağı kapalı 3 dakika pişirin.",
+          "text_en": "Crack in the eggs, season with salt and chili flakes, cover and cook for 3 minutes.",
+          "timerSec": 180
+        }
+      ],
+      "tips_tr": ["Patatesleri tavaya tek kat yayın ki kızarsın, haşlanmasın."],
+      "tips_en": ["Spread the potatoes in a single layer so they fry instead of steaming."],
+      "serving_tr": "Domates ve çayla.",
+      "serving_en": "With tomatoes and tea.",
+      "pairsWith": [],
+      "weight": "medium",
+      "tags": ["pratik", "ekonomik", "kahvaltı"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "murtuga",
+      "slug": "murtuga",
+      "name_tr": "Murtuğa",
+      "name_en": "Murtuğa (Van Butter-Flour Scramble)",
+      "description_tr": "Tereyağında kavrulan un ve yumurtayla yapılan Van kahvaltısı.",
+      "description_en": "A breakfast from Van: flour toasted in butter, then scrambled with eggs.",
+      "mealType": ["kahvalti"],
+      "region": "Doğu Anadolu",
+      "season": ["sonbahar", "kis"],
+      "difficulty": 1,
+      "prepMin": 2,
+      "cookMin": 10,
+      "servings": 2,
+      "diet": {
+        "vegetarian": true,
+        "vegan": false,
+        "glutenFree": false
+      },
+      "meatType": "yok",
+      "mainIngredient": "tereyagi",
+      "ingredients": [
+        {
+          "ingredientId": "tereyagi",
+          "amount": 3,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "un",
+          "amount": 3,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "yumurta",
+          "amount": 3,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Tereyağını eritip unu ekleyin, rengi hafif dönene kadar 5 dakika kavurun.",
+          "text_en": "Melt the butter, add the flour and toast it for 5 minutes until lightly coloured.",
+          "timerSec": 300
+        },
+        {
+          "order": 2,
+          "text_tr": "Yumurtaları tuzla çırpıp tavaya dökün ve un ile karışıp pişene kadar 3 dakika karıştırın.",
+          "text_en": "Whisk the eggs with the salt, pour them in and stir for 3 minutes until cooked and combined with the flour.",
+          "timerSec": 180
+        }
+      ],
+      "tips_tr": ["Unu yakmadan, sabırla kavurun; lezzeti buradan gelir."],
+      "tips_en": [
+        "Toast the flour patiently without burning it; that's where the flavour comes from."
+      ],
+      "serving_tr": "Sıcak, çay ve otlu peynirle.",
+      "serving_en": "Hot, with tea and herbed cheese.",
+      "pairsWith": [],
+      "weight": "heavy",
+      "tags": ["van", "kahvaltı", "kış"],
       "imageUrl": null,
       "reviewStatus": "draft"
     }

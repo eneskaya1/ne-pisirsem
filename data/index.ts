@@ -3,6 +3,7 @@ import type { Ingredient, IngredientFile, Recipe, RecipeFile } from '../src/type
 import ingredientsFile from './ingredients.v1.json';
 import anaYemek from './recipes/v1/ana-yemek.json';
 import corba from './recipes/v1/corba.json';
+import hamurIsi from './recipes/v1/hamur-isi.json';
 import kahvalti from './recipes/v1/kahvalti.json';
 import mezeSalata from './recipes/v1/meze-salata.json';
 import pilavMakarna from './recipes/v1/pilav-makarna.json';
@@ -17,6 +18,7 @@ export const RECIPE_FILES = [
   zeytinyagli,
   pilavMakarna,
   mezeSalata,
+  hamurIsi,
   tatli,
 ] as unknown as RecipeFile[];
 

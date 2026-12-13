@@ -129,7 +129,6 @@
       "aliases": ["vanilya", "vanilla"],
       "isPantryStaple": false
     },
-
     {
       "id": "sogan",
       "name_tr": "Kuru soğan",
@@ -362,7 +361,6 @@
       "aliases": ["pomegranate"],
       "isPantryStaple": false
     },
-
     {
       "id": "dana-kusbasi",
       "name_tr": "Dana kuşbaşı",
@@ -435,7 +433,6 @@
       "aliases": ["egg", "eggs"],
       "isPantryStaple": false
     },
-
     {
       "id": "sut",
       "name_tr": "Süt",
@@ -469,6 +466,14 @@
       "isPantryStaple": false
     },
     {
+      "id": "kaymak",
+      "name_tr": "Kaymak",
+      "name_en": "Clotted cream (kaymak)",
+      "category": "sut-urunleri",
+      "aliases": ["clotted cream"],
+      "isPantryStaple": false
+    },
+    {
       "id": "beyaz-peynir",
       "name_tr": "Beyaz peynir",
       "name_en": "White cheese (feta)",
@@ -484,7 +489,6 @@
       "aliases": ["kaşar", "kolot peyniri", "telli peynir", "cheddar"],
       "isPantryStaple": false
     },
-
     {
       "id": "kirmizi-mercimek",
       "name_tr": "Kırmızı mercimek",
@@ -638,15 +642,6 @@
       "isPantryStaple": false
     },
     {
-      "id": "galeta-unu",
-      "name_tr": "Galeta unu",
-      "name_en": "Breadcrumbs",
-      "category": "tahil",
-      "aliases": ["breadcrumbs"],
-      "isPantryStaple": false
-    },
-
-    {
       "id": "kuru-maya",
       "name_tr": "Kuru maya",
       "name_en": "Dry yeast",
@@ -684,14 +679,6 @@
       "name_en": "Tahini",
       "category": "diger",
       "aliases": ["tahini"],
-      "isPantryStaple": false
-    },
-    {
-      "id": "susam",
-      "name_tr": "Susam",
-      "name_en": "Sesame seeds",
-      "category": "kuruyemis",
-      "aliases": ["sesame"],
       "isPantryStaple": false
     },
     {

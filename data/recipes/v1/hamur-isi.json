@@ -1,0 +1,647 @@
+{
+  "schemaVersion": 1,
+  "recipes": [
+    {
+      "id": "manti",
+      "slug": "manti",
+      "name_tr": "Kayseri Mantısı",
+      "name_en": "Mantı (Turkish Dumplings)",
+      "description_tr": "Küçücük kıymalı hamur bohçaları, sarımsaklı yoğurt ve tereyağlı salçayla.",
+      "description_en": "Tiny meat-filled dumplings topped with garlic yogurt and a paprika butter, from Kayseri.",
+      "mealType": ["hamur-isi", "ana-yemek"],
+      "region": "İç Anadolu",
+      "season": ["ilkbahar", "yaz", "sonbahar", "kis"],
+      "difficulty": 3,
+      "prepMin": 75,
+      "cookMin": 15,
+      "servings": 4,
+      "diet": {
+        "vegetarian": false,
+        "vegan": false,
+        "glutenFree": false
+      },
+      "meatType": "kiyma",
+      "mainIngredient": "kiyma",
+      "ingredients": [
+        {
+          "ingredientId": "un",
+          "amount": 3,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "yumurta",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 0.75,
+          "unit": "su bardağı",
+          "note": "hamur için"
+        },
+        {
+          "ingredientId": "kiyma",
+          "amount": 250,
+          "unit": "gr"
+        },
+        {
+          "ingredientId": "sogan",
+          "amount": 1,
+          "unit": "adet",
+          "note": "rendelenmiş"
+        },
+        {
+          "ingredientId": "yogurt",
+          "amount": 2,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "sarimsak",
+          "amount": 2,
+          "unit": "diş"
+        },
+        {
+          "ingredientId": "tereyagi",
+          "amount": 3,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "domates-salcasi",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        {
+          "ingredientId": "pul-biber",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "kuru-nane",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        {
+          "ingredientId": "karabiber",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Un, yumurta, su ve bir tutam tuzla sert bir hamur yoğurup 30 dakika dinlendirin.",
+          "text_en": "Knead the flour, egg, water and a pinch of salt into a firm dough and rest it for 30 minutes.",
+          "timerSec": 1800
+        },
+        {
+          "order": 2,
+          "text_tr": "Kıyma, soğan, tuz ve karabiberi yoğurun.",
+          "text_en": "Mix the meat with the onion, salt and pepper."
+        },
+        {
+          "order": 3,
+          "text_tr": "Hamuru ince açıp 2 cm'lik kareler kesin. Her kareye nohut kadar iç koyup dört ucunu birleştirin.",
+          "text_en": "Roll the dough thin and cut into 2 cm squares. Put a chickpea-sized bit of filling on each and pinch the four corners together."
+        },
+        {
+          "order": 4,
+          "text_tr": "Mantıları tuzlu kaynar suda 12 dakika haşlayıp süzün.",
+          "text_en": "Boil the dumplings in salted water for 12 minutes and drain.",
+          "timerSec": 720
+        },
+        {
+          "order": 5,
+          "text_tr": "Üzerine sarımsaklı yoğurt dökün; tereyağında salça ve pul biberi kızdırıp gezdirin, nane serpin.",
+          "text_en": "Top with garlic yogurt; sizzle the tomato paste and chili in butter, drizzle it over and sprinkle with mint."
+        }
+      ],
+      "tips_tr": ["Kayseri'de iyi mantının bir kaşığa 40 tane sığması gerektiği söylenir."],
+      "tips_en": ["In Kayseri they say a good mantı is small enough that 40 fit on one spoon."],
+      "serving_tr": "Sumak ve kuru nane ile.",
+      "serving_en": "With sumac and dried mint at the table.",
+      "pairsWith": ["yayla-corbasi"],
+      "weight": "heavy",
+      "tags": ["kayseri", "özel gün", "el emeği"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "sigara-boregi",
+      "slug": "sigara-boregi",
+      "name_tr": "Sigara Böreği",
+      "name_en": "Cheese Rolls (Sigara Böreği)",
+      "description_tr": "Peynirli, maydanozlu ince yufka ruloları; çıtır çıtır kızartılır.",
+      "description_en": "Thin yufka rolled tight around white cheese and parsley, fried until crisp.",
+      "mealType": ["hamur-isi"],
+      "region": "Marmara",
+      "season": ["ilkbahar", "yaz", "sonbahar", "kis"],
+      "difficulty": 1,
+      "prepMin": 20,
+      "cookMin": 15,
+      "servings": 4,
+      "diet": {
+        "vegetarian": true,
+        "vegan": false,
+        "glutenFree": false
+      },
+      "meatType": "yok",
+      "mainIngredient": "yufka",
+      "ingredients": [
+        {
+          "ingredientId": "yufka",
+          "amount": 2,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "beyaz-peynir",
+          "amount": 200,
+          "unit": "gr"
+        },
+        {
+          "ingredientId": "maydanoz",
+          "amount": 0.5,
+          "unit": "demet"
+        },
+        {
+          "ingredientId": "yumurta",
+          "amount": 1,
+          "unit": "adet",
+          "note": "beyazı yapıştırmak için"
+        },
+        {
+          "ingredientId": "sivi-yag",
+          "amount": 1.5,
+          "unit": "su bardağı",
+          "note": "kızartmak için"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Peyniri ezip kıyılmış maydanozla karıştırın.",
+          "text_en": "Crumble the cheese and mix with chopped parsley."
+        },
+        {
+          "order": 2,
+          "text_tr": "Yufkaları 8 üçgen dilime kesin. Geniş kenara iç koyup kenarları içe kıvırarak sıkıca sarın.",
+          "text_en": "Cut each yufka into 8 triangles. Put filling on the wide end, fold in the sides and roll up tightly."
+        },
+        {
+          "order": 3,
+          "text_tr": "Ucunu yumurta akıyla yapıştırın.",
+          "text_en": "Seal the tip with egg white."
+        },
+        {
+          "order": 4,
+          "text_tr": "Kızgın yağda her tarafı altın rengi olana kadar 3 dakika kızartın.",
+          "text_en": "Fry in hot oil for about 3 minutes until golden all over.",
+          "timerSec": 180
+        }
+      ],
+      "tips_tr": ["Yufkalar kurumasın diye nemli bezle örtün."],
+      "tips_en": ["Keep the yufka under a damp cloth so it doesn't dry out."],
+      "serving_tr": "Sıcak, çayla.",
+      "serving_en": "Hot, with tea.",
+      "pairsWith": [],
+      "weight": "medium",
+      "tags": ["çay saati", "misafir", "pratik"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "gozleme",
+      "slug": "gozleme",
+      "name_tr": "Ispanaklı Peynirli Gözleme",
+      "name_en": "Gözleme with Spinach and Cheese",
+      "description_tr": "İnce açılan hamura ıspanak ve peynir konup sacda pişirilen köy gözlemesi.",
+      "description_en": "Thin hand-rolled dough filled with spinach and cheese, cooked on a griddle.",
+      "mealType": ["hamur-isi", "kahvalti"],
+      "region": "İç Anadolu",
+      "season": ["ilkbahar", "sonbahar", "kis"],
+      "difficulty": 2,
+      "prepMin": 40,
+      "cookMin": 20,
+      "servings": 4,
+      "diet": {
+        "vegetarian": true,
+        "vegan": false,
+        "glutenFree": false
+      },
+      "meatType": "yok",
+      "mainIngredient": "ispanak",
+      "ingredients": [
+        {
+          "ingredientId": "un",
+          "amount": 3,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 1,
+          "unit": "su bardağı",
+          "note": "ılık"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "ispanak",
+          "amount": 300,
+          "unit": "gr"
+        },
+        {
+          "ingredientId": "beyaz-peynir",
+          "amount": 200,
+          "unit": "gr"
+        },
+        {
+          "ingredientId": "sogan",
+          "amount": 1,
+          "unit": "adet",
+          "optional": true
+        },
+        {
+          "ingredientId": "tereyagi",
+          "amount": 3,
+          "unit": "yemek kaşığı",
+          "note": "eritilmiş"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Un, su ve tuzla yumuşak bir hamur yoğurup 4 bezeye ayırın, 20 dakika dinlendirin.",
+          "text_en": "Knead the flour, water and salt into a soft dough, divide into 4 balls and rest for 20 minutes.",
+          "timerSec": 1200
+        },
+        {
+          "order": 2,
+          "text_tr": "Ispanağı ince doğrayıp ezilmiş peynirle karıştırın.",
+          "text_en": "Finely chop the spinach and mix with the crumbled cheese."
+        },
+        {
+          "order": 3,
+          "text_tr": "Bezeleri oklavayla ince açın, yarısına iç koyup kapatın.",
+          "text_en": "Roll each ball out thinly, spread filling over half and fold over."
+        },
+        {
+          "order": 4,
+          "text_tr": "Kızgın tavada iki yüzünü tereyağı sürerek 3'er dakika pişirin.",
+          "text_en": "Cook in a hot pan for 3 minutes per side, brushing with butter.",
+          "timerSec": 360
+        }
+      ],
+      "tips_tr": ["Tava iyice ısınmadan gözlemeyi koymayın."],
+      "tips_en": ["Make sure the pan is very hot before the gözleme goes in."],
+      "serving_tr": "Ayranla.",
+      "serving_en": "With ayran.",
+      "pairsWith": [],
+      "weight": "medium",
+      "tags": ["köy", "kahvaltı", "el emeği"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "pogaca",
+      "slug": "pogaca",
+      "name_tr": "Peynirli Poğaça",
+      "name_en": "Cheese Poğaça (Soft Savoury Buns)",
+      "description_tr": "Yoğurtlu, yumuşacık, beyaz peynirli pastane poğaçası.",
+      "description_en": "Soft yogurt-dough buns filled with white cheese, a bakery favourite.",
+      "mealType": ["hamur-isi", "kahvalti"],
+      "region": "Genel",
+      "season": ["ilkbahar", "yaz", "sonbahar", "kis"],
+      "difficulty": 1,
+      "prepMin": 25,
+      "cookMin": 25,
+      "servings": 15,
+      "diet": {
+        "vegetarian": true,
+        "vegan": false,
+        "glutenFree": false
+      },
+      "meatType": "yok",
+      "mainIngredient": "un",
+      "ingredients": [
+        {
+          "ingredientId": "un",
+          "amount": 4,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "yogurt",
+          "amount": 1,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "sivi-yag",
+          "amount": 0.75,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "tereyagi",
+          "amount": 2,
+          "unit": "yemek kaşığı",
+          "note": "eritilmiş"
+        },
+        {
+          "ingredientId": "kabartma-tozu",
+          "amount": 1,
+          "unit": "paket"
+        },
+        {
+          "ingredientId": "yumurta",
+          "amount": 1,
+          "unit": "adet",
+          "note": "beyazı hamura, sarısı üzerine"
+        },
+        {
+          "ingredientId": "beyaz-peynir",
+          "amount": 200,
+          "unit": "gr"
+        },
+        {
+          "ingredientId": "maydanoz",
+          "amount": 0.5,
+          "unit": "demet"
+        },
+        {
+          "ingredientId": "corek-otu",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Yoğurt, sıvı yağ, tereyağı, yumurta beyazı ve tuzu karıştırın. Kabartma tozu ve unu ekleyip yumuşak bir hamur yoğurun.",
+          "text_en": "Mix the yogurt, oil, butter, egg white and salt. Add the baking powder and flour and knead a soft dough."
+        },
+        {
+          "order": 2,
+          "text_tr": "Peyniri maydanozla karıştırın.",
+          "text_en": "Mix the cheese with the parsley."
+        },
+        {
+          "order": 3,
+          "text_tr": "Hamurdan ceviz büyüklüğünde parçalar alıp açın, içini koyup yarım ay şeklinde kapatın.",
+          "text_en": "Flatten walnut-sized pieces of dough, add filling and fold into half-moons."
+        },
+        {
+          "order": 4,
+          "text_tr": "Üzerlerine yumurta sarısı sürüp çörek otu serpin. 180°C fırında 25 dakika pişirin.",
+          "text_en": "Brush with egg yolk, sprinkle with nigella seeds and bake at 180°C for 25 minutes.",
+          "timerSec": 1500
+        }
+      ],
+      "tips_tr": ["Hamuru fazla yoğurmayın; poğaça sertleşir."],
+      "tips_en": ["Don't overwork the dough or the buns turn tough."],
+      "serving_tr": "Çayla.",
+      "serving_en": "With tea.",
+      "pairsWith": [],
+      "weight": "medium",
+      "tags": ["çay saati", "kahvaltı", "misafir"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "ispanakli-borek",
+      "slug": "ispanakli-borek",
+      "name_tr": "Ispanaklı Tepsi Böreği",
+      "name_en": "Spinach and Cheese Tray Börek",
+      "description_tr": "Sütlü sosla ıslatılan yufka katları arasında ıspanak ve peynir.",
+      "description_en": "Layers of yufka soaked in a milk and egg wash, filled with spinach and white cheese.",
+      "mealType": ["hamur-isi"],
+      "region": "Genel",
+      "season": ["ilkbahar", "sonbahar", "kis"],
+      "difficulty": 2,
+      "prepMin": 30,
+      "cookMin": 40,
+      "servings": 8,
+      "diet": {
+        "vegetarian": true,
+        "vegan": false,
+        "glutenFree": false
+      },
+      "meatType": "yok",
+      "mainIngredient": "ispanak",
+      "ingredients": [
+        {
+          "ingredientId": "yufka",
+          "amount": 3,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "ispanak",
+          "amount": 500,
+          "unit": "gr"
+        },
+        {
+          "ingredientId": "sogan",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "beyaz-peynir",
+          "amount": 200,
+          "unit": "gr"
+        },
+        {
+          "ingredientId": "yumurta",
+          "amount": 2,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "sut",
+          "amount": 1,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "sivi-yag",
+          "amount": 0.5,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Soğanı biraz yağda kavurun, doğranmış ıspanağı ekleyip suyunu çekene kadar 5 dakika pişirin. Soğuyunca peyniri ekleyin.",
+          "text_en": "Fry the onion in a little oil, add the chopped spinach and cook for 5 minutes until dry. Once cool, mix in the cheese.",
+          "timerSec": 300
+        },
+        {
+          "order": 2,
+          "text_tr": "Yumurta, süt, kalan yağ ve tuzu çırpın.",
+          "text_en": "Whisk the eggs, milk, remaining oil and salt."
+        },
+        {
+          "order": 3,
+          "text_tr": "Tepsiye yufka serip sosla ıslatın, buruşturarak katlayın; arasına ıspanaklı iç yayın. Bunu tekrarlayın.",
+          "text_en": "Lay a yufka in the tray, brush with the wash, scrunch it into folds and spread filling between layers. Repeat."
+        },
+        {
+          "order": 4,
+          "text_tr": "Kalan sosu üzerine döküp 30 dakika bekletin, sonra 180°C fırında 40 dakika pişirin.",
+          "text_en": "Pour over the remaining wash, leave for 30 minutes, then bake at 180°C for 40 minutes.",
+          "timerSec": 2400
+        }
+      ],
+      "tips_tr": ["Fırına vermeden önce bekletmek yufkanın sosu çekmesini sağlar."],
+      "tips_en": ["Resting before baking lets the yufka soak up the wash."],
+      "serving_tr": "Ayran veya çayla.",
+      "serving_en": "With ayran or tea.",
+      "pairsWith": [],
+      "weight": "medium",
+      "tags": ["misafir", "fırın"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "lahmacun",
+      "slug": "lahmacun",
+      "name_tr": "Lahmacun",
+      "name_en": "Lahmacun (Thin Spiced-Meat Flatbread)",
+      "description_tr": "İnce hamur üzerine kıymalı, biberli harç sürülüp fırında pişen Urfa-Antep lezzeti.",
+      "description_en": "Very thin flatbread spread with spiced minced meat, peppers and herbs, baked hot and fast.",
+      "mealType": ["hamur-isi", "ana-yemek"],
+      "region": "Güneydoğu",
+      "season": ["ilkbahar", "yaz", "sonbahar", "kis"],
+      "difficulty": 3,
+      "prepMin": 60,
+      "cookMin": 20,
+      "servings": 4,
+      "diet": {
+        "vegetarian": false,
+        "vegan": false,
+        "glutenFree": false
+      },
+      "meatType": "kiyma",
+      "mainIngredient": "kiyma",
+      "ingredients": [
+        {
+          "ingredientId": "un",
+          "amount": 3,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "kuru-maya",
+          "amount": 0.5,
+          "unit": "paket"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 1,
+          "unit": "su bardağı",
+          "note": "ılık"
+        },
+        {
+          "ingredientId": "kiyma",
+          "amount": 250,
+          "unit": "gr",
+          "note": "yağlı"
+        },
+        {
+          "ingredientId": "sogan",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "domates",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "sivri-biber",
+          "amount": 2,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "kapya-biber",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "sarimsak",
+          "amount": 2,
+          "unit": "diş"
+        },
+        {
+          "ingredientId": "maydanoz",
+          "amount": 0.5,
+          "unit": "demet"
+        },
+        {
+          "ingredientId": "biber-salcasi",
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "pul-biber",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        {
+          "ingredientId": "limon",
+          "amount": 1,
+          "unit": "adet",
+          "note": "servis için"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Un, maya, ılık su ve yarım tatlı kaşığı tuzla hamur yoğurup 30 dakika mayalandırın.",
+          "text_en": "Knead the flour, yeast, warm water and half the salt into a dough and let it rise for 30 minutes.",
+          "timerSec": 1800
+        },
+        {
+          "order": 2,
+          "text_tr": "Soğan, domates, biberler, sarımsak ve maydanozu çok ince kıyıp kıyma, salça, pul biber ve tuzla yoğurun.",
+          "text_en": "Chop the onion, tomato, peppers, garlic and parsley very finely and knead with the meat, pepper paste, chili and salt."
+        },
+        {
+          "order": 3,
+          "text_tr": "Hamuru 8 bezeye bölüp kağıt inceliğinde açın, harcı ince bir kat halinde kenarlara kadar yayın.",
+          "text_en": "Divide the dough into 8, roll each paper-thin and spread a thin layer of topping right to the edges."
+        },
+        {
+          "order": 4,
+          "text_tr": "En yüksek ısıdaki (250°C) fırında 7-8 dakika pişirin.",
+          "text_en": "Bake in the hottest oven (250°C) for 7–8 minutes.",
+          "timerSec": 450
+        }
+      ],
+      "tips_tr": ["Fırın tepsisini önceden fırında ısıtırsanız taban çıtır olur."],
+      "tips_en": ["Preheat the baking tray in the oven for a crisp base."],
+      "serving_tr": "Limon, maydanoz ve ayranla; dürüm yapıp yiyin.",
+      "serving_en": "Squeeze over lemon, add parsley, roll up and eat with ayran.",
+      "pairsWith": ["gavurdagi-salatasi"],
+      "weight": "heavy",
+      "tags": ["urfa", "antep", "fırın"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    }
+  ]
+}

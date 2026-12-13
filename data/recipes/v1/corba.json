@@ -15,13 +15,31 @@
       "prepMin": 10,
       "cookMin": 30,
       "servings": 4,
-      "diet": { "vegetarian": true, "vegan": false, "glutenFree": false },
+      "diet": {
+        "vegetarian": true,
+        "vegan": false,
+        "glutenFree": false
+      },
       "meatType": "yok",
       "mainIngredient": "kirmizi-mercimek",
       "ingredients": [
-        { "ingredientId": "kirmizi-mercimek", "amount": 1, "unit": "su bardağı" },
-        { "ingredientId": "sogan", "amount": 1, "unit": "adet", "note": "doğranmış" },
-        { "ingredientId": "havuc", "amount": 1, "unit": "adet", "note": "doğranmış" },
+        {
+          "ingredientId": "kirmizi-mercimek",
+          "amount": 1,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "sogan",
+          "amount": 1,
+          "unit": "adet",
+          "note": "doğranmış"
+        },
+        {
+          "ingredientId": "havuc",
+          "amount": 1,
+          "unit": "adet",
+          "note": "doğranmış"
+        },
         {
           "ingredientId": "patates",
           "amount": 1,
@@ -29,13 +47,43 @@
           "note": "küçük",
           "optional": true
         },
-        { "ingredientId": "un", "amount": 1, "unit": "yemek kaşığı" },
-        { "ingredientId": "tereyagi", "amount": 2, "unit": "yemek kaşığı" },
-        { "ingredientId": "su", "amount": 7, "unit": "su bardağı", "note": "veya et/tavuk suyu" },
-        { "ingredientId": "toz-biber", "amount": 1, "unit": "çay kaşığı" },
-        { "ingredientId": "kimyon", "amount": 0.5, "unit": "çay kaşığı" },
-        { "ingredientId": "tuz", "amount": 1, "unit": "çay kaşığı" },
-        { "ingredientId": "limon", "amount": 1, "unit": "adet", "note": "servis için" }
+        {
+          "ingredientId": "un",
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "tereyagi",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 7,
+          "unit": "su bardağı",
+          "note": "veya et/tavuk suyu"
+        },
+        {
+          "ingredientId": "toz-biber",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "kimyon",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "limon",
+          "amount": 1,
+          "unit": "adet",
+          "note": "servis için"
+        }
       ],
       "steps": [
         {
@@ -102,21 +150,69 @@
       "prepMin": 10,
       "cookMin": 35,
       "servings": 5,
-      "diet": { "vegetarian": true, "vegan": false, "glutenFree": false },
+      "diet": {
+        "vegetarian": true,
+        "vegan": false,
+        "glutenFree": false
+      },
       "meatType": "yok",
       "mainIngredient": "kirmizi-mercimek",
       "ingredients": [
-        { "ingredientId": "kirmizi-mercimek", "amount": 1, "unit": "su bardağı" },
-        { "ingredientId": "bulgur", "amount": 2, "unit": "yemek kaşığı" },
-        { "ingredientId": "pirinc", "amount": 2, "unit": "yemek kaşığı" },
-        { "ingredientId": "sogan", "amount": 1, "unit": "adet" },
-        { "ingredientId": "domates-salcasi", "amount": 1, "unit": "yemek kaşığı" },
-        { "ingredientId": "biber-salcasi", "amount": 1, "unit": "yemek kaşığı" },
-        { "ingredientId": "tereyagi", "amount": 2, "unit": "yemek kaşığı" },
-        { "ingredientId": "su", "amount": 8, "unit": "su bardağı" },
-        { "ingredientId": "kuru-nane", "amount": 1, "unit": "yemek kaşığı" },
-        { "ingredientId": "pul-biber", "amount": 1, "unit": "çay kaşığı" },
-        { "ingredientId": "tuz", "amount": 1, "unit": "çay kaşığı" }
+        {
+          "ingredientId": "kirmizi-mercimek",
+          "amount": 1,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "bulgur",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "pirinc",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "sogan",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "domates-salcasi",
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "biber-salcasi",
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "tereyagi",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 8,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "kuru-nane",
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "pul-biber",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        }
       ],
       "steps": [
         {
@@ -159,7 +255,7 @@
       ],
       "serving_tr": "Limon sıkarak servis edin.",
       "serving_en": "Serve with a squeeze of lemon.",
-      "pairsWith": ["tavuk-sote", "coban-salatasi"],
+      "pairsWith": ["tavuk-sote", "coban-salatasi", "hamsi-tava"],
       "weight": "medium",
       "tags": ["klasik", "ekonomik", "doyurucu"],
       "imageUrl": null,
@@ -179,17 +275,49 @@
       "prepMin": 5,
       "cookMin": 15,
       "servings": 4,
-      "diet": { "vegetarian": true, "vegan": false, "glutenFree": false },
+      "diet": {
+        "vegetarian": true,
+        "vegan": false,
+        "glutenFree": false
+      },
       "meatType": "yok",
       "mainIngredient": "tarhana",
       "ingredients": [
-        { "ingredientId": "tarhana", "amount": 4, "unit": "yemek kaşığı" },
-        { "ingredientId": "domates-salcasi", "amount": 1, "unit": "yemek kaşığı" },
-        { "ingredientId": "tereyagi", "amount": 2, "unit": "yemek kaşığı" },
-        { "ingredientId": "su", "amount": 5, "unit": "su bardağı" },
-        { "ingredientId": "kuru-nane", "amount": 1, "unit": "çay kaşığı" },
-        { "ingredientId": "pul-biber", "amount": 0.5, "unit": "çay kaşığı" },
-        { "ingredientId": "tuz", "amount": 0.5, "unit": "çay kaşığı" }
+        {
+          "ingredientId": "tarhana",
+          "amount": 4,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "domates-salcasi",
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "tereyagi",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 5,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "kuru-nane",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "pul-biber",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        }
       ],
       "steps": [
         {
@@ -245,18 +373,55 @@
       "prepMin": 10,
       "cookMin": 25,
       "servings": 4,
-      "diet": { "vegetarian": true, "vegan": false, "glutenFree": false },
+      "diet": {
+        "vegetarian": true,
+        "vegan": false,
+        "glutenFree": false
+      },
       "meatType": "yok",
       "mainIngredient": "yogurt",
       "ingredients": [
-        { "ingredientId": "pirinc", "amount": 0.5, "unit": "su bardağı" },
-        { "ingredientId": "yogurt", "amount": 1.5, "unit": "su bardağı" },
-        { "ingredientId": "yumurta", "amount": 1, "unit": "adet", "note": "sarısı" },
-        { "ingredientId": "un", "amount": 2, "unit": "yemek kaşığı" },
-        { "ingredientId": "su", "amount": 6, "unit": "su bardağı" },
-        { "ingredientId": "tereyagi", "amount": 1, "unit": "yemek kaşığı" },
-        { "ingredientId": "kuru-nane", "amount": 1, "unit": "yemek kaşığı" },
-        { "ingredientId": "tuz", "amount": 1, "unit": "çay kaşığı" }
+        {
+          "ingredientId": "pirinc",
+          "amount": 0.5,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "yogurt",
+          "amount": 1.5,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "yumurta",
+          "amount": 1,
+          "unit": "adet",
+          "note": "sarısı"
+        },
+        {
+          "ingredientId": "un",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 6,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "tereyagi",
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "kuru-nane",
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        }
       ],
       "steps": [
         {
@@ -300,6 +465,525 @@
       "pairsWith": ["karniyarik", "coban-salatasi"],
       "weight": "light",
       "tags": ["klasik", "yoğurtlu"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "domates-corbasi",
+      "slug": "domates-corbasi",
+      "name_tr": "Domates Çorbası",
+      "name_en": "Tomato Soup",
+      "description_tr": "Sütlü, kaşarlı, kadife kıvamında domates çorbası.",
+      "description_en": "Creamy tomato soup with milk, topped with grated kashar cheese.",
+      "mealType": ["corba"],
+      "region": "Genel",
+      "season": ["yaz", "sonbahar"],
+      "difficulty": 1,
+      "prepMin": 10,
+      "cookMin": 20,
+      "servings": 4,
+      "diet": {
+        "vegetarian": true,
+        "vegan": false,
+        "glutenFree": false
+      },
+      "meatType": "yok",
+      "mainIngredient": "domates",
+      "ingredients": [
+        {
+          "ingredientId": "domates",
+          "amount": 5,
+          "unit": "adet",
+          "note": "rendelenmiş"
+        },
+        {
+          "ingredientId": "domates-salcasi",
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "un",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "tereyagi",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 4,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "sut",
+          "amount": 1,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "kasar-peyniri",
+          "amount": 50,
+          "unit": "gr",
+          "note": "servis için",
+          "optional": true
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Tereyağında unu 2 dakika kavurun, salçayı ekleyip 1 dakika daha çevirin.",
+          "text_en": "Toast the flour in butter for 2 minutes, add the tomato paste and stir 1 more minute.",
+          "timerSec": 180
+        },
+        {
+          "order": 2,
+          "text_tr": "Domatesleri ekleyip 5 dakika pişirin, ardından suyu ilave edin.",
+          "text_en": "Add the tomatoes and cook for 5 minutes, then pour in the water.",
+          "timerSec": 300
+        },
+        {
+          "order": 3,
+          "text_tr": "Kaynayınca kısık ateşte 10 dakika pişirin, blenderdan geçirin.",
+          "text_en": "Simmer for 10 minutes once boiling, then blend.",
+          "timerSec": 600
+        },
+        {
+          "order": 4,
+          "text_tr": "Sütü yavaşça ekleyip bir taşım kaynatın, tuzunu ayarlayın.",
+          "text_en": "Stir in the milk slowly, bring just to the boil and season."
+        }
+      ],
+      "tips_tr": ["Sütü eklerken ocağı kısın, kesilmesin."],
+      "tips_en": ["Lower the heat when adding the milk so it doesn't split."],
+      "serving_tr": "Üzerine rendelenmiş kaşar ve kıtır ekmekle.",
+      "serving_en": "Topped with grated kashar and croutons.",
+      "pairsWith": ["kadinbudu-kofte", "firin-makarna"],
+      "weight": "light",
+      "tags": ["klasik", "çocuklar sever"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "tavuk-suyu-corbasi",
+      "slug": "tavuk-suyu-corbasi",
+      "name_tr": "Şehriyeli Tavuk Suyu Çorbası",
+      "name_en": "Chicken Soup with Vermicelli",
+      "description_tr": "Didiklenmiş tavuk, havuç ve tel şehriyeyle limonlu şifa çorbası.",
+      "description_en": "Comforting chicken broth with shredded chicken, carrot and thin vermicelli, finished with lemon.",
+      "mealType": ["corba"],
+      "region": "Genel",
+      "season": ["sonbahar", "kis", "ilkbahar"],
+      "difficulty": 1,
+      "prepMin": 10,
+      "cookMin": 50,
+      "servings": 5,
+      "diet": {
+        "vegetarian": false,
+        "vegan": false,
+        "glutenFree": false
+      },
+      "meatType": "tavuk",
+      "mainIngredient": "tavuk-but",
+      "ingredients": [
+        {
+          "ingredientId": "tavuk-but",
+          "amount": 2,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 8,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "havuc",
+          "amount": 1,
+          "unit": "adet",
+          "note": "küp doğranmış"
+        },
+        {
+          "ingredientId": "sehriye",
+          "amount": 0.5,
+          "unit": "su bardağı",
+          "note": "tel şehriye"
+        },
+        {
+          "ingredientId": "tereyagi",
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "limon",
+          "amount": 1,
+          "unit": "adet",
+          "note": "suyu"
+        },
+        {
+          "ingredientId": "maydanoz",
+          "amount": 0.25,
+          "unit": "demet"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        {
+          "ingredientId": "karabiber",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Tavukları suyla haşlayın, köpüğünü alarak 35 dakika pişirin.",
+          "text_en": "Simmer the chicken in the water for 35 minutes, skimming off the foam.",
+          "timerSec": 2100
+        },
+        {
+          "order": 2,
+          "text_tr": "Tavukları çıkarıp didikleyin, suyunu süzün.",
+          "text_en": "Lift out the chicken, shred it and strain the broth."
+        },
+        {
+          "order": 3,
+          "text_tr": "Tereyağında havucu 3 dakika çevirin, tavuk suyunu ekleyip kaynatın.",
+          "text_en": "Sauté the carrot in butter for 3 minutes, add the broth and bring to the boil.",
+          "timerSec": 180
+        },
+        {
+          "order": 4,
+          "text_tr": "Şehriye ve tavuğu ekleyip 8 dakika pişirin. Tuz, karabiber ve limonla tatlandırın.",
+          "text_en": "Add the vermicelli and chicken and cook for 8 minutes. Season with salt, pepper and lemon.",
+          "timerSec": 480
+        }
+      ],
+      "tips_tr": ["Kemikli tavuk daha lezzetli bir su verir."],
+      "tips_en": ["Bone-in chicken gives a richer broth."],
+      "serving_tr": "Kıyılmış maydanoz serperek.",
+      "serving_en": "Sprinkled with chopped parsley.",
+      "pairsWith": [],
+      "weight": "light",
+      "tags": ["şifa", "kış"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "dugun-corbasi",
+      "slug": "dugun-corbasi",
+      "name_tr": "Düğün Çorbası",
+      "name_en": "Wedding Soup",
+      "description_tr": "Kuzu etli, yoğurtlu ve limonlu terbiyeli, düğün sofralarının çorbası.",
+      "description_en": "A lamb soup thickened with a yogurt, egg and lemon liaison, served at weddings.",
+      "mealType": ["corba"],
+      "region": "İç Anadolu",
+      "season": ["sonbahar", "kis"],
+      "difficulty": 2,
+      "prepMin": 15,
+      "cookMin": 75,
+      "servings": 6,
+      "diet": {
+        "vegetarian": false,
+        "vegan": false,
+        "glutenFree": false
+      },
+      "meatType": "kuzu",
+      "mainIngredient": "kuzu-kusbasi",
+      "ingredients": [
+        {
+          "ingredientId": "kuzu-kusbasi",
+          "amount": 300,
+          "unit": "gr"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 8,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "un",
+          "amount": 3,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "yogurt",
+          "amount": 1,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "yumurta",
+          "amount": 1,
+          "unit": "adet",
+          "note": "sarısı"
+        },
+        {
+          "ingredientId": "limon",
+          "amount": 1,
+          "unit": "adet",
+          "note": "suyu"
+        },
+        {
+          "ingredientId": "tereyagi",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "pul-biber",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Eti suyla kaynatıp köpüğünü alın, kısık ateşte 60 dakika pişirin. Eti didikleyin.",
+          "text_en": "Bring the lamb to the boil in the water, skim, and simmer for 60 minutes. Shred the meat.",
+          "timerSec": 3600
+        },
+        {
+          "order": 2,
+          "text_tr": "Yoğurt, un, yumurta sarısı ve limonu çırpın; birkaç kepçe sıcak suyla ılıştırın.",
+          "text_en": "Whisk the yogurt, flour, egg yolk and lemon juice; temper with a few ladles of hot broth."
+        },
+        {
+          "order": 3,
+          "text_tr": "Terbiyeyi tencereye ekleyip sürekli karıştırarak 10 dakika pişirin. Eti ve tuzu ekleyin.",
+          "text_en": "Pour the mixture into the pot and stir constantly for 10 minutes. Add the meat and salt.",
+          "timerSec": 600
+        },
+        {
+          "order": 4,
+          "text_tr": "Tereyağında pul biberi kızdırıp üzerine gezdirin.",
+          "text_en": "Sizzle the chili flakes in butter and drizzle over the soup."
+        }
+      ],
+      "tips_tr": ["Terbiye eklendikten sonra çorbayı fokur fokur kaynatmayın."],
+      "tips_en": ["Once the liaison is in, don't let the soup boil hard."],
+      "serving_tr": "Limon dilimiyle.",
+      "serving_en": "With a wedge of lemon.",
+      "pairsWith": [],
+      "weight": "medium",
+      "tags": ["özel gün", "geleneksel"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "lahana-corbasi",
+      "slug": "lahana-corbasi",
+      "name_tr": "Karalahana Çorbası",
+      "name_en": "Collard Greens Soup",
+      "description_tr": "Karalahana, barbunya ve mısır unuyla yapılan Karadeniz çorbası.",
+      "description_en": "A Black Sea soup of collard greens, borlotti beans and cornmeal.",
+      "mealType": ["corba"],
+      "region": "Karadeniz",
+      "season": ["sonbahar", "kis"],
+      "difficulty": 1,
+      "prepMin": 15,
+      "cookMin": 40,
+      "servings": 5,
+      "diet": {
+        "vegetarian": true,
+        "vegan": true,
+        "glutenFree": true
+      },
+      "meatType": "yok",
+      "mainIngredient": "kara-lahana",
+      "ingredients": [
+        {
+          "ingredientId": "kara-lahana",
+          "amount": 1,
+          "unit": "demet"
+        },
+        {
+          "ingredientId": "barbunya",
+          "amount": 1,
+          "unit": "su bardağı",
+          "note": "haşlanmış"
+        },
+        {
+          "ingredientId": "sogan",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "domates-salcasi",
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "misir-unu",
+          "amount": 3,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "sivi-yag",
+          "amount": 3,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 7,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "pul-biber",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Lahanaların saplarını ayıklayıp ince doğrayın.",
+          "text_en": "Remove the stems from the greens and chop the leaves finely."
+        },
+        {
+          "order": 2,
+          "text_tr": "Yağda soğanı 3 dakika kavurun, salçayı ekleyip 1 dakika çevirin.",
+          "text_en": "Sauté the onion in oil for 3 minutes, add the tomato paste and stir for 1 minute.",
+          "timerSec": 240
+        },
+        {
+          "order": 3,
+          "text_tr": "Lahana, barbunya ve suyu ekleyip 25 dakika pişirin.",
+          "text_en": "Add the greens, beans and water and cook for 25 minutes.",
+          "timerSec": 1500
+        },
+        {
+          "order": 4,
+          "text_tr": "Mısır ununu biraz suyla açıp karıştırarak ekleyin, 10 dakika daha pişirin. Tuz ve pul biberle tatlandırın.",
+          "text_en": "Mix the cornmeal with a little water, stir it in and cook 10 more minutes. Season with salt and chili.",
+          "timerSec": 600
+        }
+      ],
+      "tips_tr": ["Mısır ununu topaklanmasın diye karıştırarak ekleyin."],
+      "tips_en": ["Stir the cornmeal in gradually so it doesn't clump."],
+      "serving_tr": "Yanında mısır ekmeğiyle.",
+      "serving_en": "With cornbread on the side.",
+      "pairsWith": [],
+      "weight": "light",
+      "tags": ["karadeniz", "vegan", "kış"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "ayran-asi-corbasi",
+      "slug": "ayran-asi-corbasi",
+      "name_tr": "Ayran Aşı Çorbası",
+      "name_en": "Ayran Aşı (Yogurt and Wheat Soup)",
+      "description_tr": "Dövme buğday, nohut ve yoğurtla yapılan, naneli Erzurum çorbası.",
+      "description_en": "An Erzurum soup of hulled wheat, chickpeas and yogurt with mint, often served cool in summer.",
+      "mealType": ["corba"],
+      "region": "Doğu Anadolu",
+      "season": ["yaz", "sonbahar", "kis"],
+      "difficulty": 2,
+      "prepMin": 10,
+      "cookMin": 50,
+      "servings": 5,
+      "diet": {
+        "vegetarian": true,
+        "vegan": false,
+        "glutenFree": false
+      },
+      "meatType": "yok",
+      "mainIngredient": "asurelik-bugday",
+      "ingredients": [
+        {
+          "ingredientId": "asurelik-bugday",
+          "amount": 0.5,
+          "unit": "su bardağı",
+          "note": "bir gece ıslatılmış"
+        },
+        {
+          "ingredientId": "nohut",
+          "amount": 0.5,
+          "unit": "su bardağı",
+          "note": "haşlanmış"
+        },
+        {
+          "ingredientId": "yogurt",
+          "amount": 2,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "un",
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "yumurta",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 5,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "tereyagi",
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "kuru-nane",
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Buğdayı suyla yumuşayana kadar 40 dakika haşlayın.",
+          "text_en": "Simmer the wheat in the water for 40 minutes until tender.",
+          "timerSec": 2400
+        },
+        {
+          "order": 2,
+          "text_tr": "Yoğurt, un ve yumurtayı çırpıp sıcak suyla ılıştırın, tencereye ekleyin.",
+          "text_en": "Whisk the yogurt, flour and egg, temper with hot liquid and add to the pot."
+        },
+        {
+          "order": 3,
+          "text_tr": "Nohudu ekleyin ve sürekli karıştırarak 8 dakika pişirin. Tuzunu ayarlayın.",
+          "text_en": "Add the chickpeas and stir constantly for 8 minutes. Season with salt.",
+          "timerSec": 480
+        },
+        {
+          "order": 4,
+          "text_tr": "Tereyağında naneyi kızdırıp çorbaya gezdirin.",
+          "text_en": "Sizzle the mint in butter and drizzle it over."
+        }
+      ],
+      "tips_tr": ["Yazın soğutup buz gibi servis edilir."],
+      "tips_en": ["In summer it is chilled and served ice-cold."],
+      "serving_tr": "Sıcak ya da soğuk.",
+      "serving_en": "Hot or chilled.",
+      "pairsWith": [],
+      "weight": "light",
+      "tags": ["erzurum", "yoğurtlu"],
       "imageUrl": null,
       "reviewStatus": "draft"
     }

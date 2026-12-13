@@ -15,25 +15,91 @@
       "prepMin": 25,
       "cookMin": 0,
       "servings": 6,
-      "diet": { "vegetarian": true, "vegan": true, "glutenFree": false },
+      "diet": {
+        "vegetarian": true,
+        "vegan": true,
+        "glutenFree": false
+      },
       "meatType": "yok",
       "mainIngredient": "ince-bulgur",
       "ingredients": [
-        { "ingredientId": "ince-bulgur", "amount": 2, "unit": "su bardağı" },
-        { "ingredientId": "su", "amount": 1.5, "unit": "su bardağı", "note": "kaynar" },
-        { "ingredientId": "biber-salcasi", "amount": 1, "unit": "yemek kaşığı" },
-        { "ingredientId": "domates-salcasi", "amount": 1, "unit": "yemek kaşığı" },
-        { "ingredientId": "yesil-sogan", "amount": 4, "unit": "adet" },
-        { "ingredientId": "maydanoz", "amount": 1, "unit": "demet" },
-        { "ingredientId": "taze-nane", "amount": 0.5, "unit": "demet" },
-        { "ingredientId": "domates", "amount": 2, "unit": "adet" },
-        { "ingredientId": "nar-eksisi", "amount": 3, "unit": "yemek kaşığı" },
-        { "ingredientId": "limon", "amount": 1, "unit": "adet", "note": "suyu" },
-        { "ingredientId": "zeytinyagi", "amount": 0.5, "unit": "su bardağı" },
-        { "ingredientId": "kuru-nane", "amount": 1, "unit": "çay kaşığı" },
-        { "ingredientId": "pul-biber", "amount": 1, "unit": "çay kaşığı" },
-        { "ingredientId": "kimyon", "amount": 1, "unit": "çay kaşığı" },
-        { "ingredientId": "tuz", "amount": 1, "unit": "tatlı kaşığı" }
+        {
+          "ingredientId": "ince-bulgur",
+          "amount": 2,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 1.5,
+          "unit": "su bardağı",
+          "note": "kaynar"
+        },
+        {
+          "ingredientId": "biber-salcasi",
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "domates-salcasi",
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "yesil-sogan",
+          "amount": 4,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "maydanoz",
+          "amount": 1,
+          "unit": "demet"
+        },
+        {
+          "ingredientId": "taze-nane",
+          "amount": 0.5,
+          "unit": "demet"
+        },
+        {
+          "ingredientId": "domates",
+          "amount": 2,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "nar-eksisi",
+          "amount": 3,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "limon",
+          "amount": 1,
+          "unit": "adet",
+          "note": "suyu"
+        },
+        {
+          "ingredientId": "zeytinyagi",
+          "amount": 0.5,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "kuru-nane",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "pul-biber",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "kimyon",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        }
       ],
       "steps": [
         {
@@ -88,18 +154,56 @@
       "prepMin": 10,
       "cookMin": 0,
       "servings": 4,
-      "diet": { "vegetarian": true, "vegan": true, "glutenFree": true },
+      "diet": {
+        "vegetarian": true,
+        "vegan": true,
+        "glutenFree": true
+      },
       "meatType": "yok",
       "mainIngredient": "domates",
       "ingredients": [
-        { "ingredientId": "domates", "amount": 3, "unit": "adet" },
-        { "ingredientId": "salatalik", "amount": 2, "unit": "adet" },
-        { "ingredientId": "sivri-biber", "amount": 2, "unit": "adet" },
-        { "ingredientId": "sogan", "amount": 1, "unit": "adet", "note": "küçük" },
-        { "ingredientId": "maydanoz", "amount": 0.5, "unit": "demet" },
-        { "ingredientId": "zeytinyagi", "amount": 3, "unit": "yemek kaşığı" },
-        { "ingredientId": "limon", "amount": 0.5, "unit": "adet", "note": "suyu" },
-        { "ingredientId": "tuz", "amount": 0.5, "unit": "çay kaşığı" }
+        {
+          "ingredientId": "domates",
+          "amount": 3,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "salatalik",
+          "amount": 2,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "sivri-biber",
+          "amount": 2,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "sogan",
+          "amount": 1,
+          "unit": "adet",
+          "note": "küçük"
+        },
+        {
+          "ingredientId": "maydanoz",
+          "amount": 0.5,
+          "unit": "demet"
+        },
+        {
+          "ingredientId": "zeytinyagi",
+          "amount": 3,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "limon",
+          "amount": 0.5,
+          "unit": "adet",
+          "note": "suyu"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        }
       ],
       "steps": [
         {
@@ -142,17 +246,50 @@
       "prepMin": 10,
       "cookMin": 0,
       "servings": 4,
-      "diet": { "vegetarian": true, "vegan": false, "glutenFree": true },
+      "diet": {
+        "vegetarian": true,
+        "vegan": false,
+        "glutenFree": true
+      },
       "meatType": "yok",
       "mainIngredient": "yogurt",
       "ingredients": [
-        { "ingredientId": "yogurt", "amount": 2, "unit": "su bardağı" },
-        { "ingredientId": "salatalik", "amount": 2, "unit": "adet" },
-        { "ingredientId": "sarimsak", "amount": 1, "unit": "diş" },
-        { "ingredientId": "su", "amount": 0.5, "unit": "su bardağı", "note": "soğuk" },
-        { "ingredientId": "kuru-nane", "amount": 1, "unit": "çay kaşığı" },
-        { "ingredientId": "zeytinyagi", "amount": 1, "unit": "yemek kaşığı" },
-        { "ingredientId": "tuz", "amount": 0.5, "unit": "çay kaşığı" }
+        {
+          "ingredientId": "yogurt",
+          "amount": 2,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "salatalik",
+          "amount": 2,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "sarimsak",
+          "amount": 1,
+          "unit": "diş"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 0.5,
+          "unit": "su bardağı",
+          "note": "soğuk"
+        },
+        {
+          "ingredientId": "kuru-nane",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "zeytinyagi",
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        }
       ],
       "steps": [
         {
@@ -178,6 +315,741 @@
       "pairsWith": [],
       "weight": "light",
       "tags": ["pratik", "yaz", "yoğurtlu"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "haydari",
+      "slug": "haydari",
+      "name_tr": "Haydari",
+      "name_en": "Haydari (Herbed Strained Yogurt)",
+      "description_tr": "Süzme yoğurt, beyaz peynir, sarımsak ve dereotuyla yapılan koyu meze.",
+      "description_en": "A thick meze of strained yogurt with white cheese, garlic, dill and mint.",
+      "mealType": ["meze-salata"],
+      "region": "Genel",
+      "season": ["ilkbahar", "yaz", "sonbahar", "kis"],
+      "difficulty": 1,
+      "prepMin": 10,
+      "cookMin": 0,
+      "servings": 4,
+      "diet": {
+        "vegetarian": true,
+        "vegan": false,
+        "glutenFree": true
+      },
+      "meatType": "yok",
+      "mainIngredient": "suzme-yogurt",
+      "ingredients": [
+        {
+          "ingredientId": "suzme-yogurt",
+          "amount": 300,
+          "unit": "gr"
+        },
+        {
+          "ingredientId": "beyaz-peynir",
+          "amount": 75,
+          "unit": "gr"
+        },
+        {
+          "ingredientId": "sarimsak",
+          "amount": 1,
+          "unit": "diş"
+        },
+        {
+          "ingredientId": "dereotu",
+          "amount": 0.25,
+          "unit": "demet"
+        },
+        {
+          "ingredientId": "taze-nane",
+          "amount": 0.25,
+          "unit": "demet",
+          "optional": true
+        },
+        {
+          "ingredientId": "zeytinyagi",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "pul-biber",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Peyniri çatalla ezin, yoğurt ve ezilmiş sarımsakla karıştırın.",
+          "text_en": "Mash the cheese with a fork and mix it with the yogurt and crushed garlic."
+        },
+        {
+          "order": 2,
+          "text_tr": "İnce kıyılmış dereotu ve naneyi ekleyin.",
+          "text_en": "Stir in the finely chopped dill and mint."
+        },
+        {
+          "order": 3,
+          "text_tr": "Tabağa alıp zeytinyağı ve pul biber gezdirin.",
+          "text_en": "Spread on a plate and drizzle with olive oil and chili flakes."
+        }
+      ],
+      "tips_tr": ["Yoğurt ne kadar koyu olursa haydari o kadar güzel olur."],
+      "tips_en": ["The thicker the yogurt, the better the haydari."],
+      "serving_tr": "Ekmek veya kızarmış lavaşla.",
+      "serving_en": "With bread or toasted lavash.",
+      "pairsWith": [],
+      "weight": "light",
+      "tags": ["meze", "meyhane", "pratik"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "acili-ezme",
+      "slug": "acili-ezme",
+      "name_tr": "Acılı Ezme",
+      "name_en": "Spicy Tomato and Pepper Relish",
+      "description_tr": "Bıçakla ince kıyılmış domates, biber ve soğanla yapılan nar ekşili acılı ezme.",
+      "description_en": "A finely knife-chopped relish of tomato, pepper and onion with pomegranate molasses and chili.",
+      "mealType": ["meze-salata"],
+      "region": "Akdeniz",
+      "season": ["yaz", "sonbahar"],
+      "difficulty": 1,
+      "prepMin": 20,
+      "cookMin": 0,
+      "servings": 4,
+      "diet": {
+        "vegetarian": true,
+        "vegan": true,
+        "glutenFree": true
+      },
+      "meatType": "yok",
+      "mainIngredient": "domates",
+      "ingredients": [
+        {
+          "ingredientId": "domates",
+          "amount": 3,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "sivri-biber",
+          "amount": 3,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "kapya-biber",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "sogan",
+          "amount": 1,
+          "unit": "adet",
+          "note": "küçük"
+        },
+        {
+          "ingredientId": "maydanoz",
+          "amount": 0.5,
+          "unit": "demet"
+        },
+        {
+          "ingredientId": "sarimsak",
+          "amount": 1,
+          "unit": "diş"
+        },
+        {
+          "ingredientId": "biber-salcasi",
+          "amount": 1,
+          "unit": "yemek kaşığı",
+          "note": "acı"
+        },
+        {
+          "ingredientId": "nar-eksisi",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "zeytinyagi",
+          "amount": 3,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "pul-biber",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "sumak",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Domateslerin kabuğunu soyup çekirdeklerini çıkarın.",
+          "text_en": "Peel and seed the tomatoes."
+        },
+        {
+          "order": 2,
+          "text_tr": "Domates, biberler, soğan, sarımsak ve maydanozu zırh veya keskin bıçakla çok ince kıyın.",
+          "text_en": "Chop the tomatoes, peppers, onion, garlic and parsley very finely with a sharp knife."
+        },
+        {
+          "order": 3,
+          "text_tr": "Salça, nar ekşisi, zeytinyağı ve baharatlarla karıştırıp 15 dakika dinlendirin.",
+          "text_en": "Mix with the pepper paste, pomegranate molasses, olive oil and spices, and rest for 15 minutes.",
+          "timerSec": 900
+        }
+      ],
+      "tips_tr": ["Robot kullanmayın; ezme sulanır."],
+      "tips_en": ["Don't use a food processor; the relish goes watery."],
+      "serving_tr": "Kebap ve ızgaraların yanında.",
+      "serving_en": "Alongside kebabs and grilled meats.",
+      "pairsWith": [],
+      "weight": "light",
+      "tags": ["meze", "vegan", "acılı"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "patlican-salatasi",
+      "slug": "patlican-salatasi",
+      "name_tr": "Közlenmiş Patlıcan Salatası",
+      "name_en": "Smoky Eggplant Salad",
+      "description_tr": "Közlenmiş patlıcan ve biberle, zeytinyağı ve sarımsaklı salata.",
+      "description_en": "Charred eggplant and red pepper chopped with garlic, olive oil and lemon.",
+      "mealType": ["meze-salata"],
+      "region": "Genel",
+      "season": ["yaz", "sonbahar"],
+      "difficulty": 1,
+      "prepMin": 15,
+      "cookMin": 20,
+      "servings": 4,
+      "diet": {
+        "vegetarian": true,
+        "vegan": true,
+        "glutenFree": true
+      },
+      "meatType": "yok",
+      "mainIngredient": "patlican",
+      "ingredients": [
+        {
+          "ingredientId": "patlican",
+          "amount": 3,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "kapya-biber",
+          "amount": 2,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "domates",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "sarimsak",
+          "amount": 2,
+          "unit": "diş"
+        },
+        {
+          "ingredientId": "maydanoz",
+          "amount": 0.25,
+          "unit": "demet"
+        },
+        {
+          "ingredientId": "zeytinyagi",
+          "amount": 4,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "limon",
+          "amount": 0.5,
+          "unit": "adet",
+          "note": "suyu"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Patlıcan ve biberleri ocakta veya fırında kabukları kararana kadar közleyin.",
+          "text_en": "Char the eggplants and peppers over a flame or under the grill until blackened."
+        },
+        {
+          "order": 2,
+          "text_tr": "Kabuklarını soyup bıçakla iri kıyın.",
+          "text_en": "Peel and roughly chop them with a knife."
+        },
+        {
+          "order": 3,
+          "text_tr": "Doğranmış domates, sarımsak, maydanoz, zeytinyağı, limon ve tuzla karıştırın.",
+          "text_en": "Mix with the diced tomato, garlic, parsley, olive oil, lemon juice and salt."
+        }
+      ],
+      "tips_tr": ["Közlediğiniz sebzeleri poşette 5 dakika bekletirseniz kabukları kolay soyulur."],
+      "tips_en": [
+        "Seal the charred vegetables in a bag for 5 minutes and the skins slip off easily."
+      ],
+      "serving_tr": "Izgara et ve ekmekle.",
+      "serving_en": "With grilled meat and bread.",
+      "pairsWith": [],
+      "weight": "light",
+      "tags": ["meze", "vegan", "yaz"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "piyaz",
+      "slug": "piyaz",
+      "name_tr": "Antalya Piyazı",
+      "name_en": "Antalya-style White Bean Salad",
+      "description_tr": "Tahinli sosla yapılan, yumurtalı Antalya usulü fasulye piyazı.",
+      "description_en": "White bean salad with a tahini dressing, onion and egg, the way it's made in Antalya.",
+      "mealType": ["meze-salata"],
+      "region": "Akdeniz",
+      "season": ["ilkbahar", "yaz", "sonbahar", "kis"],
+      "difficulty": 1,
+      "prepMin": 15,
+      "cookMin": 0,
+      "servings": 4,
+      "diet": {
+        "vegetarian": true,
+        "vegan": false,
+        "glutenFree": true
+      },
+      "meatType": "yok",
+      "mainIngredient": "kuru-fasulye",
+      "ingredients": [
+        {
+          "ingredientId": "kuru-fasulye",
+          "amount": 2,
+          "unit": "su bardağı",
+          "note": "haşlanmış"
+        },
+        {
+          "ingredientId": "tahin",
+          "amount": 3,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "limon",
+          "amount": 1,
+          "unit": "adet",
+          "note": "suyu"
+        },
+        {
+          "ingredientId": "sirke",
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "sarimsak",
+          "amount": 1,
+          "unit": "diş"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 3,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "sogan",
+          "amount": 1,
+          "unit": "adet",
+          "note": "piyazlık"
+        },
+        {
+          "ingredientId": "maydanoz",
+          "amount": 0.5,
+          "unit": "demet"
+        },
+        {
+          "ingredientId": "yumurta",
+          "amount": 2,
+          "unit": "adet",
+          "note": "haşlanmış",
+          "optional": true
+        },
+        {
+          "ingredientId": "sumak",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "pul-biber",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Tahin, limon, sirke, ezilmiş sarımsak, su ve tuzu çırparak akışkan bir sos yapın.",
+          "text_en": "Whisk the tahini, lemon juice, vinegar, crushed garlic, water and salt into a pourable dressing."
+        },
+        {
+          "order": 2,
+          "text_tr": "Fasulyeleri tabağa alıp sosu dökün.",
+          "text_en": "Put the beans on a plate and pour over the dressing."
+        },
+        {
+          "order": 3,
+          "text_tr": "Sumaklı soğan, maydanoz, dilimlenmiş yumurta ve pul biberle süsleyin.",
+          "text_en": "Top with sumac onions, parsley, sliced egg and chili flakes."
+        }
+      ],
+      "tips_tr": ["Soğanı sumak ve tuzla ovarsanız acılığı gider."],
+      "tips_en": ["Rub the onion with sumac and salt to soften its bite."],
+      "serving_tr": "Şiş köfte yanında meşhurdur.",
+      "serving_en": "Famously served with grilled köfte.",
+      "pairsWith": [],
+      "weight": "medium",
+      "tags": ["antalya", "meze", "bakliyat"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "gavurdagi-salatasi",
+      "slug": "gavurdagi-salatasi",
+      "name_tr": "Gavurdağı Salatası",
+      "name_en": "Gavurdağı Salad (Tomato and Walnut)",
+      "description_tr": "İnce doğranmış domates, biber ve cevizle nar ekşili Gaziantep salatası.",
+      "description_en": "A Gaziantep salad of finely chopped tomato, pepper and onion with walnuts and pomegranate molasses.",
+      "mealType": ["meze-salata"],
+      "region": "Güneydoğu",
+      "season": ["yaz", "sonbahar"],
+      "difficulty": 1,
+      "prepMin": 15,
+      "cookMin": 0,
+      "servings": 4,
+      "diet": {
+        "vegetarian": true,
+        "vegan": true,
+        "glutenFree": true
+      },
+      "meatType": "yok",
+      "mainIngredient": "ceviz",
+      "ingredients": [
+        {
+          "ingredientId": "domates",
+          "amount": 3,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "sivri-biber",
+          "amount": 2,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "sogan",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "maydanoz",
+          "amount": 0.5,
+          "unit": "demet"
+        },
+        {
+          "ingredientId": "ceviz",
+          "amount": 0.5,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "nar-eksisi",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "zeytinyagi",
+          "amount": 3,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "sumak",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "pul-biber",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Domates, biber, soğan ve maydanozu küçük küp doğrayın.",
+          "text_en": "Finely dice the tomatoes, peppers, onion and parsley."
+        },
+        {
+          "order": 2,
+          "text_tr": "Cevizi iri kırıp ekleyin.",
+          "text_en": "Roughly crush the walnuts and add them."
+        },
+        {
+          "order": 3,
+          "text_tr": "Nar ekşisi, zeytinyağı, sumak, pul biber ve tuzla karıştırıp hemen servis edin.",
+          "text_en": "Dress with pomegranate molasses, olive oil, sumac, chili and salt, and serve right away."
+        }
+      ],
+      "tips_tr": ["Cevizi servise yakın ekleyin, yumuşamasın."],
+      "tips_en": ["Add the walnuts just before serving so they stay crunchy."],
+      "serving_tr": "Kebap ve lahmacunla.",
+      "serving_en": "With kebabs or lahmacun.",
+      "pairsWith": [],
+      "weight": "light",
+      "tags": ["antep", "vegan", "salata"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "humus",
+      "slug": "humus",
+      "name_tr": "Humus",
+      "name_en": "Hummus",
+      "description_tr": "Nohut ve tahinle yapılan, Hatay mutfağının pürüzsüz mezesi.",
+      "description_en": "Smooth chickpea and tahini purée, a meze from Hatay cuisine.",
+      "mealType": ["meze-salata"],
+      "region": "Akdeniz",
+      "season": ["ilkbahar", "yaz", "sonbahar", "kis"],
+      "difficulty": 1,
+      "prepMin": 10,
+      "cookMin": 0,
+      "servings": 4,
+      "diet": {
+        "vegetarian": true,
+        "vegan": true,
+        "glutenFree": true
+      },
+      "meatType": "yok",
+      "mainIngredient": "nohut",
+      "ingredients": [
+        {
+          "ingredientId": "nohut",
+          "amount": 2,
+          "unit": "su bardağı",
+          "note": "haşlanmış, sıcak"
+        },
+        {
+          "ingredientId": "tahin",
+          "amount": 4,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "limon",
+          "amount": 1,
+          "unit": "adet",
+          "note": "suyu"
+        },
+        {
+          "ingredientId": "sarimsak",
+          "amount": 1,
+          "unit": "diş"
+        },
+        {
+          "ingredientId": "kimyon",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 4,
+          "unit": "yemek kaşığı",
+          "note": "nohut haşlama suyu"
+        },
+        {
+          "ingredientId": "zeytinyagi",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "toz-biber",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 0.5,
+          "unit": "çay kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Sıcak nohut, tahin, limon, sarımsak, kimyon ve tuzu robotta çekin.",
+          "text_en": "Blend the warm chickpeas, tahini, lemon juice, garlic, cumin and salt."
+        },
+        {
+          "order": 2,
+          "text_tr": "Haşlama suyunu azar azar ekleyerek pürüzsüz olana kadar 3 dakika çekin.",
+          "text_en": "Add the cooking water a little at a time and blend for 3 minutes until very smooth.",
+          "timerSec": 180
+        },
+        {
+          "order": 3,
+          "text_tr": "Tabağa yayıp zeytinyağı ve toz biber gezdirin.",
+          "text_en": "Spread on a plate and finish with olive oil and paprika."
+        }
+      ],
+      "tips_tr": ["Nohutları sıcakken çekerseniz humus daha kremamsı olur."],
+      "tips_en": ["Blending the chickpeas while warm makes it creamier."],
+      "serving_tr": "Sıcak pide veya lavaşla.",
+      "serving_en": "With warm flatbread.",
+      "pairsWith": [],
+      "weight": "medium",
+      "tags": ["hatay", "vegan", "meze"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "mercimek-koftesi",
+      "slug": "mercimek-koftesi",
+      "name_tr": "Mercimek Köftesi",
+      "name_en": "Red Lentil and Bulgur Patties",
+      "description_tr": "Kırmızı mercimek ve ince bulgurla yapılan, marula sarılarak yenen köfte.",
+      "description_en": "Patties of red lentils and fine bulgur with spring onion and parsley, eaten wrapped in lettuce.",
+      "mealType": ["meze-salata"],
+      "region": "Güneydoğu",
+      "season": ["ilkbahar", "yaz", "sonbahar", "kis"],
+      "difficulty": 1,
+      "prepMin": 30,
+      "cookMin": 20,
+      "servings": 6,
+      "diet": {
+        "vegetarian": true,
+        "vegan": true,
+        "glutenFree": false
+      },
+      "meatType": "yok",
+      "mainIngredient": "kirmizi-mercimek",
+      "ingredients": [
+        {
+          "ingredientId": "kirmizi-mercimek",
+          "amount": 1,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "ince-bulgur",
+          "amount": 1,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 2.5,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "sogan",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "domates-salcasi",
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "biber-salcasi",
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "zeytinyagi",
+          "amount": 0.5,
+          "unit": "çay bardağı"
+        },
+        {
+          "ingredientId": "yesil-sogan",
+          "amount": 5,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "maydanoz",
+          "amount": 1,
+          "unit": "demet"
+        },
+        {
+          "ingredientId": "kimyon",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "pul-biber",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "tuz",
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        {
+          "ingredientId": "marul",
+          "amount": 1,
+          "unit": "adet",
+          "note": "servis için"
+        },
+        {
+          "ingredientId": "limon",
+          "amount": 1,
+          "unit": "adet",
+          "note": "servis için"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Mercimeği suyla, suyunu çekip dağılana kadar 15 dakika pişirin.",
+          "text_en": "Cook the lentils in the water for 15 minutes until they absorb it and fall apart.",
+          "timerSec": 900
+        },
+        {
+          "order": 2,
+          "text_tr": "Ocaktan alıp bulguru ekleyin, kapağı kapalı 20 dakika şişmeye bırakın.",
+          "text_en": "Take off the heat, stir in the bulgur, cover and leave for 20 minutes to swell.",
+          "timerSec": 1200
+        },
+        {
+          "order": 3,
+          "text_tr": "Soğanı yağda kavurup salçaları ekleyin; mercimekli karışıma katın.",
+          "text_en": "Fry the onion in the oil, add the pastes, and mix into the lentils."
+        },
+        {
+          "order": 4,
+          "text_tr": "Yeşillikleri ve baharatları ekleyip yoğurun, elinizle sıkarak köfte şekli verin.",
+          "text_en": "Add the herbs and spices, knead, and squeeze into finger-shaped patties."
+        }
+      ],
+      "tips_tr": ["Köfteler ılıkken daha kolay şekil alır."],
+      "tips_en": ["The mixture shapes most easily while still warm."],
+      "serving_tr": "Marul yaprağı ve limonla.",
+      "serving_en": "With lettuce leaves and lemon.",
+      "pairsWith": [],
+      "weight": "medium",
+      "tags": ["vegan", "çay saati", "misafir"],
       "imageUrl": null,
       "reviewStatus": "draft"
     }

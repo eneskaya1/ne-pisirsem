@@ -15,17 +15,51 @@
       "prepMin": 5,
       "cookMin": 40,
       "servings": 6,
-      "diet": { "vegetarian": true, "vegan": false, "glutenFree": true },
+      "diet": {
+        "vegetarian": true,
+        "vegan": false,
+        "glutenFree": true
+      },
       "meatType": "yok",
       "mainIngredient": "sut",
       "ingredients": [
-        { "ingredientId": "pirinc", "amount": 0.5, "unit": "su bardağı" },
-        { "ingredientId": "su", "amount": 1.5, "unit": "su bardağı" },
-        { "ingredientId": "sut", "amount": 1, "unit": "lt" },
-        { "ingredientId": "seker", "amount": 1, "unit": "su bardağı" },
-        { "ingredientId": "pirinc-unu", "amount": 2, "unit": "yemek kaşığı" },
-        { "ingredientId": "vanilin", "amount": 1, "unit": "paket", "optional": true },
-        { "ingredientId": "tarcin", "amount": 1, "unit": "çay kaşığı", "note": "servis için" }
+        {
+          "ingredientId": "pirinc",
+          "amount": 0.5,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 1.5,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "sut",
+          "amount": 1,
+          "unit": "lt"
+        },
+        {
+          "ingredientId": "seker",
+          "amount": 1,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "pirinc-unu",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "vanilin",
+          "amount": 1,
+          "unit": "paket",
+          "optional": true
+        },
+        {
+          "ingredientId": "tarcin",
+          "amount": 1,
+          "unit": "çay kaşığı",
+          "note": "servis için"
+        }
       ],
       "steps": [
         {
@@ -64,7 +98,7 @@
       ],
       "serving_tr": "Soğuk, tarçın veya fındıkla.",
       "serving_en": "Cold, with cinnamon or crushed hazelnuts.",
-      "pairsWith": [],
+      "pairsWith": ["kuru-fasulye"],
       "weight": "light",
       "tags": ["sütlü tatlı", "klasik"],
       "imageUrl": null,
@@ -84,20 +118,68 @@
       "prepMin": 20,
       "cookMin": 35,
       "servings": 12,
-      "diet": { "vegetarian": true, "vegan": false, "glutenFree": false },
+      "diet": {
+        "vegetarian": true,
+        "vegan": false,
+        "glutenFree": false
+      },
       "meatType": "yok",
       "mainIngredient": "irmik",
       "ingredients": [
-        { "ingredientId": "yumurta", "amount": 4, "unit": "adet" },
-        { "ingredientId": "seker", "amount": 1, "unit": "su bardağı", "note": "kek için" },
-        { "ingredientId": "yogurt", "amount": 1, "unit": "su bardağı" },
-        { "ingredientId": "sivi-yag", "amount": 0.5, "unit": "su bardağı" },
-        { "ingredientId": "irmik", "amount": 1, "unit": "su bardağı" },
-        { "ingredientId": "un", "amount": 1, "unit": "su bardağı" },
-        { "ingredientId": "kabartma-tozu", "amount": 1, "unit": "paket" },
-        { "ingredientId": "seker", "amount": 2.5, "unit": "su bardağı", "note": "şerbet için" },
-        { "ingredientId": "su", "amount": 3, "unit": "su bardağı", "note": "şerbet için" },
-        { "ingredientId": "limon", "amount": 0.5, "unit": "adet", "note": "suyu ve kabuğu" },
+        {
+          "ingredientId": "yumurta",
+          "amount": 4,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "seker",
+          "amount": 1,
+          "unit": "su bardağı",
+          "note": "kek için"
+        },
+        {
+          "ingredientId": "yogurt",
+          "amount": 1,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "sivi-yag",
+          "amount": 0.5,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "irmik",
+          "amount": 1,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "un",
+          "amount": 1,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "kabartma-tozu",
+          "amount": 1,
+          "unit": "paket"
+        },
+        {
+          "ingredientId": "seker",
+          "amount": 2.5,
+          "unit": "su bardağı",
+          "note": "şerbet için"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 3,
+          "unit": "su bardağı",
+          "note": "şerbet için"
+        },
+        {
+          "ingredientId": "limon",
+          "amount": 0.5,
+          "unit": "adet",
+          "note": "suyu ve kabuğu"
+        },
         {
           "ingredientId": "hindistan-cevizi",
           "amount": 2,
@@ -141,6 +223,684 @@
       "pairsWith": [],
       "weight": "medium",
       "tags": ["şerbetli tatlı", "misafir"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "irmik-helvasi",
+      "slug": "irmik-helvasi",
+      "name_tr": "İrmik Helvası",
+      "name_en": "Semolina Halva",
+      "description_tr": "Tereyağında kavrulan irmiğin şerbetle demlendiği, dondurmayla da yenen helva.",
+      "description_en": "Semolina toasted in butter with pine nuts, then steeped in sweet milk syrup.",
+      "mealType": ["tatli"],
+      "region": "Genel",
+      "season": ["ilkbahar", "yaz", "sonbahar", "kis"],
+      "difficulty": 1,
+      "prepMin": 5,
+      "cookMin": 25,
+      "servings": 6,
+      "diet": {
+        "vegetarian": true,
+        "vegan": false,
+        "glutenFree": false
+      },
+      "meatType": "yok",
+      "mainIngredient": "irmik",
+      "ingredients": [
+        {
+          "ingredientId": "irmik",
+          "amount": 1,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "tereyagi",
+          "amount": 100,
+          "unit": "gr"
+        },
+        {
+          "ingredientId": "cam-fistigi",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "sut",
+          "amount": 1,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 1,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "seker",
+          "amount": 1,
+          "unit": "su bardağı"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Süt, su ve şekeri şeker eriyene kadar ısıtın.",
+          "text_en": "Warm the milk, water and sugar until the sugar dissolves."
+        },
+        {
+          "order": 2,
+          "text_tr": "Tereyağında irmik ve çam fıstığını, sürekli karıştırarak rengi dönene kadar 15 dakika kavurun.",
+          "text_en": "Toast the semolina and pine nuts in the butter, stirring constantly, for 15 minutes until golden.",
+          "timerSec": 900
+        },
+        {
+          "order": 3,
+          "text_tr": "Sıcak şerbeti dikkatle ekleyip suyunu çekene kadar karıştırın.",
+          "text_en": "Carefully pour in the hot syrup and stir until absorbed."
+        },
+        {
+          "order": 4,
+          "text_tr": "Kapağın altına kağıt havlu koyup kısık ateşte 10 dakika demlendirin.",
+          "text_en": "Put a paper towel under the lid and let it steam on low heat for 10 minutes.",
+          "timerSec": 600
+        }
+      ],
+      "tips_tr": ["Şerbeti eklerken buhar sıçrar; geri çekilin."],
+      "tips_en": ["The syrup spits when it hits the hot semolina, so stand back."],
+      "serving_tr": "Sıcak, tarçın veya dondurmayla.",
+      "serving_en": "Warm, with cinnamon or ice cream.",
+      "pairsWith": [],
+      "weight": "medium",
+      "tags": ["helva", "pratik", "geleneksel"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "asure",
+      "slug": "asure",
+      "name_tr": "Aşure",
+      "name_en": "Aşure (Noah's Pudding)",
+      "description_tr": "Buğday, bakliyat ve kuru meyvelerle yapılan, komşulara dağıtılan tatlı.",
+      "description_en": "A pudding of wheat, beans and dried fruit, traditionally made in large pots and shared with neighbours.",
+      "mealType": ["tatli"],
+      "region": "Genel",
+      "season": ["sonbahar", "kis"],
+      "difficulty": 2,
+      "prepMin": 20,
+      "cookMin": 120,
+      "servings": 12,
+      "diet": {
+        "vegetarian": true,
+        "vegan": true,
+        "glutenFree": false
+      },
+      "meatType": "yok",
+      "mainIngredient": "asurelik-bugday",
+      "ingredients": [
+        {
+          "ingredientId": "asurelik-bugday",
+          "amount": 1,
+          "unit": "su bardağı",
+          "note": "bir gece ıslatılmış"
+        },
+        {
+          "ingredientId": "nohut",
+          "amount": 0.5,
+          "unit": "su bardağı",
+          "note": "haşlanmış"
+        },
+        {
+          "ingredientId": "kuru-fasulye",
+          "amount": 0.5,
+          "unit": "su bardağı",
+          "note": "haşlanmış"
+        },
+        {
+          "ingredientId": "seker",
+          "amount": 2,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "kuru-kayisi",
+          "amount": 10,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "kuru-incir",
+          "amount": 6,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "kuru-uzum",
+          "amount": 0.5,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 12,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "ceviz",
+          "amount": 0.5,
+          "unit": "su bardağı",
+          "note": "süslemek için"
+        },
+        {
+          "ingredientId": "findik",
+          "amount": 0.25,
+          "unit": "su bardağı",
+          "note": "süslemek için"
+        },
+        {
+          "ingredientId": "nar",
+          "amount": 0.5,
+          "unit": "adet",
+          "note": "taneleri, süslemek için"
+        },
+        {
+          "ingredientId": "tarcin",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Buğdayı suyla, kısık ateşte yumuşayıp dağılana kadar 90 dakika pişirin.",
+          "text_en": "Simmer the wheat in the water for 90 minutes until very soft.",
+          "timerSec": 5400
+        },
+        {
+          "order": 2,
+          "text_tr": "Nohut, fasulye, doğranmış kayısı, incir ve üzümü ekleyip 15 dakika pişirin.",
+          "text_en": "Add the chickpeas, beans, chopped apricots, figs and raisins and cook for 15 minutes.",
+          "timerSec": 900
+        },
+        {
+          "order": 3,
+          "text_tr": "Şekeri ekleyip karıştırarak 15 dakika daha pişirin.",
+          "text_en": "Stir in the sugar and cook 15 more minutes, stirring.",
+          "timerSec": 900
+        },
+        {
+          "order": 4,
+          "text_tr": "Kaselere paylaştırıp soğutun; ceviz, fındık, nar ve tarçınla süsleyin.",
+          "text_en": "Pour into bowls, let cool and decorate with walnuts, hazelnuts, pomegranate and cinnamon."
+        }
+      ],
+      "tips_tr": ["Soğudukça koyulaşır; ocakta biraz cıvık bırakın."],
+      "tips_en": ["It thickens as it cools, so leave it a little loose on the stove."],
+      "serving_tr": "Soğuk; komşulara da gönderin.",
+      "serving_en": "Cold, and share some with the neighbours.",
+      "pairsWith": [],
+      "weight": "medium",
+      "tags": ["muharrem", "vegan", "paylaşmalık"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "kabak-tatlisi",
+      "slug": "kabak-tatlisi",
+      "name_tr": "Kabak Tatlısı",
+      "name_en": "Candied Pumpkin",
+      "description_tr": "Şekerle kendi suyunda pişen bal kabağı; tahin ve cevizle.",
+      "description_en": "Pumpkin slowly cooked in its own juice with sugar, served with tahini and walnuts.",
+      "mealType": ["tatli"],
+      "region": "Genel",
+      "season": ["sonbahar", "kis"],
+      "difficulty": 1,
+      "prepMin": 15,
+      "cookMin": 45,
+      "servings": 6,
+      "diet": {
+        "vegetarian": true,
+        "vegan": true,
+        "glutenFree": true
+      },
+      "meatType": "yok",
+      "mainIngredient": "bal-kabagi",
+      "ingredients": [
+        {
+          "ingredientId": "bal-kabagi",
+          "amount": 1,
+          "unit": "kg",
+          "note": "soyulmuş"
+        },
+        {
+          "ingredientId": "seker",
+          "amount": 1.5,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "ceviz",
+          "amount": 0.5,
+          "unit": "su bardağı",
+          "note": "servis için"
+        },
+        {
+          "ingredientId": "tahin",
+          "amount": 3,
+          "unit": "yemek kaşığı",
+          "note": "servis için"
+        },
+        {
+          "ingredientId": "kaymak",
+          "amount": 100,
+          "unit": "gr",
+          "optional": true
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Kabağı iri dilimler halinde tencereye dizip şekeri serpin, bir gece veya en az 3 saat bekletin.",
+          "text_en": "Arrange thick slices of pumpkin in a pot, cover with the sugar and leave overnight or for at least 3 hours."
+        },
+        {
+          "order": 2,
+          "text_tr": "Kabak suyunu salınca kapağı kapalı, kısık ateşte 40 dakika pişirin.",
+          "text_en": "Once it has released its juice, cover and cook on low heat for 40 minutes.",
+          "timerSec": 2400
+        },
+        {
+          "order": 3,
+          "text_tr": "Şerbetini çekip parlaklaşınca soğumaya bırakın.",
+          "text_en": "When the syrup is absorbed and the pumpkin glossy, let it cool."
+        }
+      ],
+      "tips_tr": ["Su eklemeyin; kabak kendi suyunda pişmeli."],
+      "tips_en": ["Don't add water; the pumpkin should cook in its own juice."],
+      "serving_tr": "Tahin, ceviz ve isterseniz kaymakla.",
+      "serving_en": "With tahini, walnuts and kaymak if you like.",
+      "pairsWith": [],
+      "weight": "light",
+      "tags": ["sonbahar", "vegan", "meyveli"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "sekerpare",
+      "slug": "sekerpare",
+      "name_tr": "Şekerpare",
+      "name_en": "Şekerpare (Syrup-soaked Semolina Cookies)",
+      "description_tr": "Bademli, irmikli kurabiyelerin şerbetle ıslatıldığı klasik tatlı.",
+      "description_en": "Soft semolina cookies topped with almonds and soaked in lemon syrup.",
+      "mealType": ["tatli"],
+      "region": "Genel",
+      "season": ["ilkbahar", "yaz", "sonbahar", "kis"],
+      "difficulty": 2,
+      "prepMin": 25,
+      "cookMin": 30,
+      "servings": 20,
+      "diet": {
+        "vegetarian": true,
+        "vegan": false,
+        "glutenFree": false
+      },
+      "meatType": "yok",
+      "mainIngredient": "irmik",
+      "ingredients": [
+        {
+          "ingredientId": "tereyagi",
+          "amount": 125,
+          "unit": "gr",
+          "note": "oda sıcaklığında"
+        },
+        {
+          "ingredientId": "seker",
+          "amount": 0.5,
+          "unit": "su bardağı",
+          "note": "hamur için"
+        },
+        {
+          "ingredientId": "yumurta",
+          "amount": 1,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "irmik",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "un",
+          "amount": 2,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "kabartma-tozu",
+          "amount": 1,
+          "unit": "çay kaşığı"
+        },
+        {
+          "ingredientId": "badem",
+          "amount": 20,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "seker",
+          "amount": 2.5,
+          "unit": "su bardağı",
+          "note": "şerbet için"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 2.5,
+          "unit": "su bardağı",
+          "note": "şerbet için"
+        },
+        {
+          "ingredientId": "limon",
+          "amount": 0.5,
+          "unit": "adet"
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Şerbet için şeker ve suyu 15 dakika kaynatın, limonu ekleyip soğutun.",
+          "text_en": "For the syrup, boil the sugar and water for 15 minutes, add the lemon and let it cool.",
+          "timerSec": 900
+        },
+        {
+          "order": 2,
+          "text_tr": "Tereyağı ve şekeri krema kıvamına gelene kadar çırpın, yumurtayı ekleyin.",
+          "text_en": "Cream the butter and sugar, then beat in the egg."
+        },
+        {
+          "order": 3,
+          "text_tr": "İrmik, un ve kabartma tozunu ekleyip ele yapışmayan bir hamur yoğurun.",
+          "text_en": "Add the semolina, flour and baking powder and knead to a soft, non-sticky dough."
+        },
+        {
+          "order": 4,
+          "text_tr": "Ceviz büyüklüğünde yuvarlayıp hafifçe bastırın, ortalarına badem koyun. 180°C fırında 25 dakika pişirin.",
+          "text_en": "Roll into walnut-sized balls, flatten slightly and press an almond into each. Bake at 180°C for 25 minutes.",
+          "timerSec": 1500
+        },
+        {
+          "order": 5,
+          "text_tr": "Sıcak tatlıların üzerine soğuk şerbeti dökün ve çekmesini bekleyin.",
+          "text_en": "Pour the cold syrup over the hot cookies and leave them to soak it up."
+        }
+      ],
+      "tips_tr": ["Şerbetli tatlıda biri sıcak, biri soğuk olmalı."],
+      "tips_en": ["For syrup desserts, one part must be hot and the other cold."],
+      "serving_tr": "Çayla, oda sıcaklığında.",
+      "serving_en": "At room temperature with tea.",
+      "pairsWith": [],
+      "weight": "heavy",
+      "tags": ["bayram", "şerbetli tatlı"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "muhallebi",
+      "slug": "muhallebi",
+      "name_tr": "Muhallebi",
+      "name_en": "Muhallebi (Milk Pudding)",
+      "description_tr": "Sütle pişen, pürüzsüz ve hafif klasik sütlü tatlı.",
+      "description_en": "A smooth, light milk pudding thickened with rice flour and starch.",
+      "mealType": ["tatli"],
+      "region": "Genel",
+      "season": ["ilkbahar", "yaz", "sonbahar", "kis"],
+      "difficulty": 1,
+      "prepMin": 5,
+      "cookMin": 20,
+      "servings": 6,
+      "diet": {
+        "vegetarian": true,
+        "vegan": false,
+        "glutenFree": true
+      },
+      "meatType": "yok",
+      "mainIngredient": "sut",
+      "ingredients": [
+        {
+          "ingredientId": "sut",
+          "amount": 1,
+          "unit": "lt"
+        },
+        {
+          "ingredientId": "seker",
+          "amount": 1,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "pirinc-unu",
+          "amount": 3,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "nisasta",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "vanilin",
+          "amount": 1,
+          "unit": "paket"
+        },
+        {
+          "ingredientId": "antep-fistigi",
+          "amount": 2,
+          "unit": "yemek kaşığı",
+          "note": "süslemek için",
+          "optional": true
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Pirinç unu ve nişastayı 1 su bardağı soğuk sütle pürüzsüz olana kadar karıştırın.",
+          "text_en": "Whisk the rice flour and starch with 1 cup of cold milk until smooth."
+        },
+        {
+          "order": 2,
+          "text_tr": "Kalan süt ve şekeri tencereye alıp ısıtın, unlu karışımı ekleyin.",
+          "text_en": "Heat the rest of the milk with the sugar and add the starch mixture."
+        },
+        {
+          "order": 3,
+          "text_tr": "Sürekli karıştırarak koyulaşıp kaynayana kadar 15 dakika pişirin, vanilini ekleyin.",
+          "text_en": "Stir constantly for 15 minutes until thick and bubbling, then add the vanilla.",
+          "timerSec": 900
+        },
+        {
+          "order": 4,
+          "text_tr": "Kaselere paylaştırıp buzdolabında soğutun.",
+          "text_en": "Pour into bowls and chill in the fridge."
+        }
+      ],
+      "tips_tr": ["Üzerinin kabuk bağlamaması için streç filmi muhallebiye değdirerek kapatın."],
+      "tips_en": ["Press cling film onto the surface to stop a skin forming."],
+      "serving_tr": "Antep fıstığı veya tarçınla.",
+      "serving_en": "With pistachios or cinnamon.",
+      "pairsWith": [],
+      "weight": "light",
+      "tags": ["sütlü tatlı", "pratik"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "keskul",
+      "slug": "keskul",
+      "name_tr": "Keşkül",
+      "name_en": "Keşkül (Almond Milk Pudding)",
+      "description_tr": "Bademli, hindistan cevizli, saray mutfağından gelen sütlü tatlı.",
+      "description_en": "An almond milk pudding with coconut, a dessert from the Ottoman palace kitchen.",
+      "mealType": ["tatli"],
+      "region": "Marmara",
+      "season": ["ilkbahar", "yaz", "sonbahar", "kis"],
+      "difficulty": 2,
+      "prepMin": 10,
+      "cookMin": 25,
+      "servings": 6,
+      "diet": {
+        "vegetarian": true,
+        "vegan": false,
+        "glutenFree": true
+      },
+      "meatType": "yok",
+      "mainIngredient": "badem",
+      "ingredients": [
+        {
+          "ingredientId": "sut",
+          "amount": 1,
+          "unit": "lt"
+        },
+        {
+          "ingredientId": "badem",
+          "amount": 0.75,
+          "unit": "su bardağı",
+          "note": "kabuğu soyulmuş, çekilmiş"
+        },
+        {
+          "ingredientId": "seker",
+          "amount": 1,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "pirinc-unu",
+          "amount": 3,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "nisasta",
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "yumurta",
+          "amount": 1,
+          "unit": "adet",
+          "note": "sarısı"
+        },
+        {
+          "ingredientId": "hindistan-cevizi",
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        {
+          "ingredientId": "antep-fistigi",
+          "amount": 2,
+          "unit": "yemek kaşığı",
+          "note": "süslemek için",
+          "optional": true
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Pirinç unu, nişasta ve yumurta sarısını 1 su bardağı soğuk sütle çırpın.",
+          "text_en": "Whisk the rice flour, starch and egg yolk with 1 cup of cold milk."
+        },
+        {
+          "order": 2,
+          "text_tr": "Kalan süt, şeker ve bademi ısıtıp karışımı ekleyin.",
+          "text_en": "Heat the rest of the milk with the sugar and ground almonds, then add the mixture."
+        },
+        {
+          "order": 3,
+          "text_tr": "Sürekli karıştırarak 20 dakika koyulaşana kadar pişirin, hindistan cevizini ekleyin.",
+          "text_en": "Stir constantly for 20 minutes until thick, then add the coconut.",
+          "timerSec": 1200
+        },
+        {
+          "order": 4,
+          "text_tr": "Kaselere paylaştırıp soğutun.",
+          "text_en": "Pour into bowls and chill."
+        }
+      ],
+      "tips_tr": ["Bademi kabuğu soyulmuş ve ince çekilmiş kullanın; tatlı pürüzsüz olur."],
+      "tips_en": ["Use blanched, finely ground almonds for a smooth pudding."],
+      "serving_tr": "Hindistan cevizi ve fıstıkla.",
+      "serving_en": "Topped with coconut and pistachio.",
+      "pairsWith": [],
+      "weight": "light",
+      "tags": ["saray mutfağı", "sütlü tatlı"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "kayisi-tatlisi",
+      "slug": "kayisi-tatlisi",
+      "name_tr": "Kayısı Tatlısı",
+      "name_en": "Stuffed Dried Apricots",
+      "description_tr": "Şerbette pişen Malatya kayısıları; ceviz ve kaymakla.",
+      "description_en": "Malatya dried apricots poached in syrup and filled with walnuts or kaymak.",
+      "mealType": ["tatli"],
+      "region": "Doğu Anadolu",
+      "season": ["sonbahar", "kis"],
+      "difficulty": 1,
+      "prepMin": 15,
+      "cookMin": 25,
+      "servings": 6,
+      "diet": {
+        "vegetarian": true,
+        "vegan": false,
+        "glutenFree": true
+      },
+      "meatType": "yok",
+      "mainIngredient": "kuru-kayisi",
+      "ingredients": [
+        {
+          "ingredientId": "kuru-kayisi",
+          "amount": 250,
+          "unit": "gr",
+          "note": "bir gece ıslatılmış"
+        },
+        {
+          "ingredientId": "seker",
+          "amount": 1,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "su",
+          "amount": 2,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "limon",
+          "amount": 0.25,
+          "unit": "adet"
+        },
+        {
+          "ingredientId": "ceviz",
+          "amount": 0.5,
+          "unit": "su bardağı"
+        },
+        {
+          "ingredientId": "kaymak",
+          "amount": 100,
+          "unit": "gr",
+          "optional": true
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Şeker ve suyu kaynatın, kayısıları ekleyip kısık ateşte 20 dakika pişirin.",
+          "text_en": "Boil the sugar and water, add the apricots and simmer for 20 minutes.",
+          "timerSec": 1200
+        },
+        {
+          "order": 2,
+          "text_tr": "Limon suyunu ekleyip şerbetinde soğutun.",
+          "text_en": "Add the lemon juice and let them cool in the syrup."
+        },
+        {
+          "order": 3,
+          "text_tr": "Kayısıları ortadan açıp ceviz veya kaymakla doldurun.",
+          "text_en": "Open each apricot and fill with walnuts or kaymak."
+        }
+      ],
+      "tips_tr": ["Malatya kayısısının gün kurusu en lezzetlisidir."],
+      "tips_en": ["Sun-dried Malatya apricots give the best flavour."],
+      "serving_tr": "Soğuk, kaymakla.",
+      "serving_en": "Cold, with kaymak.",
+      "pairsWith": [],
+      "weight": "light",
+      "tags": ["malatya", "meyveli"],
       "imageUrl": null,
       "reviewStatus": "draft"
     }
