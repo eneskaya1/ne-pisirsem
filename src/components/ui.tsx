@@ -10,7 +10,18 @@ import {
   type ViewStyle,
 } from 'react-native';
 
+import Svg, { Path } from 'react-native-svg';
+
 import { TOUCH, colors, font, radius, spacing } from '@/theme';
+
+/** Drawn rather than typed: the "›" glyph varies by font. */
+export function Chevron({ color = colors.primary }: { color?: string }) {
+  return (
+    <Svg width={10} height={16} viewBox="0 0 10 16" aria-hidden>
+      <Path d="M2 2l6 6-6 6" stroke={color} strokeWidth={2.2} fill="none" strokeLinecap="round" />
+    </Svg>
+  );
+}
 
 export function Screen({
   children,
@@ -31,7 +42,7 @@ export function Screen({
   );
 }
 
-type ButtonVariant = 'primary' | 'secondary' | 'ghost' | 'olive';
+type ButtonVariant = 'primary' | 'secondary' | 'ghost' | 'accent';
 
 export function Button({
   label,
@@ -92,10 +103,15 @@ const VARIANTS: Record<ButtonVariant, { bg: string; pressed: string; fg: string;
       fg: colors.onPrimary,
       border: colors.primary,
     },
-    olive: { bg: colors.olive, pressed: '#3D4818', fg: colors.onPrimary, border: colors.olive },
+    accent: {
+      bg: colors.accent,
+      pressed: colors.accentPressed,
+      fg: colors.onPrimary,
+      border: colors.accent,
+    },
     secondary: {
       bg: colors.surface,
-      pressed: colors.surfaceAlt,
+      pressed: colors.primarySoft,
       fg: colors.primary,
       border: colors.primary,
     },
@@ -132,7 +148,13 @@ export function Chip({
         pressed && !selected && { backgroundColor: colors.surfaceAlt },
       ]}
     >
-      <Text style={[font.small, styles.chipText, selected && styles.chipTextSelected]}>
+      <Text
+        style={[
+          selected ? font.smallStrong : font.small,
+          styles.chipText,
+          selected && styles.chipTextSelected,
+        ]}
+      >
         {selected ? '✓ ' : ''}
         {label}
       </Text>
@@ -181,6 +203,50 @@ export function EmptyState({
   );
 }
 
+/** A grouped list of destinations: one surface, hairline separators (not a grid of cards). */
+export function NavGroup({ children }: { children: ReactNode }) {
+  return <View style={styles.navGroup}>{children}</View>;
+}
+
+export function NavRow({
+  icon,
+  title,
+  sub,
+  onPress,
+  last,
+  testID,
+}: {
+  icon: string;
+  title: string;
+  sub?: string;
+  onPress: () => void;
+  last?: boolean;
+  testID?: string;
+}) {
+  return (
+    <Pressable
+      accessibilityRole="button"
+      accessibilityLabel={sub ? `${title}. ${sub}` : title}
+      onPress={onPress}
+      testID={testID}
+      style={({ pressed }) => [
+        styles.navRow,
+        !last && styles.navRowDivider,
+        pressed && { backgroundColor: colors.surfaceAlt },
+      ]}
+    >
+      <Text style={styles.navIcon} aria-hidden>
+        {icon}
+      </Text>
+      <View style={styles.navBody}>
+        <Text style={[font.bodyStrong, { color: colors.text }]}>{title}</Text>
+        {sub ? <Text style={[font.small, styles.muted]}>{sub}</Text> : null}
+      </View>
+      <Chevron />
+    </Pressable>
+  );
+}
+
 export function Muted({ children, style }: { children: ReactNode; style?: StyleProp<ViewStyle> }) {
   return (
     <View style={style}>
@@ -225,9 +291,9 @@ export const styles = StyleSheet.create({
     borderColor: colors.border,
     backgroundColor: colors.surface,
   },
-  chipSelected: { backgroundColor: colors.olive, borderColor: colors.olive },
+  chipSelected: { backgroundColor: colors.accent, borderColor: colors.accent },
   chipText: { color: colors.text },
-  chipTextSelected: { color: colors.onPrimary, fontWeight: '600' },
+  chipTextSelected: { color: colors.onPrimary },
   chipRow: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm },
   sectionTitle: { color: colors.text, marginBottom: spacing.xs },
   card: {
@@ -238,6 +304,24 @@ export const styles = StyleSheet.create({
     borderColor: colors.border,
     gap: spacing.sm,
   },
+  navGroup: {
+    backgroundColor: colors.surface,
+    borderRadius: radius.md,
+    borderWidth: StyleSheet.hairlineWidth,
+    borderColor: colors.border,
+    overflow: 'hidden',
+  },
+  navRow: {
+    minHeight: 64,
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: spacing.md,
+    paddingHorizontal: spacing.lg,
+    paddingVertical: spacing.md,
+  },
+  navRowDivider: { borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: colors.border },
+  navIcon: { fontSize: 24, width: 32, textAlign: 'center' },
+  navBody: { flex: 1, gap: 2 },
   empty: { alignItems: 'center', paddingVertical: spacing.xxl, gap: spacing.sm },
   emptyIcon: { fontSize: 48 },
   emptyActions: { alignSelf: 'stretch', gap: spacing.sm, marginTop: spacing.md },

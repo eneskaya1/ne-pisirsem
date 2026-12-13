@@ -101,9 +101,8 @@ export default function MenuScreen() {
       }
     >
       <Text style={[font.body, { color: colors.textMuted }]}>{t('menu.subtitle')}</Text>
-      <Text style={[font.bodyStrong, { color: colors.olive }]}>
-        ⏱ {t('menu.totalTime', { minutes: menuMinutes(menu) })} ·{' '}
-        {t('menu.balance', { weights: picked.map((r) => t(`weight.${r.weight}`)).join(' · ') })}
+      <Text style={[font.bodyStrong, { color: colors.accent }]}>
+        ⏱ {t('menu.totalTime', { minutes: menuMinutes(menu) })}
       </Text>
 
       {COURSES.map((course) => {
@@ -171,12 +170,12 @@ function SmallButton({
       testID={testID}
       style={({ pressed }) => [
         styles.small,
-        selected && { backgroundColor: colors.oliveSoft, borderColor: colors.olive },
+        selected && { backgroundColor: colors.accentSoft, borderColor: colors.accent },
         pressed && { backgroundColor: colors.surfaceAlt },
         disabled && { opacity: 0.4 },
       ]}
     >
-      <Text style={[font.small, { color: colors.text, fontWeight: '600' }]}>{label}</Text>
+      <Text style={[font.smallStrong, { color: colors.text }]}>{label}</Text>
     </Pressable>
   );
 }
@@ -202,5 +201,5 @@ const styles = StyleSheet.create({
     borderColor: colors.border,
     backgroundColor: colors.surface,
   },
-  toast: { color: colors.olive, textAlign: 'center' },
+  toast: { color: colors.accent, textAlign: 'center' },
 });

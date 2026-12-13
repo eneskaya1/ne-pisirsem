@@ -1,4 +1,11 @@
+import {
+  BricolageGrotesque_400Regular,
+  BricolageGrotesque_600SemiBold,
+  BricolageGrotesque_800ExtraBold,
+} from '@expo-google-fonts/bricolage-grotesque';
+import { useFonts } from 'expo-font';
 import { Stack } from 'expo-router';
+import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
 import { useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
@@ -6,7 +13,10 @@ import { useTranslation } from 'react-i18next';
 import { LanguageToggle } from '@/components/LanguageToggle';
 import { deviceLanguage } from '@/i18n'; // importing also initialises i18next
 import { useUserStore } from '@/store/user';
-import { colors } from '@/theme';
+import { FONT_FAMILY, colors } from '@/theme';
+
+// Keep the splash up until the typeface is ready, so text never re-flows on first paint.
+void SplashScreen.preventAutoHideAsync();
 
 /** Deep links (e.g. a timer notification or a shared recipe) keep Home underneath, so Back works. */
 export const unstable_settings = { anchor: 'index' };
@@ -14,11 +24,23 @@ export const unstable_settings = { anchor: 'index' };
 export default function RootLayout() {
   const { t, i18n } = useTranslation();
   const language = useUserStore((s) => s.language);
+  const [fontsLoaded, fontError] = useFonts({
+    BricolageGrotesque_400Regular,
+    BricolageGrotesque_600SemiBold,
+    BricolageGrotesque_800ExtraBold,
+  });
+  const ready = fontsLoaded || !!fontError; // on error, fall back to the system font
 
   useEffect(() => {
     const lang = language ?? deviceLanguage();
     if (i18n.language !== lang) void i18n.changeLanguage(lang);
   }, [language, i18n]);
+
+  useEffect(() => {
+    if (ready) void SplashScreen.hideAsync();
+  }, [ready]);
+
+  if (!ready) return null;
 
   return (
     <>
@@ -27,7 +49,7 @@ export default function RootLayout() {
         screenOptions={{
           headerStyle: { backgroundColor: colors.bg },
           headerTintColor: colors.primary,
-          headerTitleStyle: { color: colors.text, fontWeight: '700' },
+          headerTitleStyle: { color: colors.text, fontFamily: FONT_FAMILY.extrabold, fontSize: 20 },
           headerShadowVisible: false,
           contentStyle: { backgroundColor: colors.bg },
           headerBackButtonDisplayMode: 'minimal',

@@ -14,7 +14,7 @@ export function RecipeThumb({ recipe, size = 72 }: { recipe: Recipe; size?: numb
     return (
       <Image
         source={{ uri: recipe.imageUrl }}
-        style={{ width: size, height: size, borderRadius: radius.md }}
+        style={{ width: size, height: size, borderRadius: radius.sm }}
         accessibilityIgnoresInvertColors
       />
     );
@@ -32,13 +32,23 @@ export function RecipeThumb({ recipe, size = 72 }: { recipe: Recipe; size?: numb
   );
 }
 
-export function RecipeMeta({ recipe }: { recipe: Recipe }) {
+/** Time, difficulty and region as separate items: no "A · B · C" strings (DESIGN.md). */
+export function RecipeMeta({ recipe, onTile }: { recipe: Recipe; onTile?: boolean }) {
   const { t } = useTranslation();
+  const color = onTile ? colors.onTileMuted : colors.textMuted;
+  const items = [
+    `⏱ ${t('common.minutes', { count: totalMinutes(recipe) })}`,
+    t(`difficulty.${recipe.difficulty}`),
+    t(`region.${recipe.region}`),
+  ];
   return (
-    <Text style={[font.small, styles.meta]}>
-      ⏱ {t('common.minutes', { count: totalMinutes(recipe) })} ·{' '}
-      {t(`difficulty.${recipe.difficulty}`)} · {t(`region.${recipe.region}`)}
-    </Text>
+    <View style={styles.metaRow}>
+      {items.map((item) => (
+        <Text key={item} style={[font.small, { color }]}>
+          {item}
+        </Text>
+      ))}
+    </View>
   );
 }
 
@@ -48,12 +58,17 @@ export function RecipeCard({
   onPress,
   right,
   testID,
+  grouped,
+  last,
 }: {
   recipe: Recipe;
   subtitle?: string;
   onPress: () => void;
   right?: ReactNode;
   testID?: string;
+  /** Row inside a `NavGroup` (one surface, hairline dividers) instead of a standalone card. */
+  grouped?: boolean;
+  last?: boolean;
 }) {
   const lang = useLang();
   return (
@@ -62,7 +77,12 @@ export function RecipeCard({
       accessibilityLabel={`${recipe.name_tr}. ${subtitle ?? recipeDescription(recipe, lang)}`}
       onPress={onPress}
       testID={testID}
-      style={({ pressed }) => [styles.card, pressed && { backgroundColor: colors.surfaceAlt }]}
+      style={({ pressed }) => [
+        styles.card,
+        grouped && styles.grouped,
+        grouped && !last && styles.divider,
+        pressed && { backgroundColor: colors.surfaceAlt },
+      ]}
     >
       <RecipeThumb recipe={recipe} />
       <View style={styles.body}>
@@ -78,7 +98,7 @@ export function RecipeCard({
 }
 
 const styles = StyleSheet.create({
-  thumb: { borderRadius: radius.md, alignItems: 'center', justifyContent: 'center' },
+  thumb: { borderRadius: radius.sm, alignItems: 'center', justifyContent: 'center' },
   card: {
     flexDirection: 'row',
     gap: spacing.md,
@@ -90,8 +110,10 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     minHeight: 88,
   },
+  grouped: { borderWidth: 0, borderRadius: 0, paddingHorizontal: spacing.lg },
+  divider: { borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: colors.border },
   body: { flex: 1, gap: 2 },
   name: { color: colors.text },
-  meta: { color: colors.textMuted },
-  subtitle: { color: colors.text },
+  metaRow: { flexDirection: 'row', flexWrap: 'wrap', columnGap: spacing.md },
+  subtitle: { color: colors.text, marginTop: 2 },
 });

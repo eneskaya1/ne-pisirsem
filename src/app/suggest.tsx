@@ -6,7 +6,8 @@ import { useTranslation } from 'react-i18next';
 import { RECIPES } from '@data/index';
 
 import { RecipeCard, RecipeMeta, RecipeThumb } from '@/components/RecipeCard';
-import { Button, Card, EmptyState, Screen, SectionTitle } from '@/components/ui';
+import { CiniTile } from '@/components/Cini';
+import { Button, EmptyState, NavGroup, Screen, SectionTitle } from '@/components/ui';
 import { clearFilter, suggestRelaxations } from '@/engine/filters';
 import { useLang } from '@/hooks/useLang';
 import { useSuggestions } from '@/hooks/useSuggestions';
@@ -14,7 +15,7 @@ import { formatReasons, recipeDescription } from '@/i18n/format';
 import { useSessionStore } from '@/store/session';
 import { useUserStore } from '@/store/user';
 import { EMPTY_FILTERS } from '@/types';
-import { colors, font, spacing } from '@/theme';
+import { colors, font, radius, spacing } from '@/theme';
 
 export default function SuggestScreen() {
   const { t } = useTranslation();
@@ -97,33 +98,37 @@ export default function SuggestScreen() {
       {onlyRecent ? (
         <Text style={[font.small, styles.notice]}>{t('suggest.onlyRecent')}</Text>
       ) : null}
-      <Card style={styles.hero}>
-        <View style={styles.thumbWrap}>
-          <RecipeThumb recipe={r} size={120} />
-        </View>
-        <Text style={[font.display, styles.name]} testID="suggestion-name">
+      <CiniTile>
+        <RecipeThumb recipe={r} size={64} />
+        <Text style={[font.hero, styles.name]} testID="suggestion-name">
           {r.name_tr}
         </Text>
-        <RecipeMeta recipe={r} />
-        <Text style={[font.body, styles.desc]}>{recipeDescription(r, lang)}</Text>
+        <RecipeMeta recipe={r} onTile />
         <View style={styles.reason}>
-          <Text style={[font.bodyStrong, { color: colors.olive }]} testID="suggestion-reason">
-            ✨ {formatReasons(current.reasons, t, lang)}
+          <Text style={[font.smallStrong, { color: colors.accent }]} testID="suggestion-reason">
+            ✓ {formatReasons(current.reasons, t, lang)}
           </Text>
         </View>
-      </Card>
+      </CiniTile>
+      <Text style={[font.body, styles.desc]}>{recipeDescription(r, lang)}</Text>
 
       {others.length ? (
         <View style={styles.others}>
           <SectionTitle>{t('suggest.alternatives')}</SectionTitle>
-          {others.map((s) => (
-            <RecipeCard
-              key={s.recipe.id}
-              recipe={s.recipe}
-              subtitle={formatReasons(s.reasons, t, lang)}
-              onPress={() => router.push({ pathname: '/recipe/[id]', params: { id: s.recipe.id } })}
-            />
-          ))}
+          <NavGroup>
+            {others.map((s, i) => (
+              <RecipeCard
+                key={s.recipe.id}
+                grouped
+                last={i === others.length - 1}
+                recipe={s.recipe}
+                subtitle={formatReasons(s.reasons, t, lang)}
+                onPress={() =>
+                  router.push({ pathname: '/recipe/[id]', params: { id: s.recipe.id } })
+                }
+              />
+            ))}
+          </NavGroup>
         </View>
       ) : null}
     </Screen>
@@ -133,14 +138,13 @@ export default function SuggestScreen() {
 const styles = StyleSheet.create({
   row: { flexDirection: 'row', gap: spacing.md },
   flex: { flex: 1 },
-  hero: { alignItems: 'center', paddingVertical: spacing.xl, gap: spacing.sm },
-  thumbWrap: { marginBottom: spacing.sm },
-  name: { color: colors.text, textAlign: 'center' },
-  desc: { color: colors.text, textAlign: 'center' },
+  name: { color: colors.onPrimary, marginTop: spacing.sm },
+  desc: { color: colors.text, maxWidth: 560 },
   reason: {
+    alignSelf: 'flex-start',
     marginTop: spacing.sm,
-    backgroundColor: colors.oliveSoft,
-    borderRadius: 12,
+    backgroundColor: colors.surface,
+    borderRadius: radius.pill,
     paddingHorizontal: spacing.md,
     paddingVertical: spacing.sm,
   },
@@ -148,7 +152,7 @@ const styles = StyleSheet.create({
     color: colors.text,
     backgroundColor: colors.primarySoft,
     padding: spacing.md,
-    borderRadius: 12,
+    borderRadius: radius.sm,
   },
   others: { gap: spacing.sm },
 });

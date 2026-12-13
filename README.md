@@ -58,7 +58,8 @@ src/store/            Zustand stores persisted to expo-sqlite kv-store
 src/theme/            colours, spacing, type
 ```
 
-See [PLAN.md](PLAN.md) for the architecture and [DECISIONS.md](DECISIONS.md) for why things are the way they are.
+See [PLAN.md](PLAN.md) for the architecture, [DECISIONS.md](DECISIONS.md) for why things are the way they are,
+and [DESIGN.md](DESIGN.md) for the visual system (read it before restyling a screen).
 
 ## Adding a recipe
 

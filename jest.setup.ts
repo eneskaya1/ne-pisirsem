@@ -31,3 +31,13 @@ jest.mock('expo-notifications', () => {
     cancelScheduledNotificationAsync: jest.fn(async () => undefined),
   };
 });
+
+// Fonts load instantly in tests; the splash screen is a no-op.
+jest.mock('expo-font', () => ({
+  ...jest.requireActual('expo-font'),
+  useFonts: () => [true, null],
+}));
+jest.mock('expo-splash-screen', () => ({
+  preventAutoHideAsync: jest.fn(async () => true),
+  hideAsync: jest.fn(async () => true),
+}));

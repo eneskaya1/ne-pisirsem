@@ -151,7 +151,7 @@ export default function CookScreen() {
               onPress={() => setIndex(recipe.steps.findIndex((s) => s.order === Number(order)))}
               style={[styles.timerChip, isDone(tm, now) && styles.timerChipDone]}
             >
-              <Text style={[font.small, { color: colors.text, fontWeight: '700' }]}>
+              <Text style={[font.smallStrong, { color: colors.text }]}>
                 {t('cook.stepOf', { current: order, total })}: {formatClock(remainingSec(tm, now))}
               </Text>
             </Pressable>
@@ -249,14 +249,14 @@ export default function CookScreen() {
       <View style={styles.nav}>
         <Button
           variant="secondary"
-          label={`‹ ${t('cook.prev')}`}
+          label={t('cook.prev')}
           onPress={() => setIndex((i) => Math.max(0, i - 1))}
           disabled={index === 0}
           style={styles.flex}
           testID="cook-prev"
         />
         <Button
-          label={isLast ? `✓ ${t('cook.finish')}` : `${t('cook.next')} ›`}
+          label={isLast ? `✓ ${t('cook.finish')}` : t('cook.next')}
           onPress={() => (isLast ? setFinishing(true) : setIndex((i) => i + 1))}
           style={styles.flex}
           testID="cook-next"
@@ -309,7 +309,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     paddingHorizontal: spacing.md,
     borderRadius: radius.pill,
-    backgroundColor: colors.oliveSoft,
+    backgroundColor: colors.accentSoft,
   },
   timerChipDone: { backgroundColor: colors.primarySoft },
   body: { padding: spacing.xl, gap: spacing.xl },
@@ -323,9 +323,8 @@ const styles = StyleSheet.create({
     borderColor: colors.border,
   },
   clock: {
-    fontSize: 56,
-    fontWeight: '800',
-    color: colors.olive,
+    ...font.clock,
+    color: colors.accent,
     fontVariant: ['tabular-nums'],
   },
   ingToggle: { minHeight: TOUCH, justifyContent: 'center' },

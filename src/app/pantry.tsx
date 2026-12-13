@@ -6,7 +6,7 @@ import { useTranslation } from 'react-i18next';
 import { INGREDIENTS, INGREDIENTS_BY_ID, RECIPES } from '@data/index';
 
 import { RecipeCard } from '@/components/RecipeCard';
-import { Chip, ChipRow, EmptyState, Muted, Screen, SectionTitle } from '@/components/ui';
+import { Chip, ChipRow, EmptyState, Muted, NavGroup, Screen, SectionTitle } from '@/components/ui';
 import { SUGGESTION_WEIGHTS } from '@/config/suggestion';
 import { activeFilterKeys, applyFilters } from '@/engine/filters';
 import { rankByPantry, searchIngredients } from '@/engine/pantry';
@@ -105,22 +105,26 @@ export default function PantryScreen() {
       ) : (
         <View style={styles.results}>
           <SectionTitle>{t('pantry.results')}</SectionTitle>
-          {results.map(({ recipe, match }) => (
-            <RecipeCard
-              key={recipe.id}
-              recipe={recipe}
-              testID={`pantry-result-${recipe.id}`}
-              subtitle={`${t('pantry.matched', {
-                have: match.have.length,
-                total: match.have.length + match.missing.length,
-              })} · ${
-                match.missing.length
-                  ? t('pantry.missing', { items: match.missing.map(name).join(', ') })
-                  : t('pantry.allThere')
-              }`}
-              onPress={() => router.push({ pathname: '/recipe/[id]', params: { id: recipe.id } })}
-            />
-          ))}
+          <NavGroup>
+            {results.map(({ recipe, match }, i) => (
+              <RecipeCard
+                key={recipe.id}
+                grouped
+                last={i === results.length - 1}
+                recipe={recipe}
+                testID={`pantry-result-${recipe.id}`}
+                subtitle={`${t('pantry.matched', {
+                  have: match.have.length,
+                  total: match.have.length + match.missing.length,
+                })} · ${
+                  match.missing.length
+                    ? t('pantry.missing', { items: match.missing.map(name).join(', ') })
+                    : t('pantry.allThere')
+                }`}
+                onPress={() => router.push({ pathname: '/recipe/[id]', params: { id: recipe.id } })}
+              />
+            ))}
+          </NavGroup>
         </View>
       )}
     </Screen>
@@ -138,7 +142,7 @@ const styles = StyleSheet.create({
     color: colors.text,
   },
   selected: {
-    backgroundColor: colors.oliveSoft,
+    backgroundColor: colors.accentSoft,
     padding: spacing.md,
     borderRadius: radius.md,
     gap: spacing.xs,

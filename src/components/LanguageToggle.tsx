@@ -3,7 +3,7 @@ import { useTranslation } from 'react-i18next';
 
 import { useLang } from '@/hooks/useLang';
 import { useUserStore } from '@/store/user';
-import { colors, radius } from '@/theme';
+import { FONT_FAMILY, colors, radius } from '@/theme';
 
 /** Header button that flips the UI between Turkish and English. */
 export function LanguageToggle() {
@@ -33,5 +33,5 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     borderRadius: radius.pill,
   },
-  text: { color: colors.primary, fontWeight: '800', fontSize: 15, letterSpacing: 0.5 },
+  text: { color: colors.primary, fontFamily: FONT_FAMILY.extrabold, fontSize: 15 },
 });

@@ -15,7 +15,6 @@ const tr = {
     language: 'Dil',
   },
   home: {
-    greeting: 'Bugün ne yesek?',
     suggestButton: 'Bugün ne pişirsem?',
     suggestHint: 'Tek dokunuşla öneri al',
     quickFilters: 'Hızlı filtreler',
@@ -203,7 +202,6 @@ const tr = {
     unlock: 'Sabitlemeyi kaldır',
     addAll: 'Tüm menüyü alışveriş listesine ekle',
     totalTime: 'Toplam hazırlık: ~{{minutes}} dk',
-    balance: 'Denge: {{weights}}',
     empty: 'Bu filtrelerle dengeli bir menü kurulamadı.',
     emptyAction: 'Filtreleri temizle',
     missingCourse: 'Bu kap için uygun yemek yok',

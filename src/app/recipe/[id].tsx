@@ -74,7 +74,7 @@ export default function RecipeScreen() {
               testID="favorite-toggle"
             />
             <Button
-              variant="olive"
+              variant="accent"
               icon="✓"
               label={t('recipe.cooked')}
               onPress={() => setRating(true)}
@@ -85,12 +85,13 @@ export default function RecipeScreen() {
         </>
       }
     >
-      <Stack.Screen options={{ title: recipe.name_tr }} />
+      {/* The dish name is the page's hero; the header stays empty to avoid saying it twice. */}
+      <Stack.Screen options={{ title: '' }} />
 
       <View style={styles.header}>
         <RecipeThumb recipe={recipe} size={96} />
         <View style={styles.flex}>
-          <Text style={[font.title, { color: colors.text }]} accessibilityRole="header">
+          <Text style={[font.display, { color: colors.text }]} accessibilityRole="header">
             {recipe.name_tr}
           </Text>
           {lang === 'en' ? (
@@ -105,15 +106,21 @@ export default function RecipeScreen() {
         </Text>
       ) : null}
 
+      {/* One surface: time on the first row, difficulty and region on the second. */}
       <View style={styles.facts}>
-        <Fact label={t('recipe.prep')} value={t('common.minutes', { count: recipe.prepMin })} />
-        <Fact label={t('recipe.cook')} value={t('common.minutes', { count: recipe.cookMin })} />
-        <Fact
-          label={t('recipe.total')}
-          value={t('common.minutes', { count: recipe.prepMin + recipe.cookMin })}
-        />
-        <Fact label={t('recipe.difficulty')} value={t(`difficulty.${recipe.difficulty}`)} />
-        <Fact label={t('recipe.region')} value={t(`region.${recipe.region}`)} />
+        <View style={styles.factRow}>
+          <Fact label={t('recipe.prep')} value={t('common.minutes', { count: recipe.prepMin })} />
+          <Fact label={t('recipe.cook')} value={t('common.minutes', { count: recipe.cookMin })} />
+          <Fact
+            label={t('recipe.total')}
+            value={t('common.minutes', { count: recipe.prepMin + recipe.cookMin })}
+            last
+          />
+        </View>
+        <View style={[styles.factRow, styles.factRowLast]}>
+          <Fact label={t('recipe.difficulty')} value={t(`difficulty.${recipe.difficulty}`)} />
+          <Fact label={t('recipe.region')} value={t(`region.${recipe.region}`)} last />
+        </View>
       </View>
 
       <Card>
@@ -194,14 +201,14 @@ export default function RecipeScreen() {
             </View>
             <Text style={[font.body, styles.flex, { color: colors.text }]}>
               {lang === 'en' ? s.text_en : s.text_tr}
-              {s.timerSec ? <Text style={{ color: colors.olive }}> ⏱</Text> : null}
+              {s.timerSec ? <Text style={{ color: colors.accent }}> ⏱</Text> : null}
             </Text>
           </View>
         ))}
       </Card>
 
       {tips.length ? (
-        <Card style={{ backgroundColor: colors.oliveSoft }}>
+        <Card style={{ backgroundColor: colors.accentSoft }}>
           <SectionTitle>💡 {t('recipe.tips')}</SectionTitle>
           {tips.map((tip, i) => (
             <Text key={i} style={[font.body, { color: colors.text }]}>
@@ -244,9 +251,13 @@ export default function RecipeScreen() {
   );
 }
 
-function Fact({ label, value }: { label: string; value: string }) {
+function Fact({ label, value, last }: { label: string; value: string; last?: boolean }) {
   return (
-    <View style={styles.fact} accessible accessibilityLabel={`${label}: ${value}`}>
+    <View
+      style={[styles.fact, !last && styles.factDivider]}
+      accessible
+      accessibilityLabel={`${label}: ${value}`}
+    >
       <Text style={[font.small, { color: colors.textMuted }]}>{label}</Text>
       <Text style={[font.bodyStrong, { color: colors.text }]}>{value}</Text>
     </View>
@@ -295,16 +306,20 @@ const styles = StyleSheet.create({
     padding: spacing.sm,
     borderRadius: radius.sm,
   },
-  facts: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm },
-  fact: {
+  facts: {
     backgroundColor: colors.surface,
     borderRadius: radius.md,
     borderWidth: StyleSheet.hairlineWidth,
     borderColor: colors.border,
-    paddingHorizontal: spacing.md,
-    paddingVertical: spacing.sm,
-    minWidth: 96,
   },
+  factRow: {
+    flexDirection: 'row',
+    borderBottomWidth: StyleSheet.hairlineWidth,
+    borderBottomColor: colors.border,
+  },
+  factRowLast: { borderBottomWidth: 0 },
+  fact: { flex: 1, paddingHorizontal: spacing.md, paddingVertical: spacing.sm },
+  factDivider: { borderRightWidth: StyleSheet.hairlineWidth, borderRightColor: colors.border },
   ingHeader: {
     flexDirection: 'row',
     justifyContent: 'space-between',
@@ -342,7 +357,7 @@ const styles = StyleSheet.create({
     marginTop: 1,
   },
   toast: {
-    color: colors.olive,
+    color: colors.accent,
     textAlign: 'center',
   },
 });

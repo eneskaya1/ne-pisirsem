@@ -6,7 +6,7 @@ import { useTranslation } from 'react-i18next';
 import { RECIPES_BY_ID } from '@data/index';
 
 import { RecipeCard } from '@/components/RecipeCard';
-import { Button, EmptyState, Screen } from '@/components/ui';
+import { Button, EmptyState, NavGroup, Screen } from '@/components/ui';
 import { useLang } from '@/hooks/useLang';
 import { useUserStore } from '@/store/user';
 import { TOUCH, colors, font, radius, spacing } from '@/theme';
@@ -54,41 +54,55 @@ export default function FavoritesScreen() {
             <Button label={t('favorites.findSomething')} onPress={() => router.push('/suggest')} />
           </EmptyState>
         ) : (
-          favorites
-            .map((id) => RECIPES_BY_ID.get(id))
-            .filter((r) => r !== undefined)
-            .map((r) => <RecipeCard key={r.id} recipe={r} onPress={() => open(r.id)} />)
+          <NavGroup>
+            {favorites
+              .map((id) => RECIPES_BY_ID.get(id))
+              .filter((r) => r !== undefined)
+              .map((r, i, all) => (
+                <RecipeCard
+                  key={r.id}
+                  grouped
+                  last={i === all.length - 1}
+                  recipe={r}
+                  onPress={() => open(r.id)}
+                />
+              ))}
+          </NavGroup>
         )
       ) : history.length === 0 ? (
         <EmptyState icon="📖" title={t('favorites.emptyHistory')}>
           <Button label={t('favorites.findSomething')} onPress={() => router.push('/suggest')} />
         </EmptyState>
       ) : (
-        history.map((h) => {
-          const r = RECIPES_BY_ID.get(h.recipeId);
-          if (!r) return null;
-          const stars = h.rating ? ` · ${'★'.repeat(h.rating)}${'☆'.repeat(5 - h.rating)}` : '';
-          return (
-            <RecipeCard
-              key={h.at}
-              recipe={r}
-              subtitle={`${dateFmt.format(new Date(h.at))}${stars}`}
-              onPress={() => open(r.id)}
-              testID={`history-${r.id}`}
-              right={
-                <Pressable
-                  accessibilityRole="button"
-                  accessibilityLabel={`${t('favorites.remove')}: ${r.name_tr}`}
-                  onPress={() => removeEntry(h.at)}
-                  style={styles.remove}
-                  hitSlop={4}
-                >
-                  <Text style={[font.heading, { color: colors.textMuted }]}>✕</Text>
-                </Pressable>
-              }
-            />
-          );
-        })
+        <NavGroup>
+          {history.map((h, i) => {
+            const r = RECIPES_BY_ID.get(h.recipeId);
+            if (!r) return null;
+            const stars = h.rating ? ` · ${'★'.repeat(h.rating)}${'☆'.repeat(5 - h.rating)}` : '';
+            return (
+              <RecipeCard
+                key={h.at}
+                grouped
+                last={i === history.length - 1}
+                recipe={r}
+                subtitle={`${dateFmt.format(new Date(h.at))}${stars}`}
+                onPress={() => open(r.id)}
+                testID={`history-${r.id}`}
+                right={
+                  <Pressable
+                    accessibilityRole="button"
+                    accessibilityLabel={`${t('favorites.remove')}: ${r.name_tr}`}
+                    onPress={() => removeEntry(h.at)}
+                    style={styles.remove}
+                    hitSlop={4}
+                  >
+                    <Text style={[font.heading, { color: colors.textMuted }]}>✕</Text>
+                  </Pressable>
+                }
+              />
+            );
+          })}
+        </NavGroup>
       )}
     </Screen>
   );

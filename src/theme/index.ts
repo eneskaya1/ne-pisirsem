@@ -1,39 +1,60 @@
 /**
- * Warm "Anatolian kitchen" palette: cream paper, paprika, olive, saffron.
+ * "Çini" palette: glazed white, İznik cobalt and turquoise, coral used sparingly. See DESIGN.md.
  * Text colours meet WCAG AA (≥ 4.5:1) on both `bg` and `surface`.
  */
 export const colors = {
-  bg: '#FBF5EC',
+  bg: '#F2F4F1', // sır: glazed white
   surface: '#FFFFFF',
-  surfaceAlt: '#F4E9DA',
-  border: '#E6D5C0',
-  text: '#2B1A12', // 15.6:1 on bg
-  textMuted: '#6A5244', // 6.6:1 on bg
-  primary: '#B23A12', // paprika, 5.9:1 with white text
-  primaryPressed: '#8F2E0E',
-  primarySoft: '#F8E1D6',
-  olive: '#4F5D1F', // 7.0:1 on bg
-  oliveSoft: '#E7EBD3',
-  saffron: '#E3A33B', // decorative only, never for text
-  danger: '#A12622',
+  surfaceAlt: '#E7ECEF',
+  border: '#D7DEE3',
+  text: '#16213A', // mürekkep, 14:1 on bg
+  textMuted: '#4A5568', // 7:1 on bg
+  primary: '#1C3D8C', // kobalt, 10:1 with white text
+  primaryPressed: '#142D6A',
+  primarySoft: '#DCE5F5',
+  accent: '#0B6E6E', // firuze: selected, running, "why this dish"; 6:1 with white
+  accentPressed: '#085656',
+  accentSoft: '#D5ECEA',
+  danger: '#B8322A', // mercan: time's up, favourite, destructive
+  dangerSoft: '#F7DDDA',
+  star: '#C98A12', // rating stars only, decorative
   onPrimary: '#FFFFFF',
+  /** Seljuk star pattern on cobalt tiles: low contrast so white text stays legible. */
+  tileLine: '#2E52A6',
+  tileFrame: 'rgba(255,255,255,0.28)',
+  onTileMuted: '#D4DDF2', // 7.5:1 on primary
 } as const;
 
 export const spacing = { xs: 4, sm: 8, md: 12, lg: 16, xl: 24, xxl: 32 } as const;
 
-export const radius = { sm: 8, md: 14, lg: 22, pill: 999 } as const;
+/** Radius follows hierarchy: thumbnails sm, buttons md, tiles lg. */
+export const radius = { sm: 12, md: 14, lg: 20, pill: 999 } as const;
 
 /** Minimum touch target (Apple HIG 44pt, Material 48dp). We use 48 to satisfy both. */
 export const TOUCH = 48;
 
+/** Loaded in app/_layout.tsx. Each weight is its own face; never combine with fontWeight. */
+export const FONT_FAMILY = {
+  regular: 'BricolageGrotesque_400Regular',
+  semibold: 'BricolageGrotesque_600SemiBold',
+  extrabold: 'BricolageGrotesque_800ExtraBold',
+} as const;
+
+const F = FONT_FAMILY;
+
+/** Type scale ≈ 1.25: 13 / 16 / 20 / 25 / 32 / 40. */
 export const font = {
-  display: { fontSize: 30, fontWeight: '800' as const, lineHeight: 36 },
-  title: { fontSize: 22, fontWeight: '700' as const, lineHeight: 28 },
-  heading: { fontSize: 18, fontWeight: '700' as const, lineHeight: 24 },
-  body: { fontSize: 16, fontWeight: '400' as const, lineHeight: 23 },
-  bodyStrong: { fontSize: 16, fontWeight: '600' as const, lineHeight: 23 },
-  small: { fontSize: 14, fontWeight: '400' as const, lineHeight: 20 },
-  cook: { fontSize: 26, fontWeight: '500' as const, lineHeight: 36 },
+  hero: { fontFamily: F.extrabold, fontSize: 40, lineHeight: 44, letterSpacing: -0.8 },
+  display: { fontFamily: F.extrabold, fontSize: 32, lineHeight: 36, letterSpacing: -0.5 },
+  title: { fontFamily: F.extrabold, fontSize: 25, lineHeight: 30, letterSpacing: -0.3 },
+  heading: { fontFamily: F.semibold, fontSize: 20, lineHeight: 26 },
+  body: { fontFamily: F.regular, fontSize: 16, lineHeight: 23 },
+  bodyStrong: { fontFamily: F.semibold, fontSize: 16, lineHeight: 23 },
+  small: { fontFamily: F.regular, fontSize: 14, lineHeight: 20 },
+  smallStrong: { fontFamily: F.semibold, fontSize: 14, lineHeight: 20 },
+  caption: { fontFamily: F.regular, fontSize: 13, lineHeight: 18 },
+  cook: { fontFamily: F.regular, fontSize: 26, lineHeight: 36 },
+  clock: { fontFamily: F.extrabold, fontSize: 64, lineHeight: 70, letterSpacing: -1 },
 };
 
 export const MEAL_EMOJI: Record<string, string> = {
@@ -47,14 +68,14 @@ export const MEAL_EMOJI: Record<string, string> = {
   tatli: '🍮',
 };
 
-/** Soft background per meal type for image placeholders. */
+/** Glaze tint per meal type for image placeholders: a cool çini family, distinct but quiet. */
 export const MEAL_TINT: Record<string, string> = {
-  kahvalti: '#FCEBC6',
-  corba: '#F9DCC8',
-  'ana-yemek': '#F3D2C4',
-  zeytinyagli: '#E2E8C9',
-  'pilav-makarna': '#F3E7CF',
-  'meze-salata': '#DCEBD0',
-  'hamur-isi': '#F1DFC2',
-  tatli: '#F6DDE3',
+  kahvalti: '#F6EBCF',
+  corba: '#F5DED6',
+  'ana-yemek': '#DCE5F5',
+  zeytinyagli: '#DDEBDD',
+  'pilav-makarna': '#ECE8DD',
+  'meze-salata': '#D5ECEA',
+  'hamur-isi': '#EFE3D3',
+  tatli: '#F1DEE6',
 };

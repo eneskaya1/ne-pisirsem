@@ -17,7 +17,6 @@ const en: Translation = {
     language: 'Language',
   },
   home: {
-    greeting: 'What shall we eat today?',
     suggestButton: 'What should I cook today?',
     suggestHint: 'Get a suggestion in one tap',
     quickFilters: 'Quick filters',
@@ -206,7 +205,6 @@ const en: Translation = {
     unlock: 'Unkeep',
     addAll: 'Add the whole menu to shopping list',
     totalTime: 'Total cooking time: ~{{minutes}} min',
-    balance: 'Balance: {{weights}}',
     empty: 'We couldn’t build a balanced menu with these filters.',
     emptyAction: 'Clear filters',
     missingCourse: 'No suitable dish for this course',

@@ -9,7 +9,7 @@ import { groupShoppingList } from '@/engine/shopping';
 import { useLang } from '@/hooks/useLang';
 import { formatQuantity, ingredientName } from '@/i18n/format';
 import { useUserStore } from '@/store/user';
-import { colors, font, radius, spacing } from '@/theme';
+import { FONT_FAMILY, colors, font, radius, spacing } from '@/theme';
 
 export default function ShoppingScreen() {
   const { t } = useTranslation();
@@ -96,7 +96,7 @@ export default function ShoppingScreen() {
                   <Text
                     style={[font.body, { color: colors.text }, item.checked && styles.checkedText]}
                   >
-                    {qty ? <Text style={{ fontWeight: '700' }}>{qty} </Text> : null}
+                    {qty ? <Text style={{ fontFamily: FONT_FAMILY.semibold }}>{qty} </Text> : null}
                     {name}
                   </Text>
                   {sources ? (
@@ -135,11 +135,11 @@ const styles = StyleSheet.create({
     height: 28,
     borderRadius: 8,
     borderWidth: 2,
-    borderColor: colors.olive,
+    borderColor: colors.accent,
     alignItems: 'center',
     justifyContent: 'center',
   },
-  boxChecked: { backgroundColor: colors.olive },
-  tick: { color: colors.onPrimary, fontWeight: '800', fontSize: 16 },
+  boxChecked: { backgroundColor: colors.accent },
+  tick: { color: colors.onPrimary, fontFamily: FONT_FAMILY.extrabold, fontSize: 16 },
   checkedText: { textDecorationLine: 'line-through', color: colors.textMuted },
 });

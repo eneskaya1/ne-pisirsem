@@ -2,10 +2,11 @@ import { Link, router } from 'expo-router';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
 
-import { Button, Chip, ChipRow, Screen, SectionTitle } from '@/components/ui';
+import { CiniTile } from '@/components/Cini';
+import { Chip, ChipRow, NavGroup, NavRow, Screen, SectionTitle } from '@/components/ui';
 import { activeFilterKeys } from '@/engine/filters';
 import { useUserStore } from '@/store/user';
-import { TOUCH, colors, font, radius, spacing } from '@/theme';
+import { TOUCH, colors, font, spacing } from '@/theme';
 import type { Filters, MealType } from '@/types';
 
 const QUICK_MEALS: MealType[] = ['kahvalti', 'corba', 'ana-yemek', 'zeytinyagli', 'tatli'];
@@ -29,16 +30,23 @@ export default function Home() {
 
   return (
     <Screen testID="home-screen">
-      <Text style={[font.display, styles.greeting]}>{t('home.greeting')}</Text>
-
-      <Button
-        large
-        icon="🍲"
-        label={t('home.suggestButton')}
+      <Pressable
+        accessibilityRole="button"
+        accessibilityLabel={t('home.suggestButton')}
         accessibilityHint={t('home.suggestHint')}
         onPress={() => router.push('/suggest')}
         testID="suggest-button"
-      />
+      >
+        {({ pressed }) => (
+          <CiniTile pressed={pressed} style={styles.hero}>
+            <Text style={styles.heroIcon} aria-hidden>
+              🍲
+            </Text>
+            <Text style={[font.display, styles.heroTitle]}>{t('home.suggestButton')}</Text>
+            <Text style={[font.body, styles.heroSub]}>{t('home.suggestHint')}</Text>
+          </CiniTile>
+        )}
+      </Pressable>
 
       <View style={styles.filterHeader}>
         <SectionTitle>{t('home.quickFilters')}</SectionTitle>
@@ -75,39 +83,35 @@ export default function Home() {
         />
       </ChipRow>
 
-      <View style={styles.tiles}>
-        <Tile
+      <NavGroup>
+        <NavRow
           icon="🧺"
           title={t('home.pantryTitle')}
           sub={t('home.pantrySub')}
           onPress={() => router.push('/pantry')}
           testID="tile-pantry"
         />
-        <Tile
+        <NavRow
           icon="🍽️"
           title={t('home.menuTitle')}
           sub={t('home.menuSub')}
           onPress={() => router.push('/menu')}
           testID="tile-menu"
         />
-      </View>
-
-      <View style={styles.row}>
-        <Button
-          variant="secondary"
-          icon="♡"
-          label={favCount ? `${t('home.favorites')} (${favCount})` : t('home.favorites')}
+        <NavRow
+          icon="❤️"
+          title={favCount ? `${t('home.favorites')} (${favCount})` : t('home.favorites')}
           onPress={() => router.push('/favorites')}
-          style={styles.flex}
+          testID="nav-favorites"
         />
-        <Button
-          variant="secondary"
+        <NavRow
           icon="🛒"
-          label={t('home.shopping')}
+          title={t('home.shopping')}
           onPress={() => router.push('/shopping')}
-          style={styles.flex}
+          testID="nav-shopping"
+          last
         />
-      </View>
+      </NavGroup>
     </Screen>
   );
 }
@@ -118,57 +122,17 @@ function clearOf(patch: Partial<Filters>): Partial<Filters> {
   );
 }
 
-function Tile({
-  icon,
-  title,
-  sub,
-  onPress,
-  testID,
-}: {
-  icon: string;
-  title: string;
-  sub: string;
-  onPress: () => void;
-  testID?: string;
-}) {
-  return (
-    <Pressable
-      accessibilityRole="button"
-      accessibilityLabel={`${title}. ${sub}`}
-      onPress={onPress}
-      testID={testID}
-      style={({ pressed }) => [styles.tile, pressed && { backgroundColor: colors.surfaceAlt }]}
-    >
-      <Text style={styles.tileIcon} aria-hidden>
-        {icon}
-      </Text>
-      <Text style={[font.heading, { color: colors.text }]}>{title}</Text>
-      <Text style={[font.small, { color: colors.textMuted }]}>{sub}</Text>
-    </Pressable>
-  );
-}
-
 const styles = StyleSheet.create({
-  greeting: { color: colors.text, marginTop: spacing.sm },
+  hero: { minHeight: 196, justifyContent: 'flex-end' },
+  heroIcon: { fontSize: 36, marginBottom: spacing.sm },
+  heroTitle: { color: colors.onPrimary },
+  heroSub: { color: colors.onTileMuted },
   filterHeader: {
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
     marginBottom: -spacing.sm,
+    marginTop: spacing.sm,
   },
   link: { minHeight: TOUCH, justifyContent: 'center' },
-  tiles: { flexDirection: 'row', gap: spacing.md },
-  tile: {
-    flex: 1,
-    minHeight: 140,
-    padding: spacing.lg,
-    borderRadius: radius.lg,
-    backgroundColor: colors.surface,
-    borderWidth: 1,
-    borderColor: colors.border,
-    gap: spacing.xs,
-  },
-  tileIcon: { fontSize: 32, marginBottom: spacing.xs },
-  row: { flexDirection: 'row', gap: spacing.md },
-  flex: { flex: 1 },
 });

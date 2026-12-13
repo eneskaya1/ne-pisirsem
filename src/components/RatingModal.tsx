@@ -80,5 +80,5 @@ const styles = StyleSheet.create({
     borderRadius: radius.md,
   },
   starPressed: { backgroundColor: colors.primarySoft },
-  starText: { fontSize: 32, color: colors.saffron },
+  starText: { fontSize: 32, color: colors.star },
 });

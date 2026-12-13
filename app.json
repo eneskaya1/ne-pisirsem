@@ -21,7 +21,15 @@
     "web": {
       "favicon": "./assets/favicon.png"
     },
-    "plugins": ["expo-router", "expo-sqlite", "expo-localization", "expo-notifications"],
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-localization",
+      "expo-notifications",
+      "expo-font",
+      "expo-splash-screen",
+      "expo-asset"
+    ],
     "scheme": "nepisirsem",
     "experiments": {
       "typedRoutes": true
