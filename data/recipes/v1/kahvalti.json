@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "recipes": [
+    {
+      "id": "menemen",
+      "slug": "menemen",
+      "name_tr": "Menemen",
+      "name_en": "Menemen",
+      "description_tr": "Domates, biber ve yumurtayla yapılan, kahvaltıların vazgeçilmezi.",
+      "description_en": "Soft scrambled eggs cooked with tomatoes and green peppers, a breakfast favourite.",
+      "mealType": ["kahvalti"],
+      "region": "Genel",
+      "season": ["yaz", "sonbahar"],
+      "difficulty": 1,
+      "prepMin": 5,
+      "cookMin": 12,
+      "servings": 2,
+      "diet": { "vegetarian": true, "vegan": false, "glutenFree": true },
+      "meatType": "yok",
+      "mainIngredient": "yumurta",
+      "ingredients": [
+        { "ingredientId": "yumurta", "amount": 4, "unit": "adet" },
+        { "ingredientId": "domates", "amount": 3, "unit": "adet", "note": "olgun" },
+        { "ingredientId": "sivri-biber", "amount": 3, "unit": "adet" },
+        {
+          "ingredientId": "sogan",
+          "amount": 1,
+          "unit": "adet",
+          "note": "isteğe bağlı",
+          "optional": true
+        },
+        { "ingredientId": "tereyagi", "amount": 1, "unit": "yemek kaşığı" },
+        { "ingredientId": "sivi-yag", "amount": 1, "unit": "yemek kaşığı" },
+        { "ingredientId": "tuz", "amount": 0.5, "unit": "çay kaşığı" },
+        { "ingredientId": "pul-biber", "amount": 0.5, "unit": "çay kaşığı" }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Biberleri ince doğrayın, domateslerin kabuğunu soyup küp doğrayın.",
+          "text_en": "Finely chop the peppers. Peel and dice the tomatoes."
+        },
+        {
+          "order": 2,
+          "text_tr": "Tavada yağları ısıtıp (kullanıyorsanız soğanla birlikte) biberleri 3 dakika soteleyin.",
+          "text_en": "Heat the butter and oil in a pan and sauté the peppers (with the onion, if using) for 3 minutes.",
+          "timerSec": 180
+        },
+        {
+          "order": 3,
+          "text_tr": "Domatesleri ekleyip suyunu çekene kadar 5 dakika pişirin.",
+          "text_en": "Add the tomatoes and cook for 5 minutes until most of the juice is gone.",
+          "timerSec": 300
+        },
+        {
+          "order": 4,
+          "text_tr": "Yumurtaları kırın, tuzu ekleyin ve hafifçe karıştırarak 2-3 dakika pişirin. Fazla pişirmeyin.",
+          "text_en": "Crack in the eggs, season, and stir gently for 2–3 minutes. Don't overcook them.",
+          "timerSec": 150
+        },
+        {
+          "order": 5,
+          "text_tr": "Pul biber serpip tavada sıcak servis edin.",
+          "text_en": "Sprinkle with chili flakes and serve hot in the pan."
+        }
+      ],
+      "tips_tr": [
+        "Domatesin suyunu iyice çektirin, yoksa menemen sulu olur.",
+        "Yumurtalar hâlâ hafif ıslakken ocaktan alın."
+      ],
+      "tips_en": [
+        "Cook the tomato juices down well, or the menemen will be watery.",
+        "Take it off the heat while the eggs are still slightly wet."
+      ],
+      "serving_tr": "Bol taze ekmek ve demli çayla.",
+      "serving_en": "With plenty of fresh bread and strong Turkish tea.",
+      "pairsWith": [],
+      "weight": "medium",
+      "tags": ["pratik", "kahvaltı", "tek tava"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "sucuklu-yumurta",
+      "slug": "sucuklu-yumurta",
+      "name_tr": "Sucuklu Yumurta",
+      "name_en": "Eggs with Sucuk",
+      "description_tr": "Sahanda kızarmış sucuk dilimleri üzerinde yumurta.",
+      "description_en": "Fried eggs on crisp slices of sucuk, a spiced Turkish beef sausage, cooked in a small pan.",
+      "mealType": ["kahvalti"],
+      "region": "Genel",
+      "season": ["ilkbahar", "yaz", "sonbahar", "kis"],
+      "difficulty": 1,
+      "prepMin": 2,
+      "cookMin": 8,
+      "servings": 2,
+      "diet": { "vegetarian": false, "vegan": false, "glutenFree": true },
+      "meatType": "dana",
+      "mainIngredient": "sucuk",
+      "ingredients": [
+        { "ingredientId": "sucuk", "amount": 100, "unit": "gr" },
+        { "ingredientId": "yumurta", "amount": 4, "unit": "adet" },
+        { "ingredientId": "tereyagi", "amount": 1, "unit": "tatlı kaşığı" },
+        { "ingredientId": "tuz", "amount": 1, "unit": "tutam" }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Sucuğun zarını soyup ince dilimleyin.",
+          "text_en": "Peel the casing off the sucuk and slice it thinly."
+        },
+        {
+          "order": 2,
+          "text_tr": "Sahanda tereyağını eritip sucukları iki yüzü kızarana kadar 2 dakika pişirin.",
+          "text_en": "Melt the butter in a small pan and fry the sucuk for 2 minutes until both sides are browned.",
+          "timerSec": 120
+        },
+        {
+          "order": 3,
+          "text_tr": "Yumurtaları sarılarını dağıtmadan kırın, bir tutam tuz serpin.",
+          "text_en": "Crack the eggs over the sucuk without breaking the yolks and add a pinch of salt."
+        },
+        {
+          "order": 4,
+          "text_tr": "Kapağını kapatıp beyazlar pişene kadar 4 dakika pişirin.",
+          "text_en": "Cover and cook for 4 minutes until the whites are set.",
+          "timerSec": 240
+        }
+      ],
+      "tips_tr": ["Sucuk kendi yağını salar; fazla yağ kullanmayın."],
+      "tips_en": ["Sucuk releases its own fat, so use very little butter."],
+      "serving_tr": "Domates, salatalık ve çayla.",
+      "serving_en": "With sliced tomato, cucumber and tea.",
+      "pairsWith": [],
+      "weight": "heavy",
+      "tags": ["pratik", "kahvaltı", "hafta sonu"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cilbir",
+      "slug": "cilbir",
+      "name_tr": "Çılbır",
+      "name_en": "Çılbır (Poached Eggs with Garlic Yogurt)",
+      "description_tr": "Sarımsaklı yoğurt üzerinde poşe yumurta ve pul biberli tereyağı.",
+      "description_en": "Poached eggs on garlicky yogurt, topped with chili butter. An Ottoman-era dish.",
+      "mealType": ["kahvalti"],
+      "region": "Marmara",
+      "season": ["ilkbahar", "yaz", "sonbahar", "kis"],
+      "difficulty": 2,
+      "prepMin": 5,
+      "cookMin": 10,
+      "servings": 2,
+      "diet": { "vegetarian": true, "vegan": false, "glutenFree": true },
+      "meatType": "yok",
+      "mainIngredient": "yumurta",
+      "ingredients": [
+        { "ingredientId": "yumurta", "amount": 4, "unit": "adet" },
+        {
+          "ingredientId": "yogurt",
+          "amount": 1.5,
+          "unit": "su bardağı",
+          "note": "oda sıcaklığında"
+        },
+        { "ingredientId": "sarimsak", "amount": 1, "unit": "diş" },
+        { "ingredientId": "sirke", "amount": 2, "unit": "yemek kaşığı" },
+        { "ingredientId": "tereyagi", "amount": 2, "unit": "yemek kaşığı" },
+        { "ingredientId": "pul-biber", "amount": 1, "unit": "çay kaşığı" },
+        { "ingredientId": "tuz", "amount": 0.5, "unit": "çay kaşığı" },
+        { "ingredientId": "su", "amount": 1, "unit": "lt" }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Yoğurdu ezilmiş sarımsak ve tuzla çırpıp servis tabaklarına yayın.",
+          "text_en": "Whisk the yogurt with crushed garlic and salt and spread it on serving plates."
+        },
+        {
+          "order": 2,
+          "text_tr": "Suyu sirkeyle birlikte kısık kaynama noktasına getirin.",
+          "text_en": "Bring the water and vinegar to a gentle simmer."
+        },
+        {
+          "order": 3,
+          "text_tr": "Suyu kaşıkla çevirip girdap oluşturun, yumurtayı ortasına bırakıp 3 dakika pişirin. Her yumurta için tekrarlayın.",
+          "text_en": "Stir the water to make a whirlpool, slide an egg into the centre and poach for 3 minutes. Repeat for each egg.",
+          "timerSec": 180
+        },
+        {
+          "order": 4,
+          "text_tr": "Yumurtaları kevgirle alıp yoğurdun üzerine yerleştirin.",
+          "text_en": "Lift the eggs out with a slotted spoon and place them on the yogurt."
+        },
+        {
+          "order": 5,
+          "text_tr": "Tereyağını eritip pul biberi ekleyin, köpürünce yumurtaların üzerine gezdirin.",
+          "text_en": "Melt the butter with the chili flakes and, once it foams, drizzle it over the eggs."
+        }
+      ],
+      "tips_tr": [
+        "Yumurtaların taze olması poşelemeyi kolaylaştırır.",
+        "Yoğurt soğuk olmasın, oda sıcaklığında daha lezzetlidir."
+      ],
+      "tips_en": [
+        "Very fresh eggs hold their shape best when poached.",
+        "Use room-temperature yogurt; cold yogurt dulls the dish."
+      ],
+      "serving_tr": "Ekmeği yoğurda banarak yiyin.",
+      "serving_en": "Serve with bread for dipping.",
+      "pairsWith": [],
+      "weight": "light",
+      "tags": ["kahvaltı", "saray mutfağı"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "recipes": [
+    {
+      "id": "sutlac",
+      "slug": "sutlac",
+      "name_tr": "Sütlaç",
+      "name_en": "Turkish Rice Pudding",
+      "description_tr": "Pirinçli, hafif ve kremamsı sütlü tatlı; tarçınla servis edilir.",
+      "description_en": "A light, creamy rice pudding, served chilled with cinnamon.",
+      "mealType": ["tatli"],
+      "region": "Genel",
+      "season": ["ilkbahar", "yaz", "sonbahar", "kis"],
+      "difficulty": 1,
+      "prepMin": 5,
+      "cookMin": 40,
+      "servings": 6,
+      "diet": { "vegetarian": true, "vegan": false, "glutenFree": true },
+      "meatType": "yok",
+      "mainIngredient": "sut",
+      "ingredients": [
+        { "ingredientId": "pirinc", "amount": 0.5, "unit": "su bardağı" },
+        { "ingredientId": "su", "amount": 1.5, "unit": "su bardağı" },
+        { "ingredientId": "sut", "amount": 1, "unit": "lt" },
+        { "ingredientId": "seker", "amount": 1, "unit": "su bardağı" },
+        { "ingredientId": "pirinc-unu", "amount": 2, "unit": "yemek kaşığı" },
+        { "ingredientId": "vanilin", "amount": 1, "unit": "paket", "optional": true },
+        { "ingredientId": "tarcin", "amount": 1, "unit": "çay kaşığı", "note": "servis için" }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Pirinci yıkayıp suyla yumuşayana kadar 15 dakika haşlayın.",
+          "text_en": "Rinse the rice and simmer it in the water for 15 minutes until soft.",
+          "timerSec": 900
+        },
+        {
+          "order": 2,
+          "text_tr": "Sütü ekleyip kaynamaya bırakın, şekeri ilave edin.",
+          "text_en": "Add the milk, bring it to the boil and stir in the sugar."
+        },
+        {
+          "order": 3,
+          "text_tr": "Pirinç ununu yarım su bardağı soğuk sütle açıp tencereye ekleyin.",
+          "text_en": "Mix the rice flour with half a cup of cold milk and add it to the pot."
+        },
+        {
+          "order": 4,
+          "text_tr": "Sürekli karıştırarak kısık ateşte 20 dakika, kıvam alana kadar pişirin. Vanilini ekleyin.",
+          "text_en": "Stir constantly over low heat for 20 minutes until thickened. Add the vanilla.",
+          "timerSec": 1200
+        },
+        {
+          "order": 5,
+          "text_tr": "Kaselere paylaştırıp soğutun, tarçınla servis edin.",
+          "text_en": "Pour into bowls, chill, and serve with cinnamon."
+        }
+      ],
+      "tips_tr": [
+        "Fırın sütlaç için kaseleri fırının üst ızgarasında 10 dakika kızartabilirsiniz."
+      ],
+      "tips_en": [
+        "For baked sütlaç, put the bowls under a hot grill for 10 minutes to brown the tops."
+      ],
+      "serving_tr": "Soğuk, tarçın veya fındıkla.",
+      "serving_en": "Cold, with cinnamon or crushed hazelnuts.",
+      "pairsWith": [],
+      "weight": "light",
+      "tags": ["sütlü tatlı", "klasik"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "revani",
+      "slug": "revani",
+      "name_tr": "Revani",
+      "name_en": "Revani (Semolina Syrup Cake)",
+      "description_tr": "İrmikli, limon kokulu, şerbetli yumuşak kek.",
+      "description_en": "A soft semolina sponge soaked in lemon-scented syrup.",
+      "mealType": ["tatli"],
+      "region": "Genel",
+      "season": ["ilkbahar", "yaz", "sonbahar", "kis"],
+      "difficulty": 2,
+      "prepMin": 20,
+      "cookMin": 35,
+      "servings": 12,
+      "diet": { "vegetarian": true, "vegan": false, "glutenFree": false },
+      "meatType": "yok",
+      "mainIngredient": "irmik",
+      "ingredients": [
+        { "ingredientId": "yumurta", "amount": 4, "unit": "adet" },
+        { "ingredientId": "seker", "amount": 1, "unit": "su bardağı", "note": "kek için" },
+        { "ingredientId": "yogurt", "amount": 1, "unit": "su bardağı" },
+        { "ingredientId": "sivi-yag", "amount": 0.5, "unit": "su bardağı" },
+        { "ingredientId": "irmik", "amount": 1, "unit": "su bardağı" },
+        { "ingredientId": "un", "amount": 1, "unit": "su bardağı" },
+        { "ingredientId": "kabartma-tozu", "amount": 1, "unit": "paket" },
+        { "ingredientId": "seker", "amount": 2.5, "unit": "su bardağı", "note": "şerbet için" },
+        { "ingredientId": "su", "amount": 3, "unit": "su bardağı", "note": "şerbet için" },
+        { "ingredientId": "limon", "amount": 0.5, "unit": "adet", "note": "suyu ve kabuğu" },
+        {
+          "ingredientId": "hindistan-cevizi",
+          "amount": 2,
+          "unit": "yemek kaşığı",
+          "optional": true
+        }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Şerbet için şeker ve suyu 15 dakika kaynatın, limonu ekleyip soğumaya bırakın.",
+          "text_en": "For the syrup, boil the sugar and water for 15 minutes, add the lemon and let it cool.",
+          "timerSec": 900
+        },
+        {
+          "order": 2,
+          "text_tr": "Yumurta ve şekeri köpürene kadar çırpın. Yoğurt ve yağı ekleyin.",
+          "text_en": "Whisk the eggs and sugar until pale and fluffy. Add the yogurt and oil."
+        },
+        {
+          "order": 3,
+          "text_tr": "İrmik, un ve kabartma tozunu ekleyip karıştırın.",
+          "text_en": "Fold in the semolina, flour and baking powder."
+        },
+        {
+          "order": 4,
+          "text_tr": "Yağlanmış tepsiye döküp 180°C fırında 30 dakika pişirin.",
+          "text_en": "Pour into a greased tray and bake at 180°C for 30 minutes.",
+          "timerSec": 1800
+        },
+        {
+          "order": 5,
+          "text_tr": "Sıcak keki dilimleyip soğuk şerbeti üzerine dökün. Şerbeti çekince servis edin.",
+          "text_en": "Slice the hot cake and pour the cold syrup over it. Serve once it has soaked in."
+        }
+      ],
+      "tips_tr": ["Şerbetli tatlılarda kural: sıcak tatlıya soğuk şerbet."],
+      "tips_en": ["The rule for syrup desserts: cold syrup on a hot cake."],
+      "serving_tr": "Hindistan cevizi serperek, çayla.",
+      "serving_en": "Sprinkled with coconut, with tea.",
+      "pairsWith": [],
+      "weight": "medium",
+      "tags": ["şerbetli tatlı", "misafir"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    }
+  ]
+}

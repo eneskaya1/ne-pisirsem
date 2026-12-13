@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "recipes": [
+    {
+      "id": "kisir",
+      "slug": "kisir",
+      "name_tr": "Kısır",
+      "name_en": "Kısır (Bulgur Salad)",
+      "description_tr": "İnce bulgur, salça, nar ekşisi ve bol yeşillikle yapılan gün klasiği.",
+      "description_en": "A fine bulgur salad with pepper paste, pomegranate molasses and lots of herbs.",
+      "mealType": ["meze-salata"],
+      "region": "Güneydoğu",
+      "season": ["ilkbahar", "yaz", "sonbahar", "kis"],
+      "difficulty": 1,
+      "prepMin": 25,
+      "cookMin": 0,
+      "servings": 6,
+      "diet": { "vegetarian": true, "vegan": true, "glutenFree": false },
+      "meatType": "yok",
+      "mainIngredient": "ince-bulgur",
+      "ingredients": [
+        { "ingredientId": "ince-bulgur", "amount": 2, "unit": "su bardağı" },
+        { "ingredientId": "su", "amount": 1.5, "unit": "su bardağı", "note": "kaynar" },
+        { "ingredientId": "biber-salcasi", "amount": 1, "unit": "yemek kaşığı" },
+        { "ingredientId": "domates-salcasi", "amount": 1, "unit": "yemek kaşığı" },
+        { "ingredientId": "yesil-sogan", "amount": 4, "unit": "adet" },
+        { "ingredientId": "maydanoz", "amount": 1, "unit": "demet" },
+        { "ingredientId": "taze-nane", "amount": 0.5, "unit": "demet" },
+        { "ingredientId": "domates", "amount": 2, "unit": "adet" },
+        { "ingredientId": "nar-eksisi", "amount": 3, "unit": "yemek kaşığı" },
+        { "ingredientId": "limon", "amount": 1, "unit": "adet", "note": "suyu" },
+        { "ingredientId": "zeytinyagi", "amount": 0.5, "unit": "su bardağı" },
+        { "ingredientId": "kuru-nane", "amount": 1, "unit": "çay kaşığı" },
+        { "ingredientId": "pul-biber", "amount": 1, "unit": "çay kaşığı" },
+        { "ingredientId": "kimyon", "amount": 1, "unit": "çay kaşığı" },
+        { "ingredientId": "tuz", "amount": 1, "unit": "tatlı kaşığı" }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Bulguru kaynar suyla ıslatıp üzerini kapatın ve 15 dakika şişmeye bırakın.",
+          "text_en": "Pour the boiling water over the bulgur, cover and leave for 15 minutes to swell.",
+          "timerSec": 900
+        },
+        {
+          "order": 2,
+          "text_tr": "Salçaları ve zeytinyağını ekleyip bulguru elinizle iyice yoğurun.",
+          "text_en": "Add both pastes and the olive oil and knead the bulgur well with your hands."
+        },
+        {
+          "order": 3,
+          "text_tr": "Yeşillikleri ve domatesi ince doğrayın.",
+          "text_en": "Finely chop the herbs, spring onions and tomatoes."
+        },
+        {
+          "order": 4,
+          "text_tr": "Hepsini nar ekşisi, limon suyu ve baharatlarla karıştırın. Tuzunu ayarlayın.",
+          "text_en": "Mix everything with the pomegranate molasses, lemon juice and spices. Season to taste."
+        }
+      ],
+      "tips_tr": [
+        "Yeşillikleri servise yakın ekleyin, kısır sulanmaz.",
+        "Bulgur sıcakken salçayla yoğurulursa rengi güzel olur."
+      ],
+      "tips_en": [
+        "Add the greens close to serving so the kısır doesn't get soggy.",
+        "Kneading the paste in while the bulgur is warm gives a deep red colour."
+      ],
+      "serving_tr": "Marul yapraklarına sararak.",
+      "serving_en": "Serve wrapped in lettuce leaves.",
+      "pairsWith": [],
+      "weight": "medium",
+      "tags": ["vegan", "misafir", "çay saati"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "coban-salatasi",
+      "slug": "coban-salatasi",
+      "name_tr": "Çoban Salatası",
+      "name_en": "Shepherd's Salad",
+      "description_tr": "Domates, salatalık, biber ve soğanla yapılan, her yemeğe yakışan salata.",
+      "description_en": "A chopped salad of tomato, cucumber, pepper and onion with olive oil and lemon.",
+      "mealType": ["meze-salata"],
+      "region": "Genel",
+      "season": ["ilkbahar", "yaz", "sonbahar"],
+      "difficulty": 1,
+      "prepMin": 10,
+      "cookMin": 0,
+      "servings": 4,
+      "diet": { "vegetarian": true, "vegan": true, "glutenFree": true },
+      "meatType": "yok",
+      "mainIngredient": "domates",
+      "ingredients": [
+        { "ingredientId": "domates", "amount": 3, "unit": "adet" },
+        { "ingredientId": "salatalik", "amount": 2, "unit": "adet" },
+        { "ingredientId": "sivri-biber", "amount": 2, "unit": "adet" },
+        { "ingredientId": "sogan", "amount": 1, "unit": "adet", "note": "küçük" },
+        { "ingredientId": "maydanoz", "amount": 0.5, "unit": "demet" },
+        { "ingredientId": "zeytinyagi", "amount": 3, "unit": "yemek kaşığı" },
+        { "ingredientId": "limon", "amount": 0.5, "unit": "adet", "note": "suyu" },
+        { "ingredientId": "tuz", "amount": 0.5, "unit": "çay kaşığı" }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Soğanı ince doğrayıp tuzla ovun, suyunu sıkın.",
+          "text_en": "Finely chop the onion, rub it with salt and squeeze out the juice."
+        },
+        {
+          "order": 2,
+          "text_tr": "Domates, salatalık ve biberi küçük küp doğrayın, maydanozu kıyın.",
+          "text_en": "Dice the tomatoes, cucumbers and peppers small, and chop the parsley."
+        },
+        {
+          "order": 3,
+          "text_tr": "Hepsini zeytinyağı ve limon suyuyla karıştırıp hemen servis edin.",
+          "text_en": "Toss everything with the olive oil and lemon juice and serve right away."
+        }
+      ],
+      "tips_tr": ["Soğanı tuzla ovmak acılığını alır."],
+      "tips_en": ["Rubbing the onion with salt takes away its sharpness."],
+      "serving_tr": "Izgara ve etli yemeklerin yanında.",
+      "serving_en": "With grilled meats and stews.",
+      "pairsWith": [],
+      "weight": "light",
+      "tags": ["vegan", "pratik", "yaz"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "cacik",
+      "slug": "cacik",
+      "name_tr": "Cacık",
+      "name_en": "Cacık (Yogurt with Cucumber)",
+      "description_tr": "Salatalık, sarımsak ve naneli serinletici yoğurt.",
+      "description_en": "Cool yogurt with grated cucumber, garlic and mint, thinned to a spoonable soup.",
+      "mealType": ["meze-salata"],
+      "region": "Genel",
+      "season": ["ilkbahar", "yaz", "sonbahar"],
+      "difficulty": 1,
+      "prepMin": 10,
+      "cookMin": 0,
+      "servings": 4,
+      "diet": { "vegetarian": true, "vegan": false, "glutenFree": true },
+      "meatType": "yok",
+      "mainIngredient": "yogurt",
+      "ingredients": [
+        { "ingredientId": "yogurt", "amount": 2, "unit": "su bardağı" },
+        { "ingredientId": "salatalik", "amount": 2, "unit": "adet" },
+        { "ingredientId": "sarimsak", "amount": 1, "unit": "diş" },
+        { "ingredientId": "su", "amount": 0.5, "unit": "su bardağı", "note": "soğuk" },
+        { "ingredientId": "kuru-nane", "amount": 1, "unit": "çay kaşığı" },
+        { "ingredientId": "zeytinyagi", "amount": 1, "unit": "yemek kaşığı" },
+        { "ingredientId": "tuz", "amount": 0.5, "unit": "çay kaşığı" }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Salatalıkları rendeleyin veya küçük küp doğrayın.",
+          "text_en": "Grate or finely dice the cucumbers."
+        },
+        {
+          "order": 2,
+          "text_tr": "Yoğurdu ezilmiş sarımsak, tuz ve suyla çırpın.",
+          "text_en": "Whisk the yogurt with crushed garlic, salt and the water."
+        },
+        {
+          "order": 3,
+          "text_tr": "Salatalığı ekleyin, üzerine nane ve zeytinyağı gezdirin.",
+          "text_en": "Stir in the cucumber and top with mint and a drizzle of olive oil."
+        }
+      ],
+      "tips_tr": ["Soğuk servis edin; buz küpü ekleyebilirsiniz."],
+      "tips_en": ["Serve chilled; you can even add an ice cube."],
+      "serving_tr": "Karnıyarık, köfte ve pilavın yanında.",
+      "serving_en": "With karnıyarık, köfte or pilaf.",
+      "pairsWith": [],
+      "weight": "light",
+      "tags": ["pratik", "yaz", "yoğurtlu"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    }
+  ]
+}

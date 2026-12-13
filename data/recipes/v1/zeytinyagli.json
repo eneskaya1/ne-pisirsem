@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "recipes": [
+    {
+      "id": "imam-bayildi",
+      "slug": "imam-bayildi",
+      "name_tr": "İmam Bayıldı",
+      "name_en": "İmam Bayıldı (Stuffed Eggplant in Olive Oil)",
+      "description_tr": "Soğan, domates ve sarımsakla doldurulmuş, zeytinyağında pişmiş patlıcan. Soğuk servis edilir.",
+      "description_en": "Eggplants filled with onion, tomato and garlic, slowly cooked in olive oil and served cold.",
+      "mealType": ["zeytinyagli"],
+      "region": "Ege",
+      "season": ["yaz", "sonbahar"],
+      "difficulty": 2,
+      "prepMin": 25,
+      "cookMin": 45,
+      "servings": 4,
+      "diet": { "vegetarian": true, "vegan": true, "glutenFree": true },
+      "meatType": "yok",
+      "mainIngredient": "patlican",
+      "ingredients": [
+        { "ingredientId": "patlican", "amount": 4, "unit": "adet", "note": "kemer patlıcan" },
+        { "ingredientId": "sogan", "amount": 3, "unit": "adet", "note": "piyazlık doğranmış" },
+        { "ingredientId": "sarimsak", "amount": 6, "unit": "diş" },
+        { "ingredientId": "domates", "amount": 3, "unit": "adet" },
+        { "ingredientId": "sivri-biber", "amount": 2, "unit": "adet" },
+        { "ingredientId": "maydanoz", "amount": 0.5, "unit": "demet" },
+        { "ingredientId": "zeytinyagi", "amount": 0.75, "unit": "su bardağı" },
+        { "ingredientId": "seker", "amount": 1, "unit": "çay kaşığı" },
+        { "ingredientId": "su", "amount": 0.5, "unit": "su bardağı" },
+        { "ingredientId": "tuz", "amount": 1, "unit": "tatlı kaşığı" }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Patlıcanları alacalı soyup tuzlu suda 20 dakika bekletin, kurulayın.",
+          "text_en": "Peel the eggplants in stripes, soak in salted water for 20 minutes and pat dry.",
+          "timerSec": 1200
+        },
+        {
+          "order": 2,
+          "text_tr": "Patlıcanları zeytinyağının bir kısmında her yüzünü çevirerek yumuşayana kadar kızartın.",
+          "text_en": "Fry the eggplants in part of the olive oil, turning, until soft on all sides."
+        },
+        {
+          "order": 3,
+          "text_tr": "Kalan yağda soğanı 8 dakika, yumuşayana kadar soteleyin. Sarımsak ve biberi ekleyin.",
+          "text_en": "In the remaining oil, cook the onions for 8 minutes until soft. Add the garlic and peppers.",
+          "timerSec": 480
+        },
+        {
+          "order": 4,
+          "text_tr": "Domatesin 2'sini doğrayıp ekleyin, tuz ve şekerle 5 dakika pişirin. Maydanozu ekleyin.",
+          "text_en": "Add 2 diced tomatoes, salt and sugar and cook for 5 minutes. Stir in the parsley.",
+          "timerSec": 300
+        },
+        {
+          "order": 5,
+          "text_tr": "Patlıcanları tencereye dizip ortalarını yarın, harcı doldurun. Üzerlerine domates dilimi koyun.",
+          "text_en": "Arrange the eggplants in a pan, slit them and fill with the onion mixture. Top with tomato slices."
+        },
+        {
+          "order": 6,
+          "text_tr": "Suyu ekleyip kapağı kapalı, kısık ateşte 30 dakika pişirin. Tenceresinde soğumaya bırakın.",
+          "text_en": "Add the water, cover and cook on low heat for 30 minutes. Let it cool in the pan.",
+          "timerSec": 1800
+        }
+      ],
+      "tips_tr": [
+        "Zeytinyağlılar tencerede soğutulur, böylece lezzeti oturur.",
+        "Bir gece buzdolabında bekleyince daha da lezzetlenir."
+      ],
+      "tips_en": [
+        "Olive-oil dishes cool in their pan so the flavours settle.",
+        "It tastes even better after a night in the fridge."
+      ],
+      "serving_tr": "Oda sıcaklığında, ekmekle.",
+      "serving_en": "Serve at room temperature with bread.",
+      "pairsWith": ["mercimek-corbasi", "bulgur-pilavi"],
+      "weight": "medium",
+      "tags": ["zeytinyağlı", "vegan", "yaz", "klasik"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "zeytinyagli-taze-fasulye",
+      "slug": "zeytinyagli-taze-fasulye",
+      "name_tr": "Zeytinyağlı Taze Fasulye",
+      "name_en": "Green Beans in Olive Oil",
+      "description_tr": "Domatesle ağır ağır pişen, soğuk yenen yaz yemeği.",
+      "description_en": "Green beans slowly braised with tomato and onion in olive oil, eaten cold.",
+      "mealType": ["zeytinyagli"],
+      "region": "Ege",
+      "season": ["yaz"],
+      "difficulty": 1,
+      "prepMin": 15,
+      "cookMin": 45,
+      "servings": 4,
+      "diet": { "vegetarian": true, "vegan": true, "glutenFree": true },
+      "meatType": "yok",
+      "mainIngredient": "taze-fasulye",
+      "ingredients": [
+        { "ingredientId": "taze-fasulye", "amount": 750, "unit": "gr" },
+        { "ingredientId": "sogan", "amount": 2, "unit": "adet" },
+        { "ingredientId": "domates", "amount": 3, "unit": "adet" },
+        { "ingredientId": "zeytinyagi", "amount": 0.5, "unit": "su bardağı" },
+        { "ingredientId": "seker", "amount": 1, "unit": "tatlı kaşığı" },
+        { "ingredientId": "su", "amount": 0.5, "unit": "su bardağı" },
+        { "ingredientId": "tuz", "amount": 1, "unit": "tatlı kaşığı" }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Fasulyelerin uçlarını ve kılçıklarını ayıklayıp ikiye bölün.",
+          "text_en": "Trim the beans, remove any strings and cut them in half."
+        },
+        {
+          "order": 2,
+          "text_tr": "Zeytinyağında soğanı 5 dakika soteleyin.",
+          "text_en": "Sauté the onions in the olive oil for 5 minutes.",
+          "timerSec": 300
+        },
+        {
+          "order": 3,
+          "text_tr": "Fasulyeleri ekleyip 5 dakika çevirin. Rendelenmiş domates, şeker, tuz ve suyu ekleyin.",
+          "text_en": "Add the beans and stir for 5 minutes. Add the grated tomatoes, sugar, salt and water.",
+          "timerSec": 300
+        },
+        {
+          "order": 4,
+          "text_tr": "Kapağı kapalı, kısık ateşte fasulyeler yumuşayana kadar 40 dakika pişirin.",
+          "text_en": "Cover and cook on low heat for 40 minutes until the beans are tender.",
+          "timerSec": 2400
+        },
+        {
+          "order": 5,
+          "text_tr": "Tenceresinde soğutup servis edin.",
+          "text_en": "Let it cool in the pan before serving."
+        }
+      ],
+      "tips_tr": ["Biraz şeker, domatesin ekşiliğini dengeler ve fasulyenin rengini korur."],
+      "tips_en": ["A little sugar balances the tomato's acidity and keeps the beans green."],
+      "serving_tr": "Soğuk, ekmek ve yoğurtla.",
+      "serving_en": "Serve cold with bread and yogurt.",
+      "pairsWith": ["izmir-kofte", "pirinc-pilavi"],
+      "weight": "light",
+      "tags": ["zeytinyağlı", "vegan", "yaz"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "recipes": [
+    {
+      "id": "mercimek-corbasi",
+      "slug": "mercimek-corbasi",
+      "name_tr": "Mercimek Çorbası",
+      "name_en": "Red Lentil Soup",
+      "description_tr": "Lokanta klasiği, kadife kıvamında kırmızı mercimek çorbası.",
+      "description_en": "The classic Turkish red lentil soup, smooth and velvety, finished with a paprika butter.",
+      "mealType": ["corba"],
+      "region": "Genel",
+      "season": ["sonbahar", "kis", "ilkbahar"],
+      "difficulty": 1,
+      "prepMin": 10,
+      "cookMin": 30,
+      "servings": 4,
+      "diet": { "vegetarian": true, "vegan": false, "glutenFree": false },
+      "meatType": "yok",
+      "mainIngredient": "kirmizi-mercimek",
+      "ingredients": [
+        { "ingredientId": "kirmizi-mercimek", "amount": 1, "unit": "su bardağı" },
+        { "ingredientId": "sogan", "amount": 1, "unit": "adet", "note": "doğranmış" },
+        { "ingredientId": "havuc", "amount": 1, "unit": "adet", "note": "doğranmış" },
+        {
+          "ingredientId": "patates",
+          "amount": 1,
+          "unit": "adet",
+          "note": "küçük",
+          "optional": true
+        },
+        { "ingredientId": "un", "amount": 1, "unit": "yemek kaşığı" },
+        { "ingredientId": "tereyagi", "amount": 2, "unit": "yemek kaşığı" },
+        { "ingredientId": "su", "amount": 7, "unit": "su bardağı", "note": "veya et/tavuk suyu" },
+        { "ingredientId": "toz-biber", "amount": 1, "unit": "çay kaşığı" },
+        { "ingredientId": "kimyon", "amount": 0.5, "unit": "çay kaşığı" },
+        { "ingredientId": "tuz", "amount": 1, "unit": "çay kaşığı" },
+        { "ingredientId": "limon", "amount": 1, "unit": "adet", "note": "servis için" }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Mercimeği bol suda, suyu berraklaşana kadar yıkayın.",
+          "text_en": "Rinse the lentils in plenty of water until the water runs clear."
+        },
+        {
+          "order": 2,
+          "text_tr": "Tencerede 1 yemek kaşığı tereyağını eritip soğanı 3 dakika kavurun.",
+          "text_en": "Melt 1 tbsp butter in a pot and sauté the onion for 3 minutes.",
+          "timerSec": 180
+        },
+        {
+          "order": 3,
+          "text_tr": "Unu ekleyip kokusu çıkana kadar 1 dakika kavurun.",
+          "text_en": "Add the flour and stir for 1 minute until fragrant.",
+          "timerSec": 60
+        },
+        {
+          "order": 4,
+          "text_tr": "Havuç, patates, mercimek ve suyu ekleyin. Kaynayınca kısık ateşte 25 dakika pişirin.",
+          "text_en": "Add the carrot, potato, lentils and water. Once boiling, simmer for 25 minutes.",
+          "timerSec": 1500
+        },
+        {
+          "order": 5,
+          "text_tr": "Çorbayı blenderdan geçirin, tuz ve kimyonu ekleyip bir taşım kaynatın.",
+          "text_en": "Blend the soup until smooth, add salt and cumin and bring back to a boil."
+        },
+        {
+          "order": 6,
+          "text_tr": "Kalan tereyağını eritip toz biberi ekleyin, çorbanın üzerine gezdirin. Limonla servis edin.",
+          "text_en": "Melt the remaining butter with the paprika and drizzle it over the soup. Serve with lemon."
+        }
+      ],
+      "tips_tr": [
+        "Unu yağda iyice kavurursanız çorba çiğ un kokmaz.",
+        "Kıvamı koyulaşırsa sıcak su ekleyerek açın."
+      ],
+      "tips_en": [
+        "Toasting the flour well keeps the soup from tasting of raw flour.",
+        "If it thickens too much, loosen it with hot water."
+      ],
+      "serving_tr": "Limon ve kıtır ekmekle servis edin.",
+      "serving_en": "Serve with a lemon wedge and toasted bread.",
+      "pairsWith": ["izmir-kofte", "pirinc-pilavi"],
+      "weight": "light",
+      "tags": ["klasik", "ekonomik", "lokanta"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "ezogelin-corbasi",
+      "slug": "ezogelin-corbasi",
+      "name_tr": "Ezogelin Çorbası",
+      "name_en": "Ezogelin Soup",
+      "description_tr": "Mercimek, bulgur ve pirinçle yapılan, nane ve pul biber kokulu Gaziantep çorbası.",
+      "description_en": "A hearty soup of red lentils, bulgur and rice, scented with dried mint and chili, from Gaziantep.",
+      "mealType": ["corba"],
+      "region": "Güneydoğu",
+      "season": ["sonbahar", "kis"],
+      "difficulty": 1,
+      "prepMin": 10,
+      "cookMin": 35,
+      "servings": 5,
+      "diet": { "vegetarian": true, "vegan": false, "glutenFree": false },
+      "meatType": "yok",
+      "mainIngredient": "kirmizi-mercimek",
+      "ingredients": [
+        { "ingredientId": "kirmizi-mercimek", "amount": 1, "unit": "su bardağı" },
+        { "ingredientId": "bulgur", "amount": 2, "unit": "yemek kaşığı" },
+        { "ingredientId": "pirinc", "amount": 2, "unit": "yemek kaşığı" },
+        { "ingredientId": "sogan", "amount": 1, "unit": "adet" },
+        { "ingredientId": "domates-salcasi", "amount": 1, "unit": "yemek kaşığı" },
+        { "ingredientId": "biber-salcasi", "amount": 1, "unit": "yemek kaşığı" },
+        { "ingredientId": "tereyagi", "amount": 2, "unit": "yemek kaşığı" },
+        { "ingredientId": "su", "amount": 8, "unit": "su bardağı" },
+        { "ingredientId": "kuru-nane", "amount": 1, "unit": "yemek kaşığı" },
+        { "ingredientId": "pul-biber", "amount": 1, "unit": "çay kaşığı" },
+        { "ingredientId": "tuz", "amount": 1, "unit": "çay kaşığı" }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Mercimek, bulgur ve pirinci yıkayıp süzün.",
+          "text_en": "Rinse and drain the lentils, bulgur and rice."
+        },
+        {
+          "order": 2,
+          "text_tr": "Tereyağında soğanı pembeleşene kadar 4 dakika kavurun.",
+          "text_en": "Sauté the onion in butter for 4 minutes until soft and lightly golden.",
+          "timerSec": 240
+        },
+        {
+          "order": 3,
+          "text_tr": "Salçaları ekleyip 1 dakika kavurun, ardından bakliyatı ve suyu ekleyin.",
+          "text_en": "Stir in both pastes for 1 minute, then add the grains and the water.",
+          "timerSec": 60
+        },
+        {
+          "order": 4,
+          "text_tr": "Kaynayınca kısık ateşte, ara ara karıştırarak 30 dakika pişirin.",
+          "text_en": "Once it boils, simmer for 30 minutes, stirring now and then.",
+          "timerSec": 1800
+        },
+        {
+          "order": 5,
+          "text_tr": "Tuzu ekleyin. Kuru naneyi ve pul biberi avucunuzda ezerek ekleyip 2 dakika daha kaynatın.",
+          "text_en": "Season with salt. Crush the dried mint and chili flakes between your palms over the pot and simmer 2 more minutes.",
+          "timerSec": 120
+        }
+      ],
+      "tips_tr": [
+        "Ezogelin blenderdan geçirilmez; bulgur ve pirinç tane tane kalmalı.",
+        "Kıvamı bekledikçe koyulaşır, servisten önce sıcak su ekleyebilirsiniz."
+      ],
+      "tips_en": [
+        "Ezogelin is not blended; the bulgur and rice should stay whole.",
+        "It thickens as it rests, so add hot water before serving if needed."
+      ],
+      "serving_tr": "Limon sıkarak servis edin.",
+      "serving_en": "Serve with a squeeze of lemon.",
+      "pairsWith": ["tavuk-sote", "coban-salatasi"],
+      "weight": "medium",
+      "tags": ["klasik", "ekonomik", "doyurucu"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "tarhana-corbasi",
+      "slug": "tarhana-corbasi",
+      "name_tr": "Tarhana Çorbası",
+      "name_en": "Tarhana Soup",
+      "description_tr": "Kışlık ev tarhanasıyla yapılan, ekşimsi ve ısıtan bir Anadolu çorbası.",
+      "description_en": "A warming, slightly tangy soup made from tarhana, a dried mix of fermented yogurt, flour and vegetables.",
+      "mealType": ["corba"],
+      "region": "İç Anadolu",
+      "season": ["sonbahar", "kis"],
+      "difficulty": 1,
+      "prepMin": 5,
+      "cookMin": 15,
+      "servings": 4,
+      "diet": { "vegetarian": true, "vegan": false, "glutenFree": false },
+      "meatType": "yok",
+      "mainIngredient": "tarhana",
+      "ingredients": [
+        { "ingredientId": "tarhana", "amount": 4, "unit": "yemek kaşığı" },
+        { "ingredientId": "domates-salcasi", "amount": 1, "unit": "yemek kaşığı" },
+        { "ingredientId": "tereyagi", "amount": 2, "unit": "yemek kaşığı" },
+        { "ingredientId": "su", "amount": 5, "unit": "su bardağı" },
+        { "ingredientId": "kuru-nane", "amount": 1, "unit": "çay kaşığı" },
+        { "ingredientId": "pul-biber", "amount": 0.5, "unit": "çay kaşığı" },
+        { "ingredientId": "tuz", "amount": 0.5, "unit": "çay kaşığı" }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Tarhanayı 1 su bardağı ılık suda 10 dakika bekletip ezin.",
+          "text_en": "Soak the tarhana in 1 cup of lukewarm water for 10 minutes, then mash it smooth.",
+          "timerSec": 600
+        },
+        {
+          "order": 2,
+          "text_tr": "Tencerede 1 yemek kaşığı tereyağını eritip salçayı 1 dakika kavurun.",
+          "text_en": "Melt 1 tbsp butter in a pot and fry the tomato paste for 1 minute.",
+          "timerSec": 60
+        },
+        {
+          "order": 3,
+          "text_tr": "Kalan suyu ekleyin, kaynayınca tarhanayı sürekli karıştırarak ilave edin.",
+          "text_en": "Add the rest of the water. When it boils, pour in the tarhana while stirring constantly."
+        },
+        {
+          "order": 4,
+          "text_tr": "Kısık ateşte karıştırarak 10 dakika pişirin, tuzunu ayarlayın.",
+          "text_en": "Simmer for 10 minutes, stirring, and season with salt.",
+          "timerSec": 600
+        },
+        {
+          "order": 5,
+          "text_tr": "Kalan tereyağında nane ve pul biberi kızdırıp çorbanın üzerine dökün.",
+          "text_en": "Sizzle the mint and chili flakes in the remaining butter and pour over the soup."
+        }
+      ],
+      "tips_tr": ["Tarhana dibe çok çabuk tutar; pişerken karıştırmayı bırakmayın."],
+      "tips_en": ["Tarhana sticks to the pot quickly, so keep stirring while it cooks."],
+      "serving_tr": "Kıtır ekmek küpleriyle servis edin.",
+      "serving_en": "Serve with crunchy bread croutons.",
+      "pairsWith": ["kuru-fasulye", "bulgur-pilavi"],
+      "weight": "light",
+      "tags": ["kış", "pratik", "geleneksel"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "yayla-corbasi",
+      "slug": "yayla-corbasi",
+      "name_tr": "Yayla Çorbası",
+      "name_en": "Yogurt and Rice Soup",
+      "description_tr": "Yoğurtlu, pirinçli ve naneli, terbiyeli bir yayla çorbası.",
+      "description_en": "A creamy yogurt and rice soup thickened with egg and finished with mint butter.",
+      "mealType": ["corba"],
+      "region": "İç Anadolu",
+      "season": ["ilkbahar", "yaz", "sonbahar", "kis"],
+      "difficulty": 2,
+      "prepMin": 10,
+      "cookMin": 25,
+      "servings": 4,
+      "diet": { "vegetarian": true, "vegan": false, "glutenFree": false },
+      "meatType": "yok",
+      "mainIngredient": "yogurt",
+      "ingredients": [
+        { "ingredientId": "pirinc", "amount": 0.5, "unit": "su bardağı" },
+        { "ingredientId": "yogurt", "amount": 1.5, "unit": "su bardağı" },
+        { "ingredientId": "yumurta", "amount": 1, "unit": "adet", "note": "sarısı" },
+        { "ingredientId": "un", "amount": 2, "unit": "yemek kaşığı" },
+        { "ingredientId": "su", "amount": 6, "unit": "su bardağı" },
+        { "ingredientId": "tereyagi", "amount": 1, "unit": "yemek kaşığı" },
+        { "ingredientId": "kuru-nane", "amount": 1, "unit": "yemek kaşığı" },
+        { "ingredientId": "tuz", "amount": 1, "unit": "çay kaşığı" }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Pirinci yıkayıp 6 su bardağı suyla yumuşayana kadar 15 dakika haşlayın.",
+          "text_en": "Rinse the rice and simmer it in 6 cups of water for 15 minutes until soft.",
+          "timerSec": 900
+        },
+        {
+          "order": 2,
+          "text_tr": "Ayrı bir kapta yoğurt, yumurta sarısı ve unu pürüzsüz olana kadar çırpın.",
+          "text_en": "In a bowl, whisk the yogurt, egg yolk and flour until smooth."
+        },
+        {
+          "order": 3,
+          "text_tr": "Tencereden birkaç kepçe sıcak suyu yavaşça terbiyeye ekleyerek ılıştırın.",
+          "text_en": "Temper the yogurt mix by slowly whisking in a few ladles of the hot liquid."
+        },
+        {
+          "order": 4,
+          "text_tr": "Terbiyeyi tencereye döküp sürekli aynı yöne karıştırarak 8 dakika kaynatın. Tuzu ekleyin.",
+          "text_en": "Pour the mixture into the pot and stir in one direction for 8 minutes as it simmers. Add salt.",
+          "timerSec": 480
+        },
+        {
+          "order": 5,
+          "text_tr": "Tereyağında naneyi kızdırıp çorbaya gezdirin.",
+          "text_en": "Sizzle the mint in butter and drizzle over the soup."
+        }
+      ],
+      "tips_tr": [
+        "Terbiyeyi ılıştırmadan dökerseniz yoğurt keser.",
+        "Kaynarken karıştırmayı bırakmayın."
+      ],
+      "tips_en": [
+        "If you skip tempering, the yogurt will curdle.",
+        "Keep stirring while it boils."
+      ],
+      "serving_tr": "Sıcak veya ılık servis edilir.",
+      "serving_en": "Serve hot or warm.",
+      "pairsWith": ["karniyarik", "coban-salatasi"],
+      "weight": "light",
+      "tags": ["klasik", "yoğurtlu"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    }
+  ]
+}

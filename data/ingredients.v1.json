@@ -1,0 +1,786 @@
+{
+  "schemaVersion": 1,
+  "ingredients": [
+    {
+      "id": "tuz",
+      "name_tr": "Tuz",
+      "name_en": "Salt",
+      "category": "baharat",
+      "aliases": ["kaya tuzu", "salt"],
+      "isPantryStaple": true
+    },
+    {
+      "id": "su",
+      "name_tr": "Su",
+      "name_en": "Water",
+      "category": "diger",
+      "aliases": ["sıcak su", "water"],
+      "isPantryStaple": true
+    },
+    {
+      "id": "sivi-yag",
+      "name_tr": "Sıvı yağ",
+      "name_en": "Vegetable oil",
+      "category": "yag",
+      "aliases": ["ayçiçek yağı", "yağ", "oil"],
+      "isPantryStaple": true
+    },
+    {
+      "id": "zeytinyagi",
+      "name_tr": "Zeytinyağı",
+      "name_en": "Olive oil",
+      "category": "yag",
+      "aliases": ["sızma zeytinyağı", "olive oil"],
+      "isPantryStaple": true
+    },
+    {
+      "id": "karabiber",
+      "name_tr": "Karabiber",
+      "name_en": "Black pepper",
+      "category": "baharat",
+      "aliases": ["toz karabiber", "pepper"],
+      "isPantryStaple": true
+    },
+    {
+      "id": "pul-biber",
+      "name_tr": "Pul biber",
+      "name_en": "Red pepper flakes",
+      "category": "baharat",
+      "aliases": ["kırmızı pul biber", "isot", "chili flakes"],
+      "isPantryStaple": true
+    },
+    {
+      "id": "toz-biber",
+      "name_tr": "Toz kırmızı biber",
+      "name_en": "Paprika",
+      "category": "baharat",
+      "aliases": ["kırmızı toz biber", "paprika"],
+      "isPantryStaple": true
+    },
+    {
+      "id": "kimyon",
+      "name_tr": "Kimyon",
+      "name_en": "Cumin",
+      "category": "baharat",
+      "aliases": ["cumin"],
+      "isPantryStaple": true
+    },
+    {
+      "id": "kuru-nane",
+      "name_tr": "Kuru nane",
+      "name_en": "Dried mint",
+      "category": "baharat",
+      "aliases": ["nane", "dried mint"],
+      "isPantryStaple": true
+    },
+    {
+      "id": "kekik",
+      "name_tr": "Kekik",
+      "name_en": "Thyme",
+      "category": "baharat",
+      "aliases": ["kuru kekik", "thyme", "oregano"],
+      "isPantryStaple": true
+    },
+    {
+      "id": "seker",
+      "name_tr": "Toz şeker",
+      "name_en": "Sugar",
+      "category": "diger",
+      "aliases": ["şeker", "sugar"],
+      "isPantryStaple": true
+    },
+    {
+      "id": "sumak",
+      "name_tr": "Sumak",
+      "name_en": "Sumac",
+      "category": "baharat",
+      "aliases": ["sumac"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "tarcin",
+      "name_tr": "Tarçın",
+      "name_en": "Cinnamon",
+      "category": "baharat",
+      "aliases": ["toz tarçın", "cinnamon"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "yenibahar",
+      "name_tr": "Yenibahar",
+      "name_en": "Allspice",
+      "category": "baharat",
+      "aliases": ["allspice"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "defne-yapragi",
+      "name_tr": "Defne yaprağı",
+      "name_en": "Bay leaf",
+      "category": "baharat",
+      "aliases": ["defne", "bay leaf"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "vanilin",
+      "name_tr": "Vanilin",
+      "name_en": "Vanilla sugar",
+      "category": "baharat",
+      "aliases": ["vanilya", "vanilla"],
+      "isPantryStaple": false
+    },
+
+    {
+      "id": "sogan",
+      "name_tr": "Kuru soğan",
+      "name_en": "Onion",
+      "category": "sebze",
+      "aliases": ["soğan", "onion"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "yesil-sogan",
+      "name_tr": "Taze soğan",
+      "name_en": "Spring onion",
+      "category": "sebze",
+      "aliases": ["yeşil soğan", "spring onion", "scallion"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "sarimsak",
+      "name_tr": "Sarımsak",
+      "name_en": "Garlic",
+      "category": "sebze",
+      "aliases": ["garlic"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "domates",
+      "name_tr": "Domates",
+      "name_en": "Tomato",
+      "category": "sebze",
+      "aliases": ["tomato"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "domates-salcasi",
+      "name_tr": "Domates salçası",
+      "name_en": "Tomato paste",
+      "category": "sebze",
+      "aliases": ["salça", "tomato paste"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "biber-salcasi",
+      "name_tr": "Biber salçası",
+      "name_en": "Red pepper paste",
+      "category": "sebze",
+      "aliases": ["acı biber salçası", "tatlı biber salçası", "pepper paste"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "sivri-biber",
+      "name_tr": "Yeşil biber",
+      "name_en": "Green pepper",
+      "category": "sebze",
+      "aliases": ["sivri biber", "çarliston biber", "green pepper"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "kapya-biber",
+      "name_tr": "Kapya biber",
+      "name_en": "Red bell pepper",
+      "category": "sebze",
+      "aliases": ["kırmızı biber", "red pepper"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "dolmalik-biber",
+      "name_tr": "Dolmalık biber",
+      "name_en": "Bell pepper (for stuffing)",
+      "category": "sebze",
+      "aliases": ["dolma biber", "bell pepper"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "patlican",
+      "name_tr": "Patlıcan",
+      "name_en": "Eggplant",
+      "category": "sebze",
+      "aliases": ["kemer patlıcan", "aubergine", "eggplant"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "kabak",
+      "name_tr": "Kabak",
+      "name_en": "Zucchini",
+      "category": "sebze",
+      "aliases": ["sakız kabağı", "zucchini", "courgette"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "bal-kabagi",
+      "name_tr": "Bal kabağı",
+      "name_en": "Pumpkin",
+      "category": "sebze",
+      "aliases": ["helvacı kabağı", "pumpkin"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "patates",
+      "name_tr": "Patates",
+      "name_en": "Potato",
+      "category": "sebze",
+      "aliases": ["potato"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "havuc",
+      "name_tr": "Havuç",
+      "name_en": "Carrot",
+      "category": "sebze",
+      "aliases": ["carrot"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "maydanoz",
+      "name_tr": "Maydanoz",
+      "name_en": "Parsley",
+      "category": "sebze",
+      "aliases": ["parsley"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "dereotu",
+      "name_tr": "Dereotu",
+      "name_en": "Dill",
+      "category": "sebze",
+      "aliases": ["dill"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "taze-nane",
+      "name_tr": "Taze nane",
+      "name_en": "Fresh mint",
+      "category": "sebze",
+      "aliases": ["fresh mint"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "marul",
+      "name_tr": "Marul",
+      "name_en": "Lettuce",
+      "category": "sebze",
+      "aliases": ["kıvırcık", "lettuce"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "salatalik",
+      "name_tr": "Salatalık",
+      "name_en": "Cucumber",
+      "category": "sebze",
+      "aliases": ["hıyar", "cucumber"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "ispanak",
+      "name_tr": "Ispanak",
+      "name_en": "Spinach",
+      "category": "sebze",
+      "aliases": ["spinach"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "pirasa",
+      "name_tr": "Pırasa",
+      "name_en": "Leek",
+      "category": "sebze",
+      "aliases": ["leek"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "enginar",
+      "name_tr": "Enginar",
+      "name_en": "Artichoke",
+      "category": "sebze",
+      "aliases": ["enginar çanağı", "artichoke"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "kereviz",
+      "name_tr": "Kereviz",
+      "name_en": "Celeriac",
+      "category": "sebze",
+      "aliases": ["kök kereviz", "celeriac", "celery root"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "taze-fasulye",
+      "name_tr": "Taze fasulye",
+      "name_en": "Green beans",
+      "category": "sebze",
+      "aliases": ["çalı fasulyesi", "ayşe kadın", "green beans"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "bezelye",
+      "name_tr": "Bezelye",
+      "name_en": "Peas",
+      "category": "sebze",
+      "aliases": ["peas"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "kara-lahana",
+      "name_tr": "Kara lahana",
+      "name_en": "Collard greens",
+      "category": "sebze",
+      "aliases": ["lahana", "collard greens", "kale"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "asma-yapragi",
+      "name_tr": "Asma yaprağı",
+      "name_en": "Vine leaves",
+      "category": "sebze",
+      "aliases": ["yaprak", "salamura yaprak", "vine leaves", "grape leaves"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "limon",
+      "name_tr": "Limon",
+      "name_en": "Lemon",
+      "category": "meyve",
+      "aliases": ["limon suyu", "lemon"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "nar",
+      "name_tr": "Nar",
+      "name_en": "Pomegranate",
+      "category": "meyve",
+      "aliases": ["pomegranate"],
+      "isPantryStaple": false
+    },
+
+    {
+      "id": "dana-kusbasi",
+      "name_tr": "Dana kuşbaşı",
+      "name_en": "Diced beef",
+      "category": "et",
+      "aliases": ["kuşbaşı et", "dana eti", "et", "beef"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "kuzu-kusbasi",
+      "name_tr": "Kuzu kuşbaşı",
+      "name_en": "Diced lamb",
+      "category": "et",
+      "aliases": ["kuzu eti", "lamb"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "kiyma",
+      "name_tr": "Kıyma",
+      "name_en": "Ground beef",
+      "category": "et",
+      "aliases": ["dana kıyma", "orta yağlı kıyma", "minced meat", "ground meat"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "tavuk-gogsu",
+      "name_tr": "Tavuk göğsü",
+      "name_en": "Chicken breast",
+      "category": "et",
+      "aliases": ["tavuk", "chicken breast", "chicken"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "tavuk-but",
+      "name_tr": "Tavuk but",
+      "name_en": "Chicken thigh",
+      "category": "et",
+      "aliases": ["baget", "chicken thigh", "chicken leg"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "sucuk",
+      "name_tr": "Sucuk",
+      "name_en": "Turkish sausage (sucuk)",
+      "category": "et",
+      "aliases": ["sausage"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "hamsi",
+      "name_tr": "Hamsi",
+      "name_en": "Anchovy",
+      "category": "balik",
+      "aliases": ["anchovy"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "levrek",
+      "name_tr": "Levrek",
+      "name_en": "Sea bass",
+      "category": "balik",
+      "aliases": ["sea bass"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "yumurta",
+      "name_tr": "Yumurta",
+      "name_en": "Egg",
+      "category": "diger",
+      "aliases": ["egg", "eggs"],
+      "isPantryStaple": false
+    },
+
+    {
+      "id": "sut",
+      "name_tr": "Süt",
+      "name_en": "Milk",
+      "category": "sut-urunleri",
+      "aliases": ["milk"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "yogurt",
+      "name_tr": "Yoğurt",
+      "name_en": "Yogurt",
+      "category": "sut-urunleri",
+      "aliases": ["yoğurt", "yogurt"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "suzme-yogurt",
+      "name_tr": "Süzme yoğurt",
+      "name_en": "Strained yogurt",
+      "category": "sut-urunleri",
+      "aliases": ["labne", "greek yogurt", "strained yogurt"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "tereyagi",
+      "name_tr": "Tereyağı",
+      "name_en": "Butter",
+      "category": "sut-urunleri",
+      "aliases": ["butter"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "beyaz-peynir",
+      "name_tr": "Beyaz peynir",
+      "name_en": "White cheese (feta)",
+      "category": "sut-urunleri",
+      "aliases": ["peynir", "feta", "lor"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "kasar-peyniri",
+      "name_tr": "Kaşar peyniri",
+      "name_en": "Kashar cheese",
+      "category": "sut-urunleri",
+      "aliases": ["kaşar", "kolot peyniri", "telli peynir", "cheddar"],
+      "isPantryStaple": false
+    },
+
+    {
+      "id": "kirmizi-mercimek",
+      "name_tr": "Kırmızı mercimek",
+      "name_en": "Red lentils",
+      "category": "bakliyat",
+      "aliases": ["mercimek", "red lentils"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "nohut",
+      "name_tr": "Nohut",
+      "name_en": "Chickpeas",
+      "category": "bakliyat",
+      "aliases": ["haşlanmış nohut", "chickpeas"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "kuru-fasulye",
+      "name_tr": "Kuru fasulye",
+      "name_en": "Dried white beans",
+      "category": "bakliyat",
+      "aliases": ["fasulye", "white beans", "navy beans"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "barbunya",
+      "name_tr": "Barbunya",
+      "name_en": "Borlotti beans",
+      "category": "bakliyat",
+      "aliases": ["taze barbunya", "borlotti beans", "cranberry beans"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "pirinc",
+      "name_tr": "Pirinç",
+      "name_en": "Rice",
+      "category": "tahil",
+      "aliases": ["baldo pirinç", "osmancık pirinç", "rice"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "bulgur",
+      "name_tr": "Pilavlık bulgur",
+      "name_en": "Coarse bulgur",
+      "category": "tahil",
+      "aliases": ["bulgur", "bulgur wheat"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "ince-bulgur",
+      "name_tr": "Köftelik bulgur",
+      "name_en": "Fine bulgur",
+      "category": "tahil",
+      "aliases": ["ince bulgur", "fine bulgur"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "sehriye",
+      "name_tr": "Arpa şehriye",
+      "name_en": "Orzo",
+      "category": "tahil",
+      "aliases": ["şehriye", "tel şehriye", "orzo", "vermicelli"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "eriste",
+      "name_tr": "Erişte",
+      "name_en": "Turkish egg noodles (erişte)",
+      "category": "tahil",
+      "aliases": ["noodles"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "makarna",
+      "name_tr": "Makarna",
+      "name_en": "Pasta",
+      "category": "tahil",
+      "aliases": ["kalem makarna", "penne", "pasta"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "tarhana",
+      "name_tr": "Tarhana",
+      "name_en": "Tarhana (dried fermented soup mix)",
+      "category": "tahil",
+      "aliases": ["tarhana"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "asurelik-bugday",
+      "name_tr": "Aşurelik buğday",
+      "name_en": "Hulled wheat",
+      "category": "tahil",
+      "aliases": ["buğday", "dövme", "wheat berries"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "un",
+      "name_tr": "Un",
+      "name_en": "Flour",
+      "category": "tahil",
+      "aliases": ["buğday unu", "flour"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "irmik",
+      "name_tr": "İrmik",
+      "name_en": "Semolina",
+      "category": "tahil",
+      "aliases": ["semolina"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "misir-unu",
+      "name_tr": "Mısır unu",
+      "name_en": "Cornmeal",
+      "category": "tahil",
+      "aliases": ["cornmeal", "polenta"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "pirinc-unu",
+      "name_tr": "Pirinç unu",
+      "name_en": "Rice flour",
+      "category": "tahil",
+      "aliases": ["rice flour"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "nisasta",
+      "name_tr": "Buğday nişastası",
+      "name_en": "Wheat starch",
+      "category": "tahil",
+      "aliases": ["nişasta", "mısır nişastası", "starch", "cornstarch"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "yufka",
+      "name_tr": "Yufka",
+      "name_en": "Yufka (thin flatbread sheets)",
+      "category": "tahil",
+      "aliases": ["hazır yufka", "phyllo"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "bayat-ekmek",
+      "name_tr": "Bayat ekmek",
+      "name_en": "Stale bread",
+      "category": "tahil",
+      "aliases": ["ekmek içi", "ekmek", "bread"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "galeta-unu",
+      "name_tr": "Galeta unu",
+      "name_en": "Breadcrumbs",
+      "category": "tahil",
+      "aliases": ["breadcrumbs"],
+      "isPantryStaple": false
+    },
+
+    {
+      "id": "kuru-maya",
+      "name_tr": "Kuru maya",
+      "name_en": "Dry yeast",
+      "category": "diger",
+      "aliases": ["instant maya", "maya", "yeast"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "kabartma-tozu",
+      "name_tr": "Kabartma tozu",
+      "name_en": "Baking powder",
+      "category": "diger",
+      "aliases": ["baking powder"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "sirke",
+      "name_tr": "Sirke",
+      "name_en": "Vinegar",
+      "category": "diger",
+      "aliases": ["üzüm sirkesi", "elma sirkesi", "vinegar"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "nar-eksisi",
+      "name_tr": "Nar ekşisi",
+      "name_en": "Pomegranate molasses",
+      "category": "diger",
+      "aliases": ["pomegranate molasses"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "tahin",
+      "name_tr": "Tahin",
+      "name_en": "Tahini",
+      "category": "diger",
+      "aliases": ["tahini"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "susam",
+      "name_tr": "Susam",
+      "name_en": "Sesame seeds",
+      "category": "kuruyemis",
+      "aliases": ["sesame"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "corek-otu",
+      "name_tr": "Çörek otu",
+      "name_en": "Nigella seeds",
+      "category": "baharat",
+      "aliases": ["nigella", "black seed"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "ceviz",
+      "name_tr": "Ceviz içi",
+      "name_en": "Walnuts",
+      "category": "kuruyemis",
+      "aliases": ["ceviz", "walnut"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "findik",
+      "name_tr": "Fındık",
+      "name_en": "Hazelnuts",
+      "category": "kuruyemis",
+      "aliases": ["fındık içi", "hazelnut"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "badem",
+      "name_tr": "Badem",
+      "name_en": "Almonds",
+      "category": "kuruyemis",
+      "aliases": ["badem içi", "almond"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "cam-fistigi",
+      "name_tr": "Çam fıstığı",
+      "name_en": "Pine nuts",
+      "category": "kuruyemis",
+      "aliases": ["dolmalık fıstık", "pine nuts"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "kus-uzumu",
+      "name_tr": "Kuş üzümü",
+      "name_en": "Currants",
+      "category": "kuruyemis",
+      "aliases": ["currants"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "kuru-kayisi",
+      "name_tr": "Kuru kayısı",
+      "name_en": "Dried apricots",
+      "category": "kuruyemis",
+      "aliases": ["kayısı", "dried apricot"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "kuru-incir",
+      "name_tr": "Kuru incir",
+      "name_en": "Dried figs",
+      "category": "kuruyemis",
+      "aliases": ["incir", "dried fig"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "kuru-uzum",
+      "name_tr": "Kuru üzüm",
+      "name_en": "Raisins",
+      "category": "kuruyemis",
+      "aliases": ["üzüm", "raisins"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "hindistan-cevizi",
+      "name_tr": "Hindistan cevizi",
+      "name_en": "Desiccated coconut",
+      "category": "kuruyemis",
+      "aliases": ["coconut"],
+      "isPantryStaple": false
+    },
+    {
+      "id": "antep-fistigi",
+      "name_tr": "Antep fıstığı",
+      "name_en": "Pistachios",
+      "category": "kuruyemis",
+      "aliases": ["fıstık", "pistachio"],
+      "isPantryStaple": false
+    }
+  ]
+}

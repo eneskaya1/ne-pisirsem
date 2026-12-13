@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "recipes": [
+    {
+      "id": "pirinc-pilavi",
+      "slug": "pirinc-pilavi",
+      "name_tr": "Şehriyeli Pirinç Pilavı",
+      "name_en": "Rice Pilaf with Orzo",
+      "description_tr": "Tereyağlı, tane tane şehriyeli pilav; her sofranın yanında.",
+      "description_en": "Buttery rice pilaf with toasted orzo, the standard side dish on a Turkish table.",
+      "mealType": ["pilav-makarna"],
+      "region": "Genel",
+      "season": ["ilkbahar", "yaz", "sonbahar", "kis"],
+      "difficulty": 1,
+      "prepMin": 20,
+      "cookMin": 20,
+      "servings": 4,
+      "diet": { "vegetarian": true, "vegan": false, "glutenFree": false },
+      "meatType": "yok",
+      "mainIngredient": "pirinc",
+      "ingredients": [
+        {
+          "ingredientId": "pirinc",
+          "amount": 2,
+          "unit": "su bardağı",
+          "note": "baldo veya osmancık"
+        },
+        { "ingredientId": "sehriye", "amount": 2, "unit": "yemek kaşığı" },
+        { "ingredientId": "tereyagi", "amount": 2, "unit": "yemek kaşığı" },
+        { "ingredientId": "sivi-yag", "amount": 1, "unit": "yemek kaşığı" },
+        {
+          "ingredientId": "su",
+          "amount": 3,
+          "unit": "su bardağı",
+          "note": "sıcak, veya tavuk suyu"
+        },
+        { "ingredientId": "tuz", "amount": 1, "unit": "tatlı kaşığı" }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Pirinci ılık tuzlu suda 15 dakika bekletin, suyu berraklaşana kadar yıkayıp süzün.",
+          "text_en": "Soak the rice in warm salted water for 15 minutes, then rinse until the water runs clear and drain.",
+          "timerSec": 900
+        },
+        {
+          "order": 2,
+          "text_tr": "Tereyağı ve sıvı yağda şehriyeyi kızarana kadar kavurun.",
+          "text_en": "Toast the orzo in the butter and oil until golden brown."
+        },
+        {
+          "order": 3,
+          "text_tr": "Pirinci ekleyip 3 dakika, taneler şeffaflaşana kadar kavurun.",
+          "text_en": "Add the rice and stir for 3 minutes until the grains turn translucent.",
+          "timerSec": 180
+        },
+        {
+          "order": 4,
+          "text_tr": "Sıcak suyu ve tuzu ekleyin. Kaynayınca kısık ateşte suyunu çekene kadar 15 dakika pişirin.",
+          "text_en": "Add the hot water and salt. Once boiling, cook on low heat for 15 minutes until absorbed.",
+          "timerSec": 900
+        },
+        {
+          "order": 5,
+          "text_tr": "Ocaktan alıp kapağın altına kağıt havlu koyarak 10 dakika demlendirin.",
+          "text_en": "Take off the heat, place a paper towel under the lid and let it rest for 10 minutes.",
+          "timerSec": 600
+        }
+      ],
+      "tips_tr": [
+        "Demlenme süresini atlamayın; pilavın tane tane olmasının sırrı budur.",
+        "Pişerken kapağı açıp karıştırmayın."
+      ],
+      "tips_en": [
+        "Don't skip the resting time; it is what makes the grains separate.",
+        "Don't lift the lid or stir while it cooks."
+      ],
+      "serving_tr": "Kuru fasulye, karnıyarık veya köfte yanında.",
+      "serving_en": "Alongside white beans, karnıyarık or köfte.",
+      "pairsWith": ["kuru-fasulye", "karniyarik"],
+      "weight": "medium",
+      "tags": ["klasik", "garnitür"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "bulgur-pilavi",
+      "slug": "bulgur-pilavi",
+      "name_tr": "Domatesli Bulgur Pilavı",
+      "name_en": "Bulgur Pilaf with Tomato",
+      "description_tr": "Soğan, biber ve domatesle pişen Anadolu usulü bulgur pilavı.",
+      "description_en": "Anatolian-style coarse bulgur pilaf cooked with onion, pepper and tomato.",
+      "mealType": ["pilav-makarna"],
+      "region": "İç Anadolu",
+      "season": ["ilkbahar", "yaz", "sonbahar", "kis"],
+      "difficulty": 1,
+      "prepMin": 10,
+      "cookMin": 20,
+      "servings": 4,
+      "diet": { "vegetarian": true, "vegan": true, "glutenFree": false },
+      "meatType": "yok",
+      "mainIngredient": "bulgur",
+      "ingredients": [
+        { "ingredientId": "bulgur", "amount": 2, "unit": "su bardağı" },
+        { "ingredientId": "sogan", "amount": 1, "unit": "adet" },
+        { "ingredientId": "sivri-biber", "amount": 2, "unit": "adet" },
+        { "ingredientId": "domates", "amount": 2, "unit": "adet", "note": "rendelenmiş" },
+        { "ingredientId": "biber-salcasi", "amount": 1, "unit": "yemek kaşığı" },
+        { "ingredientId": "sivi-yag", "amount": 3, "unit": "yemek kaşığı" },
+        { "ingredientId": "su", "amount": 3, "unit": "su bardağı", "note": "sıcak" },
+        { "ingredientId": "tuz", "amount": 1, "unit": "tatlı kaşığı" }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Yağda soğan ve biberi 4 dakika soteleyin.",
+          "text_en": "Sauté the onion and pepper in oil for 4 minutes.",
+          "timerSec": 240
+        },
+        {
+          "order": 2,
+          "text_tr": "Salça ve domatesi ekleyip 3 dakika pişirin.",
+          "text_en": "Add the pepper paste and tomatoes and cook for 3 minutes.",
+          "timerSec": 180
+        },
+        {
+          "order": 3,
+          "text_tr": "Bulguru ekleyip 2 dakika çevirin, sıcak suyu ve tuzu ilave edin.",
+          "text_en": "Stir in the bulgur for 2 minutes, then add the hot water and salt.",
+          "timerSec": 120
+        },
+        {
+          "order": 4,
+          "text_tr": "Kısık ateşte suyunu çekene kadar 15 dakika pişirin, 10 dakika demlendirin.",
+          "text_en": "Cook on low heat for 15 minutes until absorbed, then rest for 10 minutes.",
+          "timerSec": 900
+        }
+      ],
+      "tips_tr": ["Bulgur yıkanmaz; doğrudan kullanılır."],
+      "tips_en": ["Coarse bulgur doesn't need rinsing."],
+      "serving_tr": "Ayran veya cacık ile.",
+      "serving_en": "With ayran or cacık.",
+      "pairsWith": ["tavuk-sote", "cacik"],
+      "weight": "medium",
+      "tags": ["ekonomik", "vegan", "garnitür"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    }
+  ]
+}

@@ -1,0 +1,399 @@
+{
+  "schemaVersion": 1,
+  "recipes": [
+    {
+      "id": "karniyarik",
+      "slug": "karniyarik",
+      "name_tr": "Karnıyarık",
+      "name_en": "Karnıyarık (Stuffed Eggplant)",
+      "description_tr": "Kızartılmış patlıcanların içi kıymalı harçla doldurulup fırında pişirilir.",
+      "description_en": "Fried eggplants split open, filled with spiced ground beef and baked in a tomato sauce.",
+      "mealType": ["ana-yemek"],
+      "region": "Genel",
+      "season": ["yaz", "sonbahar"],
+      "difficulty": 2,
+      "prepMin": 20,
+      "cookMin": 45,
+      "servings": 4,
+      "diet": { "vegetarian": false, "vegan": false, "glutenFree": true },
+      "meatType": "kiyma",
+      "mainIngredient": "patlican",
+      "ingredients": [
+        { "ingredientId": "patlican", "amount": 6, "unit": "adet", "note": "kemer patlıcan" },
+        { "ingredientId": "kiyma", "amount": 300, "unit": "gr" },
+        { "ingredientId": "sogan", "amount": 1, "unit": "adet" },
+        { "ingredientId": "sarimsak", "amount": 2, "unit": "diş" },
+        { "ingredientId": "domates", "amount": 2, "unit": "adet" },
+        { "ingredientId": "sivri-biber", "amount": 4, "unit": "adet" },
+        { "ingredientId": "domates-salcasi", "amount": 1, "unit": "yemek kaşığı" },
+        { "ingredientId": "maydanoz", "amount": 0.5, "unit": "demet" },
+        { "ingredientId": "sivi-yag", "amount": 1, "unit": "su bardağı", "note": "kızartmak için" },
+        { "ingredientId": "su", "amount": 1, "unit": "su bardağı" },
+        { "ingredientId": "tuz", "amount": 1, "unit": "çay kaşığı" },
+        { "ingredientId": "karabiber", "amount": 0.5, "unit": "çay kaşığı" }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Patlıcanları alacalı soyun, tuzlu suda 20 dakika bekletip kurulayın.",
+          "text_en": "Peel the eggplants in stripes, soak them in salted water for 20 minutes, then pat dry.",
+          "timerSec": 1200
+        },
+        {
+          "order": 2,
+          "text_tr": "Patlıcanları kızgın yağda her yüzü kızarana kadar çevirerek kızartın, kağıt havluya alın.",
+          "text_en": "Fry the eggplants in hot oil, turning, until browned on all sides. Drain on paper towels."
+        },
+        {
+          "order": 3,
+          "text_tr": "Soğan ve sarımsağı kavurun, kıymayı ekleyip suyunu çekene kadar 8 dakika pişirin.",
+          "text_en": "Sauté the onion and garlic, add the ground beef and cook for 8 minutes until the liquid evaporates.",
+          "timerSec": 480
+        },
+        {
+          "order": 4,
+          "text_tr": "1 domates ve 2 biberi doğrayıp ekleyin, tuz, karabiber ve maydanozla 3 dakika daha pişirin.",
+          "text_en": "Add 1 diced tomato and 2 chopped peppers, season, add the parsley and cook 3 more minutes.",
+          "timerSec": 180
+        },
+        {
+          "order": 5,
+          "text_tr": "Patlıcanları tepsiye dizip ortalarını yarın, harcı doldurun. Üzerlerine domates dilimi ve biber koyun.",
+          "text_en": "Arrange the eggplants in a tray, slit them lengthwise and fill with the meat. Top with tomato slices and pepper."
+        },
+        {
+          "order": 6,
+          "text_tr": "Salçayı suyla açıp tepsiye dökün. 180°C fırında 30 dakika pişirin.",
+          "text_en": "Thin the tomato paste with the water and pour into the tray. Bake at 180°C for 30 minutes.",
+          "timerSec": 1800
+        }
+      ],
+      "tips_tr": [
+        "Patlıcanları kızartmadan önce iyice kurulayın, yağ sıçratmaz ve daha az yağ çeker.",
+        "Daha hafif bir versiyon için patlıcanları fırında közleyebilirsiniz."
+      ],
+      "tips_en": [
+        "Dry the eggplants well before frying so they spatter less and absorb less oil.",
+        "For a lighter version, roast the eggplants in the oven instead of frying."
+      ],
+      "serving_tr": "Yanında pirinç pilavı ve cacık ile.",
+      "serving_en": "Serve with rice pilaf and cacık.",
+      "pairsWith": ["pirinc-pilavi", "cacik"],
+      "weight": "heavy",
+      "tags": ["klasik", "yaz", "fırın"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "kuru-fasulye",
+      "slug": "kuru-fasulye",
+      "name_tr": "Kuru Fasulye",
+      "name_en": "Turkish White Bean Stew",
+      "description_tr": "Salçalı, etli kuru fasulye; pilavla birlikte milli yemek sayılır.",
+      "description_en": "White beans slowly stewed with beef in a tomato and pepper paste sauce. Often called Türkiye's national dish.",
+      "mealType": ["ana-yemek"],
+      "region": "Genel",
+      "season": ["sonbahar", "kis"],
+      "difficulty": 1,
+      "prepMin": 15,
+      "cookMin": 90,
+      "servings": 5,
+      "diet": { "vegetarian": false, "vegan": false, "glutenFree": true },
+      "meatType": "dana",
+      "mainIngredient": "kuru-fasulye",
+      "ingredients": [
+        {
+          "ingredientId": "kuru-fasulye",
+          "amount": 2,
+          "unit": "su bardağı",
+          "note": "bir gece önceden ıslatılmış"
+        },
+        { "ingredientId": "dana-kusbasi", "amount": 250, "unit": "gr" },
+        { "ingredientId": "sogan", "amount": 1, "unit": "adet" },
+        { "ingredientId": "domates-salcasi", "amount": 1, "unit": "yemek kaşığı" },
+        { "ingredientId": "biber-salcasi", "amount": 1, "unit": "yemek kaşığı" },
+        { "ingredientId": "sivi-yag", "amount": 3, "unit": "yemek kaşığı" },
+        { "ingredientId": "su", "amount": 5, "unit": "su bardağı", "note": "sıcak" },
+        { "ingredientId": "pul-biber", "amount": 1, "unit": "çay kaşığı" },
+        { "ingredientId": "tuz", "amount": 1, "unit": "tatlı kaşığı" }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Islatılmış fasulyeleri süzün, kaynar suda 10 dakika haşlayıp süzün.",
+          "text_en": "Drain the soaked beans, boil them for 10 minutes in fresh water, then drain.",
+          "timerSec": 600
+        },
+        {
+          "order": 2,
+          "text_tr": "Tencerede yağı ısıtıp eti suyunu salıp çekene kadar kavurun.",
+          "text_en": "Heat the oil in a pot and brown the beef until its juices are released and reduced."
+        },
+        {
+          "order": 3,
+          "text_tr": "Soğanı ekleyip 3 dakika, salçaları ekleyip 2 dakika daha kavurun.",
+          "text_en": "Add the onion and cook 3 minutes, then the pastes for 2 more minutes.",
+          "timerSec": 300
+        },
+        {
+          "order": 4,
+          "text_tr": "Fasulyeleri ve sıcak suyu ekleyin. Kapağı kapalı, kısık ateşte 75 dakika pişirin.",
+          "text_en": "Add the beans and hot water. Cover and simmer on low heat for 75 minutes.",
+          "timerSec": 4500
+        },
+        {
+          "order": 5,
+          "text_tr": "Fasulyeler yumuşayınca tuzu ve pul biberi ekleyip 10 dakika daha pişirin.",
+          "text_en": "Once the beans are tender, add salt and chili flakes and cook 10 more minutes.",
+          "timerSec": 600
+        }
+      ],
+      "tips_tr": [
+        "Tuzu en sonda ekleyin; erken eklenirse fasulye geç pişer.",
+        "Düdüklü tencerede 25 dakikada pişirebilirsiniz."
+      ],
+      "tips_en": [
+        "Add salt at the end; salting early keeps the beans from softening.",
+        "In a pressure cooker it takes about 25 minutes."
+      ],
+      "serving_tr": "Pirinç pilavı, turşu ve soğanla.",
+      "serving_en": "With rice pilaf, pickles and raw onion.",
+      "pairsWith": ["pirinc-pilavi", "coban-salatasi"],
+      "weight": "heavy",
+      "tags": ["klasik", "kış", "ekonomik"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "hunkar-begendi",
+      "slug": "hunkar-begendi",
+      "name_tr": "Hünkar Beğendi",
+      "name_en": "Hünkar Beğendi (Lamb on Eggplant Purée)",
+      "description_tr": "Közlenmiş patlıcan beğendisi üzerinde domatesli kuzu yahnisi. Saray mutfağından.",
+      "description_en": "Tomato-braised lamb served on a creamy smoked eggplant and cheese purée, from the Ottoman palace kitchen.",
+      "mealType": ["ana-yemek"],
+      "region": "Marmara",
+      "season": ["yaz", "sonbahar"],
+      "difficulty": 3,
+      "prepMin": 30,
+      "cookMin": 80,
+      "servings": 4,
+      "diet": { "vegetarian": false, "vegan": false, "glutenFree": false },
+      "meatType": "kuzu",
+      "mainIngredient": "kuzu-kusbasi",
+      "ingredients": [
+        { "ingredientId": "kuzu-kusbasi", "amount": 500, "unit": "gr" },
+        { "ingredientId": "sogan", "amount": 1, "unit": "adet" },
+        { "ingredientId": "domates", "amount": 2, "unit": "adet" },
+        { "ingredientId": "domates-salcasi", "amount": 1, "unit": "yemek kaşığı" },
+        { "ingredientId": "sivri-biber", "amount": 2, "unit": "adet" },
+        { "ingredientId": "patlican", "amount": 5, "unit": "adet", "note": "közlük" },
+        { "ingredientId": "tereyagi", "amount": 3, "unit": "yemek kaşığı" },
+        { "ingredientId": "un", "amount": 2, "unit": "yemek kaşığı" },
+        { "ingredientId": "sut", "amount": 1.5, "unit": "su bardağı" },
+        { "ingredientId": "kasar-peyniri", "amount": 80, "unit": "gr", "note": "rendelenmiş" },
+        { "ingredientId": "sivi-yag", "amount": 2, "unit": "yemek kaşığı" },
+        { "ingredientId": "su", "amount": 2, "unit": "su bardağı", "note": "sıcak" },
+        { "ingredientId": "tuz", "amount": 1, "unit": "çay kaşığı" },
+        { "ingredientId": "karabiber", "amount": 0.5, "unit": "çay kaşığı" }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Eti yağda suyunu çekene kadar kavurun. Soğanı ekleyip 5 dakika daha kavurun.",
+          "text_en": "Brown the lamb in oil until its juices evaporate. Add the onion and cook 5 more minutes.",
+          "timerSec": 300
+        },
+        {
+          "order": 2,
+          "text_tr": "Salça, doğranmış domates ve biberi ekleyin. Sıcak suyu ilave edip kısık ateşte 60 dakika pişirin.",
+          "text_en": "Add the tomato paste, diced tomatoes and peppers. Pour in the hot water and simmer for 60 minutes.",
+          "timerSec": 3600
+        },
+        {
+          "order": 3,
+          "text_tr": "Bu sırada patlıcanları ocakta veya fırında kabukları kömürleşene kadar közleyin.",
+          "text_en": "Meanwhile, char the eggplants over a flame or under the grill until the skins are blackened."
+        },
+        {
+          "order": 4,
+          "text_tr": "Patlıcanları soyup limonlu suda bekletin, sonra süzüp bıçakla ince kıyın.",
+          "text_en": "Peel the eggplants, rest them briefly in lemony water, then drain and chop finely."
+        },
+        {
+          "order": 5,
+          "text_tr": "Tereyağında unu 2 dakika kavurun, patlıcanı ekleyin. Sütü yavaşça ekleyip koyulaşana kadar 5 dakika karıştırın.",
+          "text_en": "Cook the flour in butter for 2 minutes, add the eggplant, then whisk in the milk slowly for 5 minutes until thick.",
+          "timerSec": 420
+        },
+        {
+          "order": 6,
+          "text_tr": "Kaşarı ekleyip eriyene kadar karıştırın, tuzunu ayarlayın.",
+          "text_en": "Stir in the cheese until melted and adjust the seasoning."
+        },
+        {
+          "order": 7,
+          "text_tr": "Beğendiyi tabağa yayıp ortasına et yahnisini koyun.",
+          "text_en": "Spread the purée on a plate and spoon the lamb stew into the centre."
+        }
+      ],
+      "tips_tr": [
+        "Közlenen patlıcanı limonlu suda bekletmek kararmasını önler.",
+        "Beğendiyi topaklanmasın diye sütü azar azar ekleyin."
+      ],
+      "tips_en": [
+        "Resting the charred eggplant in lemony water stops it from darkening.",
+        "Add the milk a little at a time so the purée doesn't go lumpy."
+      ],
+      "serving_tr": "Yanında yeşil salata ile.",
+      "serving_en": "Serve with a green salad.",
+      "pairsWith": ["coban-salatasi", "sutlac"],
+      "weight": "heavy",
+      "tags": ["saray mutfağı", "özel gün"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "izmir-kofte",
+      "slug": "izmir-kofte",
+      "name_tr": "İzmir Köfte",
+      "name_en": "İzmir Köfte (Meatballs with Potatoes)",
+      "description_tr": "Kızarmış köfte, patates ve biberin domates soslu fırın yemeği.",
+      "description_en": "Oven-baked meatballs with potatoes and peppers in a tomato sauce.",
+      "mealType": ["ana-yemek"],
+      "region": "Ege",
+      "season": ["ilkbahar", "yaz", "sonbahar", "kis"],
+      "difficulty": 2,
+      "prepMin": 25,
+      "cookMin": 40,
+      "servings": 4,
+      "diet": { "vegetarian": false, "vegan": false, "glutenFree": false },
+      "meatType": "kiyma",
+      "mainIngredient": "kiyma",
+      "ingredients": [
+        { "ingredientId": "kiyma", "amount": 500, "unit": "gr" },
+        { "ingredientId": "bayat-ekmek", "amount": 2, "unit": "dilim" },
+        { "ingredientId": "sogan", "amount": 1, "unit": "adet", "note": "rendelenmiş" },
+        { "ingredientId": "sarimsak", "amount": 2, "unit": "diş" },
+        { "ingredientId": "yumurta", "amount": 1, "unit": "adet" },
+        { "ingredientId": "kimyon", "amount": 1, "unit": "çay kaşığı" },
+        { "ingredientId": "patates", "amount": 3, "unit": "adet" },
+        { "ingredientId": "sivri-biber", "amount": 4, "unit": "adet" },
+        { "ingredientId": "domates", "amount": 2, "unit": "adet" },
+        { "ingredientId": "domates-salcasi", "amount": 1, "unit": "yemek kaşığı" },
+        {
+          "ingredientId": "sivi-yag",
+          "amount": 0.5,
+          "unit": "su bardağı",
+          "note": "kızartmak için"
+        },
+        { "ingredientId": "su", "amount": 1.5, "unit": "su bardağı", "note": "sıcak" },
+        { "ingredientId": "tuz", "amount": 1, "unit": "tatlı kaşığı" },
+        { "ingredientId": "karabiber", "amount": 0.5, "unit": "çay kaşığı" }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Ekmeği ıslatıp sıkın. Kıyma, soğan, sarımsak, yumurta, kimyon, tuz ve karabiberle 5 dakika yoğurun.",
+          "text_en": "Soak and squeeze the bread. Knead with the meat, onion, garlic, egg, cumin, salt and pepper for 5 minutes.",
+          "timerSec": 300
+        },
+        {
+          "order": 2,
+          "text_tr": "Harçtan parmak şeklinde köfteler yapın ve az yağda kısa süre kızartın.",
+          "text_en": "Shape finger-length meatballs and fry them briefly in a little oil."
+        },
+        {
+          "order": 3,
+          "text_tr": "Patatesleri elma dilimi doğrayıp hafifçe kızartın.",
+          "text_en": "Cut the potatoes into wedges and fry them lightly."
+        },
+        {
+          "order": 4,
+          "text_tr": "Köfte, patates, biber ve domates dilimlerini tepsiye sırayla dizin.",
+          "text_en": "Arrange the meatballs, potatoes, peppers and tomato slices in a baking tray."
+        },
+        {
+          "order": 5,
+          "text_tr": "Salçayı sıcak suyla açıp tepsiye dökün. 200°C fırında 30 dakika pişirin.",
+          "text_en": "Thin the tomato paste with the hot water and pour it over. Bake at 200°C for 30 minutes.",
+          "timerSec": 1800
+        }
+      ],
+      "tips_tr": ["Harcı buzdolabında 30 dakika dinlendirirseniz köfteler dağılmaz."],
+      "tips_en": ["Chilling the meat mixture for 30 minutes helps the meatballs hold together."],
+      "serving_tr": "Pirinç pilavı ve cacık ile.",
+      "serving_en": "With rice pilaf and cacık.",
+      "pairsWith": ["pirinc-pilavi", "cacik"],
+      "weight": "heavy",
+      "tags": ["klasik", "fırın", "aile"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    },
+    {
+      "id": "tavuk-sote",
+      "slug": "tavuk-sote",
+      "name_tr": "Tavuk Sote",
+      "name_en": "Chicken Sauté",
+      "description_tr": "Biberli, domatesli, hızlıca pişen tavuk sote.",
+      "description_en": "A quick chicken sauté with peppers, onion and tomato.",
+      "mealType": ["ana-yemek"],
+      "region": "Genel",
+      "season": ["ilkbahar", "yaz", "sonbahar", "kis"],
+      "difficulty": 1,
+      "prepMin": 10,
+      "cookMin": 20,
+      "servings": 4,
+      "diet": { "vegetarian": false, "vegan": false, "glutenFree": true },
+      "meatType": "tavuk",
+      "mainIngredient": "tavuk-gogsu",
+      "ingredients": [
+        { "ingredientId": "tavuk-gogsu", "amount": 600, "unit": "gr", "note": "kuşbaşı doğranmış" },
+        { "ingredientId": "sogan", "amount": 1, "unit": "adet" },
+        { "ingredientId": "sivri-biber", "amount": 3, "unit": "adet" },
+        { "ingredientId": "kapya-biber", "amount": 1, "unit": "adet" },
+        { "ingredientId": "domates", "amount": 2, "unit": "adet" },
+        { "ingredientId": "domates-salcasi", "amount": 1, "unit": "tatlı kaşığı" },
+        { "ingredientId": "sarimsak", "amount": 2, "unit": "diş" },
+        { "ingredientId": "sivi-yag", "amount": 3, "unit": "yemek kaşığı" },
+        { "ingredientId": "kekik", "amount": 1, "unit": "çay kaşığı" },
+        { "ingredientId": "tuz", "amount": 1, "unit": "çay kaşığı" },
+        { "ingredientId": "karabiber", "amount": 0.5, "unit": "çay kaşığı" }
+      ],
+      "steps": [
+        {
+          "order": 1,
+          "text_tr": "Tavukları geniş tavada yüksek ateşte suyunu çekene kadar 6 dakika soteleyin.",
+          "text_en": "Sauté the chicken in a wide pan over high heat for 6 minutes until the juices are gone.",
+          "timerSec": 360
+        },
+        {
+          "order": 2,
+          "text_tr": "Soğan, sarımsak ve biberleri ekleyip 4 dakika soteleyin.",
+          "text_en": "Add the onion, garlic and peppers and sauté for 4 minutes.",
+          "timerSec": 240
+        },
+        {
+          "order": 3,
+          "text_tr": "Salçayı ve doğranmış domatesleri ekleyin, kısık ateşte 10 dakika pişirin.",
+          "text_en": "Add the tomato paste and diced tomatoes and simmer for 10 minutes.",
+          "timerSec": 600
+        },
+        {
+          "order": 4,
+          "text_tr": "Tuz, karabiber ve kekikle tatlandırıp servis edin.",
+          "text_en": "Season with salt, pepper and thyme, and serve."
+        }
+      ],
+      "tips_tr": ["Tavuğu tavaya az az koyun; kalabalık olursa haşlanır, kızarmaz."],
+      "tips_en": ["Don't crowd the pan, or the chicken will steam instead of browning."],
+      "serving_tr": "Bulgur pilavı veya pirinç pilavı ile.",
+      "serving_en": "Serve with bulgur or rice pilaf.",
+      "pairsWith": ["bulgur-pilavi", "cacik"],
+      "weight": "medium",
+      "tags": ["pratik", "hafta içi", "tek tava"],
+      "imageUrl": null,
+      "reviewStatus": "draft"
+    }
+  ]
+}
