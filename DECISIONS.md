@@ -46,7 +46,11 @@ Short entries, newest at the bottom.
     something you already ticked shows up as a new line. "Add to list" on a recipe skips pantry staples, optional
     ingredients and anything selected in "Dolapta ne var?".
 19. **Timers** store an end timestamp instead of counting down, so they stay correct if the app is backgrounded. The phone
-    vibrates when a timer ends while the app is open. Background notifications need `expo-notifications` and are left for later.
+    vibrates when a timer ends while the app is open. Each running timer also schedules a local notification
+    (`expo-notifications`) for its end time, so it alerts with the screen locked or the app in the background. Pause, reset
+    and leaving cook mode cancel it. In the foreground the system banner is suppressed so the alert doesn't appear twice.
+    Permission is asked the first time a timer starts, not at launch. If it's refused, timers still work in the app.
+    Local notifications work in Expo Go; push notifications are not used.
 20. **No web target.** Expo Go on iOS/Android is the MVP target. `expo-sqlite`'s storage needs extra setup on web
     (WASM and special HTTP headers), so `npm run web` is not supported and not tested.
 21. **No Maestro/Detox flows yet.** They need a device or emulator in CI. The critical flows (suggest → recipe → cook,

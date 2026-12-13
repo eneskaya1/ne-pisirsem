@@ -15,3 +15,19 @@ jest.mock('expo-sqlite/kv-store', () => {
 jest.mock('expo-localization', () => ({
   getLocales: () => [{ languageCode: 'tr', languageTag: 'tr-TR' }],
 }));
+
+// Local notifications: record schedules/cancels so tests can assert on them.
+jest.mock('expo-notifications', () => {
+  let next = 0;
+  return {
+    __esModule: true,
+    AndroidImportance: { HIGH: 4, MAX: 5 },
+    SchedulableTriggerInputTypes: { TIME_INTERVAL: 'timeInterval' },
+    setNotificationHandler: jest.fn(),
+    setNotificationChannelAsync: jest.fn(async () => null),
+    getPermissionsAsync: jest.fn(async () => ({ granted: true, canAskAgain: true })),
+    requestPermissionsAsync: jest.fn(async () => ({ granted: true, canAskAgain: true })),
+    scheduleNotificationAsync: jest.fn(async () => `notif-${++next}`),
+    cancelScheduledNotificationAsync: jest.fn(async () => undefined),
+  };
+});

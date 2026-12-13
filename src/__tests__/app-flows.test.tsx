@@ -1,3 +1,5 @@
+import * as Notifications from 'expo-notifications';
+import { router } from 'expo-router';
 import { act, fireEvent, renderRouter, screen } from 'expo-router/testing-library';
 
 import i18n from '@/i18n';
@@ -252,6 +254,58 @@ describe('cooking mode', () => {
     await fireEvent.press(screen.getByTestId('cook-next')); // finish
     await fireEvent.press(screen.getByTestId('star-4'));
     expect(useUserStore.getState().history[0]).toMatchObject({ recipeId: 'tavuk-sote', rating: 4 });
+  });
+});
+
+describe('timer notifications', () => {
+  const schedule = jest.mocked(Notifications.scheduleNotificationAsync);
+  const cancel = jest.mocked(Notifications.cancelScheduledNotificationAsync);
+
+  beforeEach(() => {
+    schedule.mockClear();
+    cancel.mockClear();
+  });
+
+  afterEach(() => {
+    jest.useRealTimers();
+  });
+
+  const tick = (ms: number) =>
+    act(async () => {
+      jest.advanceTimersByTime(ms);
+    });
+
+  it('schedules on start/resume, cancels on pause, reset and exit', async () => {
+    jest.useFakeTimers({ now: new Date('2026-07-01T12:00:00Z') });
+    await renderRouter(APP, { initialUrl: '/cook/tavuk-sote' });
+    await fireEvent.press(screen.getByTestId('timer-start'));
+    expect(schedule).toHaveBeenCalledTimes(1);
+    expect(schedule.mock.calls[0]![0]).toMatchObject({
+      content: { title: '⏰ Süre doldu!', body: 'Tavuk Sote · 1. adım' },
+      trigger: { type: 'timeInterval', seconds: 360 },
+    });
+    const firstId = await schedule.mock.results[0]!.value;
+
+    await tick(60_000);
+    await fireEvent.press(screen.getByTestId('timer-toggle')); // pause
+    await tick(0);
+    expect(cancel).toHaveBeenCalledWith(firstId);
+
+    await tick(30_000);
+    await fireEvent.press(screen.getByTestId('timer-toggle')); // resume with 5 min left
+    expect(schedule).toHaveBeenCalledTimes(2);
+    expect(schedule.mock.calls[1]![0].trigger).toMatchObject({ seconds: 300 });
+
+    await fireEvent.press(screen.getByTestId('timer-reset'));
+    await tick(0);
+    expect(cancel).toHaveBeenLastCalledWith(await schedule.mock.results[1]!.value);
+
+    await fireEvent.press(screen.getByTestId('timer-start'));
+    const lastId = await schedule.mock.results[2]!.value;
+    await act(async () => router.replace('/')); // leaving cook mode unmounts it
+    await tick(0);
+    expect(screen.queryByTestId('cook-screen')).toBeNull();
+    expect(cancel).toHaveBeenLastCalledWith(lastId);
   });
 });
 

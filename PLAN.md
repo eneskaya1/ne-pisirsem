@@ -70,5 +70,5 @@ Each milestone ends with `npm run check` passing and a git commit.
 - **Expo SDK 58 is new.** APIs may differ from older docs. We stick to modules in Expo Go only
   (no custom native code) so the app runs without a dev build.
 - **Timer reliability.** JS timers pause when the app is in the background. The timer stores its end
-  time and recomputes on resume, so it stays correct. No background notifications in the MVP.
+  time and recomputes on resume, so it stays correct. A local notification fires at the end time when the app is in the background.
 - **Scope.** Nice-to-have features start only after the MVP DoD is met.

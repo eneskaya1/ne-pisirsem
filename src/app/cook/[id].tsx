@@ -22,6 +22,7 @@ import {
   type Timer,
 } from '@/engine/timers';
 import { useLang } from '@/hooks/useLang';
+import { cancelTimerAlert, scheduleTimerAlert } from '@/notifications/timerAlerts';
 import { formatClock, formatDuration, formatQuantity, ingredientName } from '@/i18n/format';
 import { useUserStore } from '@/store/user';
 import { TOUCH, colors, font, radius, spacing } from '@/theme';
@@ -39,6 +40,17 @@ export default function CookScreen() {
   const [showIngredients, setShowIngredients] = useState(false);
   const [finishing, setFinishing] = useState(false);
   const notified = useRef(new Set<number>());
+  /** Pending system notifications per step, so timers alert with the screen off. */
+  const alerts = useRef(new Map<number, Promise<string | null>>());
+
+  // Leaving cook mode drops the timers, so drop their notifications too.
+  useEffect(() => {
+    const pending = alerts.current;
+    return () => {
+      for (const p of pending.values()) void p.then(cancelTimerAlert);
+      pending.clear();
+    };
+  }, []);
 
   const anyRunning = Object.values(timers).some(isRunning);
   useEffect(() => {
@@ -81,6 +93,24 @@ export default function CookScreen() {
       const existing = all[order] ?? createTimer(String(order), `${order}`, timerSec ?? 0);
       return { ...all, [order]: fn(existing) };
     });
+  };
+
+  const cancelAlert = (order: number) => {
+    const pending = alerts.current.get(order);
+    alerts.current.delete(order);
+    if (pending) void pending.then(cancelTimerAlert);
+  };
+
+  const scheduleAlert = (order: number, seconds: number) => {
+    cancelAlert(order);
+    alerts.current.set(
+      order,
+      scheduleTimerAlert(seconds, {
+        title: t('cook.notifyTitle'),
+        body: t('cook.notifyBody', { dish: recipe.name_tr, step: order }),
+        channelName: t('cook.notifyChannel'),
+      }),
+    );
   };
 
   const otherTimers = Object.entries(timers).filter(
@@ -157,6 +187,7 @@ export default function CookScreen() {
                   onPress={() => {
                     const at = clockNow();
                     updateTimer(step.order, at, (tm) => startTimer(tm, at));
+                    scheduleAlert(step.order, timerSec);
                   }}
                   style={styles.flex}
                   testID="timer-start"
@@ -168,6 +199,8 @@ export default function CookScreen() {
                     label={isRunning(timer) ? t('cook.pause') : t('cook.resume')}
                     onPress={() => {
                       const at = clockNow();
+                      if (isRunning(timer)) cancelAlert(step.order);
+                      else scheduleAlert(step.order, remainingSec(timer, at));
                       updateTimer(step.order, at, (tm) =>
                         isRunning(tm) ? pauseTimer(tm, at) : startTimer(tm, at),
                       );
@@ -181,6 +214,7 @@ export default function CookScreen() {
                     label={t('cook.reset')}
                     onPress={() => {
                       notified.current.delete(step.order);
+                      cancelAlert(step.order);
                       updateTimer(step.order, clockNow(), resetTimer);
                     }}
                     style={styles.flex}
