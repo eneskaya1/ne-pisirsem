@@ -271,7 +271,7 @@ const styles = StyleSheet.create({
     paddingTop: spacing.md,
   },
   timerChip: {
-    minHeight: 40,
+    minHeight: 44,
     justifyContent: 'center',
     paddingHorizontal: spacing.md,
     borderRadius: radius.pill,

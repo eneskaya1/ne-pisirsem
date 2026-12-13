@@ -47,3 +47,10 @@ Short entries, newest at the bottom.
     ingredients and anything selected in "Dolapta ne var?".
 19. **Timers** store an end timestamp instead of counting down, so they stay correct if the app is backgrounded. The phone
     vibrates when a timer ends while the app is open. Background notifications need `expo-notifications` and are left for later.
+20. **No web target.** Expo Go on iOS/Android is the MVP target. `expo-sqlite`'s storage needs extra setup on web
+    (WASM and special HTTP headers), so `npm run web` is not supported and not tested.
+21. **No Maestro/Detox flows yet.** They need a device or emulator in CI. The critical flows (suggest → recipe → cook,
+    pantry ranking, menu → shopping list, language switch) are covered by router-level integration tests with
+    `expo-router/testing-library`, which render the real screens and navigation.
+22. **Every recipe is `draft`.** Recipes were written from well-known traditional versions, not tested in a kitchen.
+    The app shows a small "Taslak tarif" note on each one until someone reviews it.

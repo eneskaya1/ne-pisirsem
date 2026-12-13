@@ -1,24 +1,42 @@
 # Ne Pişirsem? 🍲
 
 "What should I cook?" is an offline-first mobile app that suggests a Turkish dish in 3 taps or fewer and
-walks you through the recipe. It is built with Expo (SDK 58), TypeScript and Expo Router.
+walks you through the recipe. It is built with Expo (SDK 58), TypeScript (strict), Expo Router, Zustand and i18next.
 
 ## Run it (≈ 5 minutes)
 
-Prerequisites: **Node.js 20+** and the **Expo Go** app on your phone (iOS or Android).
+Prerequisites: **Node.js 20+** and the **Expo Go** app (SDK 58) on an iOS or Android phone.
 
 ```bash
 npm install
-npm start          # scan the QR code with Expo Go (Android) or the Camera app (iOS)
+npm start          # scan the QR code: Camera app on iOS, Expo Go on Android
 ```
 
-Other targets: `npm run android` (emulator), `npm run ios` (macOS + simulator), `npm run web` (browser preview).
+Phone and computer must be on the same network. If they can't see each other, use `npx expo start --tunnel`.
+An Android emulator works too (`npm run android`). The web target is not supported (see DECISIONS.md #20).
+
+## What's inside
+
+| Feature                         | Where                                                     |
+| ------------------------------- | --------------------------------------------------------- |
+| One-tap suggestion with reasons | Home → **Bugün ne pişirsem?**                             |
+| Shuffle / Not this one          | Suggestion screen                                         |
+| Filters (8 kinds) + quick chips | Home, **Tüm filtreler**                                   |
+| Cook from what you have         | Home → **Dolapta ne var?**                                |
+| Balanced 5-course menu          | Home → **Sofra kur**                                      |
+| Recipe detail + serving scaler  | Tap any dish                                              |
+| Cooking mode with timers        | Recipe → **Pişirmeye başla**                              |
+| Favorites, history, ratings     | Home → **Favoriler**; recipe → **Pişirdim**               |
+| Shopping list (merged amounts)  | Recipe / menu → add to list; Home → **Alışveriş listesi** |
+| Turkish / English               | **EN / TR** button in every header                        |
+
+Data: 73 draft recipes across 8 meal types and all 7 regions, plus a 96-entry ingredient dictionary with synonyms.
 
 ## Scripts
 
 | Command                 | What it does                                        |
 | ----------------------- | --------------------------------------------------- |
-| `npm test`              | Jest unit and component tests                       |
+| `npm test`              | Jest unit tests + router-level flow tests           |
 | `npm run test:coverage` | Tests with coverage (engine must stay ≥ 90 %)       |
 | `npm run validate:data` | Validates recipes and the ingredient dictionary     |
 | `npm run typecheck`     | `tsc --noEmit` (strict)                             |
@@ -28,18 +46,19 @@ Other targets: `npm run android` (emulator), `npm run ios` (macOS + simulator), 
 ## Project layout
 
 ```
-data/                 bundled recipe data (JSON) + typed loader
+data/                 bundled recipe data (versioned JSON) + typed loader (data/index.ts)
 scripts/              validate-data.ts
 src/app/              Expo Router screens (routes only)
 src/components/       shared UI
-src/config/           suggestion weights
-src/engine/           pure, unit-tested logic (suggestions, matching, menu, shopping list, units)
-src/i18n/             Turkish and English strings
+src/config/           suggestion weights (tune the algorithm here)
+src/engine/           pure, unit-tested logic: suggestions, filters, pantry matching,
+                      menu builder, shopping list, units, timers, data validation
+src/i18n/             Turkish and English strings + formatting helpers
 src/store/            Zustand stores persisted to expo-sqlite kv-store
 src/theme/            colours, spacing, type
 ```
 
-See [PLAN.md](PLAN.md) for the architecture and [DECISIONS.md](DECISIONS.md) for the reasons behind technical choices.
+See [PLAN.md](PLAN.md) for the architecture and [DECISIONS.md](DECISIONS.md) for why things are the way they are.
 
 ## Adding a recipe
 
@@ -50,7 +69,9 @@ See [PLAN.md](PLAN.md) for the architecture and [DECISIONS.md](DECISIONS.md) for
      `aliases` for common synonyms and `isPantryStaple: true` only for basics (salt, oil, water, black pepper, spices).
    - Units: `gr, kg, ml, lt, su bardağı, çay bardağı, yemek kaşığı, tatlı kaşığı, çay kaşığı, adet, diş, demet, tutam, dilim, paket`.
    - `mainIngredient` is the ingredient that defines the dish (used so a menu doesn't repeat it).
+   - `weight` (`light` / `medium` / `heavy`) drives menu balance.
    - Steps that mention a duration should set `timerSec`, so cooking mode can offer a timer.
+   - Mark extras with `"optional": true`; they never count as missing.
    - New recipes start as `"reviewStatus": "draft"`. Change it to `"reviewed"` only after a cook has checked it.
-3. A new file must also be imported in `data/index.ts`.
-4. Run `npm run validate:data`.
+3. A new file must also be imported in `data/index.ts` (the validator reports it if you forget).
+4. Run `npm run validate:data`, then `npm test`.

@@ -254,3 +254,60 @@ describe('cooking mode', () => {
     expect(useUserStore.getState().history[0]).toMatchObject({ recipeId: 'tavuk-sote', rating: 4 });
   });
 });
+
+describe('i18n on every screen', () => {
+  const routes = [
+    '/',
+    '/suggest',
+    '/filters',
+    '/recipe/hunkar-begendi',
+    '/pantry',
+    '/favorites',
+    '/menu',
+    '/shopping',
+    '/cook/manti',
+  ];
+
+  /** All rendered strings in the current tree. */
+  function allText(): string[] {
+    const out: string[] = [];
+    const walk = (node: unknown): void => {
+      if (typeof node === 'string') out.push(node);
+      else if (Array.isArray(node)) node.forEach(walk);
+      else if (node && typeof node === 'object' && 'children' in node)
+        walk((node as { children: unknown }).children);
+    };
+    walk(screen.toJSON());
+    return out;
+  }
+
+  const cases = (['tr', 'en'] as const).flatMap((lang) =>
+    routes.map((url) => [lang, url] as const),
+  );
+
+  it.each(cases)('[%s] %s renders translated text only', async (lang, url) => {
+    useUserStore.setState({
+      language: lang,
+      pantry: ['yumurta', 'domates'],
+      favorites: ['menemen'],
+      history: [{ recipeId: 'menemen', at: Date.now() - 1000, rating: 5 }],
+    });
+    useUserStore
+      .getState()
+      .addToShopping([{ ingredientId: 'sogan', amount: 2, unit: 'adet', recipeId: 'menemen' }]);
+    await act(() => i18n.changeLanguage(lang));
+    await renderRouter(APP, { initialUrl: url });
+    const texts = allText();
+    expect(texts.length).toBeGreaterThan(3);
+    expect(texts.filter((s) => /^[a-zA-Z]+\.[a-zA-Z.]+$/.test(s.trim()))).toEqual([]);
+  });
+
+  it('keeps Turkish characters in dish names in English mode', async () => {
+    useUserStore.setState({ language: 'en' });
+    await act(() => i18n.changeLanguage('en'));
+    await renderRouter(APP, { initialUrl: '/recipe/hunkar-begendi' });
+    expect(screen.getAllByText('Hünkar Beğendi').length).toBeGreaterThan(0);
+    expect(screen.getByText('Ingredients')).toBeTruthy();
+    expect(screen.getByText(/Tips \(püf noktası\)/)).toBeTruthy();
+  });
+});

@@ -11,20 +11,6 @@ import { formatQuantity, ingredientName } from '@/i18n/format';
 import { useUserStore } from '@/store/user';
 import { colors, font, radius, spacing } from '@/theme';
 
-const CATEGORY_LABEL: Record<string, [string, string]> = {
-  sebze: ['🥬 Sebze', '🥬 Vegetables'],
-  meyve: ['🍋 Meyve', '🍋 Fruit'],
-  et: ['🥩 Et & tavuk', '🥩 Meat & poultry'],
-  balik: ['🐟 Balık', '🐟 Fish'],
-  'sut-urunleri': ['🧀 Süt ürünleri', '🧀 Dairy'],
-  bakliyat: ['🫘 Bakliyat', '🫘 Pulses'],
-  tahil: ['🌾 Tahıl & un', '🌾 Grains & flour'],
-  baharat: ['🌶️ Baharat', '🌶️ Spices'],
-  yag: ['🫒 Yağ', '🫒 Oils'],
-  kuruyemis: ['🥜 Kuruyemiş', '🥜 Nuts & dried fruit'],
-  diger: ['🛒 Diğer', '🛒 Other'],
-};
-
 export default function ShoppingScreen() {
   const { t } = useTranslation();
   const lang = useLang();
@@ -72,9 +58,7 @@ export default function ShoppingScreen() {
       </Text>
       {groupShoppingList(list, INGREDIENTS_BY_ID).map((g) => (
         <View key={g.category} style={styles.group}>
-          <SectionTitle>
-            {(CATEGORY_LABEL[g.category] ?? CATEGORY_LABEL.diger!)[lang === 'tr' ? 0 : 1]}
-          </SectionTitle>
+          <SectionTitle>{t(`categories.${g.category}`)}</SectionTitle>
           {g.items.map((item) => {
             const name = ingredientName(
               INGREDIENTS_BY_ID.get(item.ingredientId),
