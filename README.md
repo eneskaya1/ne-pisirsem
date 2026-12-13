@@ -16,14 +16,14 @@ Other targets: `npm run android` (emulator), `npm run ios` (macOS + simulator), 
 
 ## Scripts
 
-| Command                 | What it does                                             |
-| ----------------------- | -------------------------------------------------------- |
-| `npm test`              | Jest unit and component tests                            |
-| `npm run test:coverage` | Tests with coverage (engine must stay ≥ 90 %)            |
-| `npm run validate:data` | Validates recipes and the ingredient dictionary          |
-| `npm run typecheck`     | `tsc --noEmit` (strict)                                  |
-| `npm run lint`          | ESLint + Prettier check                                  |
-| `npm run check`         | All of the above, in order. Run before every commit      |
+| Command                 | What it does                                        |
+| ----------------------- | --------------------------------------------------- |
+| `npm test`              | Jest unit and component tests                       |
+| `npm run test:coverage` | Tests with coverage (engine must stay ≥ 90 %)       |
+| `npm run validate:data` | Validates recipes and the ingredient dictionary     |
+| `npm run typecheck`     | `tsc --noEmit` (strict)                             |
+| `npm run lint`          | ESLint + Prettier check                             |
+| `npm run check`         | All of the above, in order. Run before every commit |
 
 ## Project layout
 

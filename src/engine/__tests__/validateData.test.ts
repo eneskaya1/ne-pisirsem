@@ -60,6 +60,83 @@ describe('validateRecipe', () => {
     expect(msgs.some((m) => m.includes('not valid for "sogan"'))).toBe(true);
     expect(msgs.some((m) => m.includes('order should be 1'))).toBe(true);
   });
+
+  it('reports every field-level problem of a broken recipe', () => {
+    const broken = {
+      id: 'Bad Id',
+      slug: 'Bad Slug',
+      mealType: ['brunch'],
+      region: 'Narnia',
+      season: [],
+      difficulty: 4,
+      prepMin: -1,
+      cookMin: 'x',
+      servings: 2.5,
+      weight: 'huge',
+      meatType: 'dragon',
+      reviewStatus: 'final',
+      imageUrl: 5,
+      tips_tr: ['a'],
+      tips_en: ['a', 'b'],
+      tags: [1],
+      pairsWith: [2],
+      diet: { vegetarian: true, vegan: true, glutenFree: false },
+      mainIngredient: 'domates',
+      ingredients: [
+        'nope',
+        { ingredientId: 'su', amount: 60, unit: 'su bardağı', note: 3, optional: 'yes' },
+      ],
+      steps: ['nope', { order: 2, text_tr: '', timerSec: 1.5 }],
+    };
+    const msgs = validateRecipe(broken, 'r', ids).map((i) => `${i.level}: ${i.message}`);
+    for (const expected of [
+      'id "Bad Id" must be kebab-case',
+      'slug "Bad Slug" must be kebab-case',
+      'mealType must be',
+      'unknown region',
+      'season must be',
+      'difficulty must be',
+      'prepMin must be',
+      'cookMin must be',
+      'servings must be',
+      'weight must be',
+      'unknown meatType',
+      'reviewStatus must be',
+      'imageUrl must be',
+      'warning: tips_tr and tips_en have different lengths',
+      'tags must be',
+      'pairsWith must be',
+      'vegetarian dish cannot have a meatType',
+      'ingredients[0] not an object',
+      'looks too large',
+      'note must be a string',
+      'optional must be boolean',
+      'mainIngredient "domates" is not in the ingredient list',
+      'steps[0] not an object',
+      'needs text_tr and text_en',
+      'timerSec must be a positive integer',
+      'missing or empty "name_tr"',
+    ])
+      expect(msgs.some((m) => m.includes(expected))).toBe(true);
+  });
+
+  it('handles missing collections', () => {
+    const msgs = validateRecipe(
+      { tips_tr: 'x', diet: null, ingredients: [], steps: [] },
+      'r',
+      ids,
+    ).map((i) => i.message);
+    expect(msgs).toEqual(
+      expect.arrayContaining([
+        'tips_tr and tips_en must be string arrays',
+        'diet must have boolean vegetarian, vegan, glutenFree',
+        'ingredients must be a non-empty array',
+        'steps must be a non-empty array',
+        'missing mainIngredient',
+      ]),
+    );
+    expect(validateRecipe(null, 'r', ids)[0]!.message).toBe('not an object');
+  });
 });
 
 describe('validateData', () => {
@@ -67,7 +144,7 @@ describe('validateData', () => {
     const r = baseRecipe();
     r.pairsWith = ['does-not-exist'];
     const result = validateData(ingredients, {
-      a: { schemaVersion: 1, recipes: [r, r] },
+      a: { schemaVersion: 1, recipes: [r, r, 'oops'] },
       b: { nope: true },
     });
     const msgs = result.issues.map((i) => i.message);
@@ -80,7 +157,12 @@ describe('validateData', () => {
     const result = validateData(
       {
         schemaVersion: 1,
-        ingredients: [{ id: 'X Y', category: 'nope' }, { id: 'a' }, { id: 'a' }],
+        ingredients: [
+          { id: 'X Y', category: 'nope' },
+          { id: 'a', aliases: 'x' },
+          { id: 'a' },
+          'oops',
+        ],
       },
       {},
     );

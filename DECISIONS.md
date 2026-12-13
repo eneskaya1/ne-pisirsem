@@ -24,3 +24,11 @@ Short entries, newest at the bottom.
 10. **Recency.** A dish cooked within the last 7 days is removed outright if any other dish passes the filters;
     if nothing else remains, it is allowed back with a heavy score penalty. This meets "never twice within 7 days when
     alternatives exist" without showing an empty screen.
+11. **Explanations are reason codes, not strings.** The engine returns `Reason` objects (`{ code: 'pantry', have: 4, total: 5 }`);
+    the UI turns them into a localized string with i18next ("Elindeki 5 malzemeden 4'ü var · Mevsiminde"). This keeps the engine
+    language-free and testable.
+12. **Pantry staples** are salt, water, both oils, black pepper, chili flakes, paprika, cumin, dried mint, thyme and sugar.
+    The brief named salt, oil, water and black pepper; the extra spices and sugar are in nearly every Turkish kitchen, and
+    flagging them as "missing" would be noise. Optional ingredients never count as missing either.
+13. **Ingredient synonyms** are resolved when the user picks an ingredient (search covers `name_tr`, `name_en` and `aliases`,
+    accent-insensitive), so matching itself compares ids only.

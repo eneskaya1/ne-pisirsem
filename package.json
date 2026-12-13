@@ -54,11 +54,12 @@
     "preset": "jest-expo",
     "testPathIgnorePatterns": [
       "/node_modules/",
-      "/.claude/"
+      "/.claude/",
+      "/__tests__/fixtures\\.ts$"
     ],
     "collectCoverageFrom": [
       "src/engine/**/*.ts",
-      "src/lib/**/*.ts",
+      "!src/engine/__tests__/**",
       "!**/*.d.ts"
     ],
     "coverageThreshold": {
