@@ -1,6 +1,6 @@
 # Critical path: one tap to a suggestion, open the recipe, scale it, cook it.
 appId: host.exp.exponent
-name: Suggest → recipe → cooking mode
+name: Suggest, recipe, cooking mode
 tags: [smoke]
 ---
 - runFlow: _open-app.yaml

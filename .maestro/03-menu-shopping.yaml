@@ -1,6 +1,6 @@
 # "Sofra kur": build a menu, send it to the shopping list, tick an item.
 appId: host.exp.exponent
-name: Menu → shopping list
+name: Menu to shopping list
 tags: [smoke]
 ---
 - runFlow: _open-app.yaml
