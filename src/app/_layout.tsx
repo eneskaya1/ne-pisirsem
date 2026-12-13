@@ -38,6 +38,8 @@ export default function RootLayout() {
           options={{ title: t('filters.title'), presentation: 'modal' }}
         />
         <Stack.Screen name="recipe/[id]" options={{ title: '' }} />
+        <Stack.Screen name="pantry" options={{ title: t('pantry.title') }} />
+        <Stack.Screen name="favorites" options={{ title: t('favorites.title') }} />
       </Stack>
     </>
   );

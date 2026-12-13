@@ -103,3 +103,66 @@ describe('language', () => {
     expect(screen.getByText('Eggplant')).toBeTruthy();
   });
 });
+
+describe('Dolapta ne var?', () => {
+  it('ranks dishes by what you have and lists what is missing', async () => {
+    await renderRouter(APP, { initialUrl: '/pantry' });
+    expect(screen.getByText(/Elindeki malzemeleri seç/)).toBeTruthy();
+    await fireEvent.changeText(screen.getByTestId('pantry-search'), 'patl');
+    await fireEvent.press(screen.getByTestId('ing-patlican'));
+    await fireEvent.changeText(screen.getByTestId('pantry-search'), 'kıyma');
+    await fireEvent.press(screen.getByTestId('ing-kiyma'));
+    expect(useUserStore.getState().pantry).toEqual(['patlican', 'kiyma']);
+    // Karnıyarık needs 8 non-staple ingredients, so 2 are not enough: helpful empty state.
+    expect(screen.getByTestId('pantry-no-match')).toBeTruthy();
+
+    for (const [q, id] of [
+      ['kuru fas', 'kuru-fasulye'],
+      ['kuşbaşı', 'dana-kusbasi'],
+      ['soğan', 'sogan'],
+      ['salça', 'domates-salcasi'],
+    ] as const) {
+      await fireEvent.changeText(screen.getByTestId('pantry-search'), q);
+      await fireEvent.press(screen.getByTestId(`ing-${id}`));
+    }
+    expect(screen.getByTestId('pantry-result-kuru-fasulye')).toBeTruthy();
+    expect(screen.getByText(/4\/5 malzeme · Eksik: Biber salçası/)).toBeTruthy();
+  });
+
+  it('finds ingredients by synonym ("salça")', async () => {
+    await renderRouter(APP, { initialUrl: '/pantry' });
+    await fireEvent.changeText(screen.getByTestId('pantry-search'), 'salça');
+    expect(screen.getByTestId('ing-domates-salcasi')).toBeTruthy();
+  });
+
+  it('shows "all there" when nothing but staples is missing', async () => {
+    useUserStore.setState({ pantry: ['yumurta', 'domates', 'sivri-biber', 'tereyagi'] });
+    await renderRouter(APP, { initialUrl: '/pantry' });
+    expect(screen.getByTestId('pantry-result-menemen')).toBeTruthy();
+    expect(screen.getAllByText(/Hepsi var/).length).toBeGreaterThan(0);
+  });
+});
+
+describe('favorites and history', () => {
+  it('lists favorites and history, and history feeds suggestions', async () => {
+    useUserStore.setState({
+      favorites: ['sutlac'],
+      history: [{ recipeId: 'mercimek-corbasi', at: Date.now() - 60_000, rating: 4 }],
+    });
+    await renderRouter(APP, { initialUrl: '/favorites' });
+    expect(screen.getByText('Sütlaç')).toBeTruthy();
+    await fireEvent.press(screen.getByTestId('tab-history'));
+    expect(screen.getByTestId('history-mercimek-corbasi')).toBeTruthy();
+    expect(screen.getByText(/★★★★☆/)).toBeTruthy();
+  });
+
+  it('never suggests a soup cooked today while other soups exist', async () => {
+    useUserStore.setState({
+      filters: { ...EMPTY_FILTERS, mealTypes: ['corba'] },
+      history: [{ recipeId: 'mercimek-corbasi', at: Date.now() - 60_000 }],
+    });
+    // The engine tests cover many random seeds; here we check the wiring end to end.
+    await renderRouter(APP, { initialUrl: '/suggest' });
+    expect(screen.getByTestId('suggestion-name').props.children).not.toBe('Mercimek Çorbası');
+  });
+});
