@@ -32,3 +32,9 @@ Short entries, newest at the bottom.
     flagging them as "missing" would be noise. Optional ingredients never count as missing either.
 13. **Ingredient synonyms** are resolved when the user picks an ingredient (search covers `name_tr`, `name_en` and `aliases`,
     accent-insensitive), so matching itself compares ids only.
+14. **Default language.** Turkish, unless the device language is English; the header toggle overrides it and the
+    choice is persisted. Ingredient notes (e.g. "doğranmış") exist only in Turkish in the data, so they are hidden in English.
+15. **Shuffle vs. Not this one.** Shuffle re-rolls the random term (new seed); Not this one adds a session penalty.
+    Both skip the dish currently on screen, so the user always sees a change.
+16. **Touch targets are 48 pt** (meets both Apple's 44 pt and Android's 48 dp). Text uses system font scaling;
+    containers use `minHeight`, never fixed heights.

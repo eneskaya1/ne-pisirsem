@@ -73,6 +73,9 @@
     "moduleNameMapper": {
       "^@/(.*)$": "<rootDir>/src/$1",
       "^@data/(.*)$": "<rootDir>/data/$1"
-    }
+    },
+    "setupFiles": [
+      "<rootDir>/jest.setup.ts"
+    ]
   }
 }
