@@ -168,3 +168,14 @@ export interface ShoppingItem {
   /** recipe ids that contributed to this line */
   sources: string[];
 }
+
+/** Months (1 = January … 12 = December) when a fresh ingredient is in season in Türkiye. */
+export interface ProduceEntry {
+  ingredientId: string;
+  months: number[];
+}
+
+export interface ProduceFile {
+  schemaVersion: 1;
+  produce: ProduceEntry[];
+}

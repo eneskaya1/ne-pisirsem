@@ -5,8 +5,14 @@
 export const SUGGESTION_WEIGHTS = {
   /** Multiplied by the share of required ingredients the user has (0..1). Only used when a pantry is given. */
   ingredientMatch: 4,
-  /** Bonus when today's season is one of the recipe's seasons. */
+  /**
+   * Bonus for a dish in season. With the produce calendar it is scaled by the share of the dish's
+   * fresh ingredients that are in season this month; dishes without fresh produce fall back to
+   * their `season` tag.
+   */
   inSeason: 1,
+  /** Scaled by the share of the dish's fresh ingredients that are out of season this month. */
+  outOfSeason: 0.5,
   /** Bonus for a favorited recipe. */
   favorite: 1.5,
   /** Per star above 3 of the user's average rating (a 1-star average gives -0.8 with 0.4). */

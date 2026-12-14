@@ -66,7 +66,7 @@ describe('formatReasons', () => {
       formatReasons(
         [
           { code: 'pantry', have: 4, total: 5 },
-          { code: 'inSeason', season: 'yaz' },
+          { code: 'inSeason', produce: [] },
         ],
         t,
         'tr',

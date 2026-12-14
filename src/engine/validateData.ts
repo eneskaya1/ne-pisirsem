@@ -246,3 +246,39 @@ export function validateData(
   const unusedIngredients = [...ids].filter((id) => !used.has(id));
   return { issues, recipeCount: recipeIds.size, ingredientCount: ids.size, unusedIngredients };
 }
+
+/** Checks the produce calendar: known fresh ingredients, months 1–12, no duplicates. */
+export function validateProduce(raw: unknown, ingredients: unknown): ValidationIssue[] {
+  const issues: ValidationIssue[] = [];
+  const err = (where: string, message: string) => issues.push({ level: 'error', where, message });
+  if (!isObj(raw) || raw.schemaVersion !== 1 || !Array.isArray(raw.produce)) {
+    err('produce', 'expected { schemaVersion: 1, produce: [...] }');
+    return issues;
+  }
+  const dict = new Map<string, Obj>();
+  if (isObj(ingredients) && Array.isArray(ingredients.ingredients))
+    for (const ing of ingredients.ingredients)
+      if (isObj(ing) && isStr(ing.id)) dict.set(ing.id, ing);
+  const seen = new Set<string>();
+  raw.produce.forEach((p: unknown, i) => {
+    const where = `produce[${i}]`;
+    if (!isObj(p)) return err(where, 'not an object');
+    const id = p.ingredientId;
+    if (!isStr(id) || !dict.has(id)) err(where, `unknown ingredient "${String(id)}"`);
+    else {
+      if (seen.has(id)) err(where, `duplicate ingredient "${id}"`);
+      seen.add(id);
+      if (dict.get(id)!.isPantryStaple === true) err(where, `"${id}" is a pantry staple`);
+    }
+    const months = p.months;
+    if (
+      !Array.isArray(months) ||
+      months.length === 0 ||
+      months.length >= 12 ||
+      !months.every((m) => Number.isInteger(m) && m >= 1 && m <= 12) ||
+      new Set(months).size !== months.length
+    )
+      err(where, 'months must be 1–11 distinct whole numbers from 1 to 12');
+  });
+  return issues;
+}

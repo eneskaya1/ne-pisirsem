@@ -246,6 +246,25 @@ describe('add to plan from a recipe', () => {
   });
 });
 
+describe('Mevsim takvimi', () => {
+  it('shows what is fresh in a month and the dishes that use it', async () => {
+    await renderRouter(APP, { initialUrl: '/' });
+    await fireEvent.press(screen.getByTestId('tile-season'));
+    expect(await screen.findByTestId('season-screen')).toBeTruthy();
+
+    await fireEvent.press(screen.getByTestId('month-7'));
+    expect(screen.getByText('Temmuz’da taze olanlar')).toBeTruthy();
+    expect(screen.getByTestId('produce-patlican')).toBeTruthy();
+    expect(screen.queryByTestId('produce-pirasa')).toBeNull();
+    expect(screen.getByTestId('season-dish-karniyarik')).toBeTruthy();
+
+    await fireEvent.press(screen.getByTestId('month-12'));
+    expect(screen.getByTestId('produce-pirasa')).toBeTruthy();
+    expect(screen.queryByTestId('season-dish-karniyarik')).toBeNull();
+    expect(screen.getAllByText('Mevsiminde: ıspanak').length).toBeGreaterThan(0);
+  });
+});
+
 describe('shopping list', () => {
   it('adds only missing ingredients from a recipe and lets you check items off', async () => {
     useUserStore.setState({ pantry: ['kirmizi-mercimek'] });
@@ -376,6 +395,7 @@ describe('i18n on every screen', () => {
     '/favorites',
     '/menu',
     '/planner',
+    '/season',
     '/shopping',
     '/cook/manti',
   ];

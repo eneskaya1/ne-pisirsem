@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "produce": [
+    { "ingredientId": "domates", "months": [6, 7, 8, 9, 10] },
+    { "ingredientId": "sivri-biber", "months": [6, 7, 8, 9, 10] },
+    { "ingredientId": "kapya-biber", "months": [7, 8, 9, 10] },
+    { "ingredientId": "dolmalik-biber", "months": [6, 7, 8, 9, 10] },
+    { "ingredientId": "patlican", "months": [6, 7, 8, 9, 10] },
+    { "ingredientId": "kabak", "months": [5, 6, 7, 8, 9] },
+    { "ingredientId": "salatalik", "months": [5, 6, 7, 8, 9] },
+    { "ingredientId": "taze-fasulye", "months": [6, 7, 8, 9] },
+    { "ingredientId": "asma-yapragi", "months": [5, 6, 7] },
+    { "ingredientId": "bezelye", "months": [4, 5, 6] },
+    { "ingredientId": "enginar", "months": [3, 4, 5, 6] },
+    { "ingredientId": "yesil-sogan", "months": [2, 3, 4, 5] },
+    { "ingredientId": "marul", "months": [11, 12, 1, 2, 3, 4, 5] },
+    { "ingredientId": "ispanak", "months": [10, 11, 12, 1, 2, 3, 4] },
+    { "ingredientId": "pirasa", "months": [11, 12, 1, 2, 3] },
+    { "ingredientId": "kereviz", "months": [11, 12, 1, 2, 3] },
+    { "ingredientId": "kara-lahana", "months": [11, 12, 1, 2, 3] },
+    { "ingredientId": "havuc", "months": [11, 12, 1, 2, 3, 4] },
+    { "ingredientId": "bal-kabagi", "months": [10, 11, 12, 1] },
+    { "ingredientId": "nar", "months": [9, 10, 11, 12] },
+    { "ingredientId": "limon", "months": [11, 12, 1, 2, 3, 4] },
+    { "ingredientId": "hamsi", "months": [11, 12, 1, 2] }
+  ]
+}

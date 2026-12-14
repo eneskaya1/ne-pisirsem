@@ -1,9 +1,9 @@
 import { SUGGESTION_WEIGHTS, type SuggestionWeights } from '@/config/suggestion';
-import type { CookedEntry, Filters, Ingredient, MealType, Recipe, Season } from '@/types';
+import type { CookedEntry, Filters, Ingredient, MealType, Recipe } from '@/types';
 
 import { applyFilters, totalMinutes } from './filters';
 import { matchPantry, type PantryMatch } from './pantry';
-import { seasonOf } from './season';
+import { monthOf, seasonOf, seasonalMatch, type ProduceCalendar } from './season';
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 
@@ -18,6 +18,8 @@ export interface SuggestContext {
   /** Ingredient ids the user has. Omit to ignore ingredient matching. */
   pantry?: string[];
   ingredients: ReadonlyMap<string, Ingredient>;
+  /** Monthly produce calendar. Omit to judge season by each recipe's `season` tag only. */
+  produce?: ProduceCalendar;
   /** Returns a number in [0, 1). Inject a seeded one for tests. */
   random?: () => number;
   weights?: SuggestionWeights;
@@ -26,7 +28,8 @@ export interface SuggestContext {
 /** Why a dish was suggested. The UI turns these into a localized explanation string. */
 export type Reason =
   | { code: 'pantry'; have: number; total: number }
-  | { code: 'inSeason'; season: Season }
+  /** `produce`: the dish's fresh ingredients in season now (empty when judged by its season tag). */
+  | { code: 'inSeason'; produce: string[] }
   | { code: 'favorite' }
   | { code: 'rated'; rating: number }
   | { code: 'quick'; minutes: number }
@@ -91,11 +94,16 @@ export function scoreRecipe(recipe: Recipe, ctx: SuggestContext): Suggestion {
       reasons.push({ code: 'pantry', have: pantryMatch.have.length, total });
   }
 
-  const season = seasonOf(new Date(ctx.now));
-  if (recipe.season.includes(season)) {
+  const match = ctx.produce ? seasonalMatch(recipe, monthOf(ctx.now), ctx.produce) : null;
+  const tracked = match ? match.inSeason.length + match.outOfSeason.length : 0;
+  if (match && tracked > 0) {
+    score += (w.inSeason * match.inSeason.length) / tracked;
+    score -= (w.outOfSeason * match.outOfSeason.length) / tracked;
+    if (match.inSeason.length) reasons.push({ code: 'inSeason', produce: match.inSeason });
+  } else if (recipe.season.includes(seasonOf(new Date(ctx.now)))) {
     score += w.inSeason;
     // Only worth saying when the dish is not an all-year one.
-    if (recipe.season.length < 4) reasons.push({ code: 'inSeason', season });
+    if (recipe.season.length < 4) reasons.push({ code: 'inSeason', produce: [] });
   }
 
   if (ctx.favorites.includes(recipe.id)) {

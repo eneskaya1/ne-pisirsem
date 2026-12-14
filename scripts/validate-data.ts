@@ -6,7 +6,7 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { join, relative } from 'node:path';
 
-import { validateData } from '../src/engine/validateData';
+import { validateData, validateProduce } from '../src/engine/validateData';
 
 const root = join(__dirname, '..');
 const dataDir = join(root, 'data');
@@ -33,7 +33,11 @@ const loaderSource = readFileSync(join(dataDir, 'index.ts'), 'utf8');
 const notLoaded = Object.keys(recipeFiles).filter((f) => !loaderSource.includes(`./recipes/${f}`));
 
 const result = validateData(readJson(join(dataDir, 'ingredients.v1.json')), recipeFiles);
-const errors = result.issues.filter((i) => i.level === 'error');
+const produceIssues = validateProduce(
+  readJson(join(dataDir, 'produce.v1.json')),
+  readJson(join(dataDir, 'ingredients.v1.json')),
+);
+const errors = [...result.issues, ...produceIssues].filter((i) => i.level === 'error');
 const warnings = result.issues.filter((i) => i.level === 'warning');
 
 for (const f of notLoaded)

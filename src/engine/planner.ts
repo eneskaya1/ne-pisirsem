@@ -1,6 +1,7 @@
 import { PLANNER_WEIGHTS } from '@/config/suggestion';
 import { EMPTY_FILTERS, type CookedEntry, type DietFilter, type Recipe } from '@/types';
 
+import type { ProduceCalendar } from './season';
 import { scoreRecipe } from './suggest';
 
 /** Days shown in the planner: today and the next six. */
@@ -63,6 +64,8 @@ export interface FillOptions {
   diet?: DietFilter | null;
   history?: CookedEntry[];
   favorites?: string[];
+  /** Monthly produce calendar, so each evening favours what is in season that month. */
+  produce?: ProduceCalendar;
   /** Day keys to fill. Defaults to every empty day in the window. Filled days are never changed. */
   days?: string[];
   /** Recipe ids not to use, per day key (e.g. the dish being swapped out). */
@@ -121,6 +124,7 @@ export function fillPlan(recipes: Recipe[], plan: Plan, opts: FillOptions = {}):
         favorites: opts.favorites ?? [],
         rejected: {},
         ingredients: new Map(),
+        produce: opts.produce,
         random,
       });
       const total = score - varietyPenalty(r, i, week);

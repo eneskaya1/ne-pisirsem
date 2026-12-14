@@ -29,6 +29,7 @@ An Android emulator works too (`npm run android`). On Windows, double-click **`s
 | Cook from what you have                            | Home → **Dolapta ne var?**                                 |
 | Balanced 5-course menu                             | Home → **Sofra kur**                                       |
 | Weekly dinner plan (auto-fill, swap, pick a day)   | Home → **Haftalık plan**; recipe → **Haftalık plana ekle** |
+| Seasonal produce calendar                          | Home → **Mevsim takvimi**                                  |
 | Recipe detail + serving scaler                     | Tap any dish                                               |
 | Cooking mode with timers (alerts even when locked) | Recipe → **Pişirmeye başla**                               |
 | Favorites, history, ratings                        | Home → **Favoriler**; recipe → **Pişirdim**                |

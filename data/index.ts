@@ -1,6 +1,8 @@
-import type { Ingredient, IngredientFile, Recipe, RecipeFile } from '../src/types';
+import type { ProduceCalendar } from '../src/engine/season';
+import type { Ingredient, IngredientFile, ProduceFile, Recipe, RecipeFile } from '../src/types';
 
 import ingredientsFile from './ingredients.v1.json';
+import produceFile from './produce.v1.json';
 import anaYemek from './recipes/v1/ana-yemek.json';
 import corba from './recipes/v1/corba.json';
 import hamurIsi from './recipes/v1/hamur-isi.json';
@@ -28,4 +30,9 @@ export const INGREDIENTS: Ingredient[] = (ingredientsFile as unknown as Ingredie
 export const RECIPES_BY_ID: ReadonlyMap<string, Recipe> = new Map(RECIPES.map((r) => [r.id, r]));
 export const INGREDIENTS_BY_ID: ReadonlyMap<string, Ingredient> = new Map(
   INGREDIENTS.map((i) => [i.id, i]),
+);
+
+/** Fresh ingredient id → months it is in season (data/produce.v1.json). */
+export const PRODUCE: ProduceCalendar = new Map(
+  (produceFile as ProduceFile).produce.map((p) => [p.ingredientId, p.months]),
 );

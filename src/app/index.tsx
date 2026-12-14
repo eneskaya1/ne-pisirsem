@@ -106,6 +106,13 @@ export default function Home() {
           testID="tile-planner"
         />
         <NavRow
+          icon="🌿"
+          title={t('home.seasonTitle')}
+          sub={t('home.seasonSub')}
+          onPress={() => router.push('/season')}
+          testID="tile-season"
+        />
+        <NavRow
           icon="❤️"
           title={favCount ? `${t('home.favorites')} (${favCount})` : t('home.favorites')}
           onPress={() => router.push('/favorites')}

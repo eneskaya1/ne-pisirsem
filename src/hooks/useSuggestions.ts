@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 
-import { INGREDIENTS_BY_ID, RECIPES } from '@data/index';
+import { INGREDIENTS_BY_ID, PRODUCE, RECIPES } from '@data/index';
 
 import { seededRandom, suggest, type Suggestion } from '@/engine/suggest';
 import { useSessionStore } from '@/store/session';
@@ -29,6 +29,7 @@ export function useSuggestions(opts: { filters?: Filters; pantry?: string[] } = 
         rejected,
         pantry,
         ingredients: INGREDIENTS_BY_ID,
+        produce: PRODUCE,
         random: seededRandom(seed),
       }),
     [filters, now, history, favorites, rejected, seed, pantry],

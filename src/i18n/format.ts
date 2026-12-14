@@ -1,5 +1,7 @@
 import type { TFunction } from 'i18next';
 
+import { INGREDIENTS_BY_ID } from '@data/index';
+
 import type { Reason } from '@/engine/suggest';
 import { formatAmount, metricHint } from '@/engine/units';
 import type { Ingredient, Recipe, Unit } from '@/types';
@@ -34,7 +36,9 @@ export function formatReasons(reasons: Reason[], t: TFunction, lang: Lang): stri
             suffix: lang === 'tr' ? turkishPossessiveSuffix(r.have) : '',
           });
         case 'inSeason':
-          return t('reasons.inSeason');
+          return r.produce.length
+            ? t('reasons.inSeasonWith', { items: produceList(r.produce, lang) })
+            : t('reasons.inSeason');
         case 'favorite':
           return t('reasons.favorite');
         case 'rated':
@@ -46,6 +50,14 @@ export function formatReasons(reasons: Reason[], t: TFunction, lang: Lang): stri
   const recent = reasons.find((r) => r.code === 'recentlyCooked');
   if (recent) parts.push(t('reasons.recentlyCooked', { count: recent.daysAgo }));
   return parts.length ? parts.join(' · ') : t('reasons.fallback');
+}
+
+/** "kabak, domates" — ingredient names in lower case, with Turkish casing rules in Turkish. */
+export function produceList(ids: string[], lang: Lang): string {
+  const locale = lang === 'tr' ? 'tr-TR' : 'en-US';
+  return ids
+    .map((id) => ingredientName(INGREDIENTS_BY_ID.get(id), lang, id).toLocaleLowerCase(locale))
+    .join(', ');
 }
 
 export const recipeName = (r: Recipe) => r.name_tr; // dish names always stay in Turkish

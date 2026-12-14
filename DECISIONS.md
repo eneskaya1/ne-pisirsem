@@ -86,3 +86,13 @@ Short entries, newest at the bottom.
     button that opens a day picker showing each evening's current dish. Picking a day replaces that evening's dish.
     If the dish was already planned on another day it moves, so it still appears once a week. Desserts, soups and
     sides have no button; a full meal around a dish is what "Sofra kur" is for.
+26. **Seasonal produce calendar.** `data/produce.v1.json` lists the months (1–12) each fresh ingredient is in season
+    in Türkiye: open-field seasons, since greenhouse produce is sold all year. Like the recipes, the months come from
+    general knowledge and are a draft for someone who knows the markets to review. Only produce whose season matters
+    is listed: onions, potatoes, garlic, herbs and pastes are all-year, and pantry staples are rejected by the
+    validator. Suggestions and the planner now judge "in season" by a dish's own fresh ingredients this month: the
+    `inSeason` bonus is scaled by the share in season, and `outOfSeason` (0.5) by the share out of season. Dishes
+    with no listed produce (desserts, legumes, most soups) fall back to their `season` tag. The reason line names the
+    produce ("Mevsiminde: kabak, domates"). The **Mevsim takvimi** screen shows a month's produce, marks what just
+    arrived ("YENİ"), and lists dishes whose fresh ingredients are all in season. Labels are written in capitals in
+    the translations, because automatic uppercasing gives "YENI" instead of the Turkish "YENİ".

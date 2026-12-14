@@ -3,7 +3,7 @@ import { useEffect, useState, type ReactNode } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
 
-import { INGREDIENTS_BY_ID, RECIPES, RECIPES_BY_ID } from '@data/index';
+import { INGREDIENTS_BY_ID, PRODUCE, RECIPES, RECIPES_BY_ID } from '@data/index';
 
 import { RecipeCard } from '@/components/RecipeCard';
 import { Button, CloseIcon, Screen, SwapIcon } from '@/components/ui';
@@ -27,7 +27,7 @@ export default function PlannerScreen() {
   // "Today" is fixed when the screen opens, so the days on screen and the days filled always match.
   const [now] = useState(() => Date.now());
   const days = upcomingDays(now);
-  const opts = (): FillOptions => ({ now, diet, history, favorites });
+  const opts = (): FillOptions => ({ now, diet, history, favorites, produce: PRODUCE });
 
   // Forget days that have passed.
   useEffect(() => {
