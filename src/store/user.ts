@@ -3,6 +3,7 @@ import { persist } from 'zustand/middleware';
 
 import type { Lang } from '@/i18n';
 import type { Plan } from '@/engine/planner';
+import { DEFAULT_CITY } from '@/engine/ramadan';
 import { addToShoppingList, type ShoppingInput } from '@/engine/shopping';
 import { EMPTY_FILTERS, type CookedEntry, type Filters, type ShoppingItem } from '@/types';
 
@@ -17,6 +18,8 @@ export interface UserState {
   shopping: ShoppingItem[];
   /** Weekly planner: date key → recipe id. */
   plan: Plan;
+  /** Ramadan mode: shown on Home with the iftar countdown, and the city for the times. */
+  ramadan: { on: boolean; cityId: string };
 
   setLanguage: (lang: Lang) => void;
   setFilters: (filters: Filters) => void;
@@ -32,6 +35,7 @@ export interface UserState {
   clearShopping: () => void;
   setPlan: (plan: Plan) => void;
   removePlanDay: (key: string) => void;
+  setRamadan: (patch: Partial<UserState['ramadan']>) => void;
 }
 
 let idCounter = 0;
@@ -47,6 +51,7 @@ export const useUserStore = create<UserState>()(
       pantry: [],
       shopping: [],
       plan: {},
+      ramadan: { on: false, cityId: DEFAULT_CITY },
 
       setLanguage: (language) => set({ language }),
       setFilters: (filters) => set({ filters }),
@@ -79,6 +84,7 @@ export const useUserStore = create<UserState>()(
         set((s) => ({
           plan: Object.fromEntries(Object.entries(s.plan).filter(([k]) => k !== key)),
         })),
+      setRamadan: (patch) => set((s) => ({ ramadan: { ...s.ramadan, ...patch } })),
     }),
     {
       name: 'ne-pisirsem/user',

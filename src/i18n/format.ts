@@ -124,3 +124,11 @@ export function formatEvening(day: { weekday: number }, index: number, t: TFunct
   if (index === 1) return t('planner.tomorrowEvening');
   return t('planner.weekdayEvening', { weekday: t(`planner.weekdays.${day.weekday}`) });
 }
+
+/** "2 sa 14 dk" / "14 dk" until `until`. */
+export function formatLeft(now: number, until: number, t: TFunction): string {
+  const total = Math.max(0, Math.ceil((until - now) / 60000));
+  const h = Math.floor(total / 60);
+  const m = total % 60;
+  return h ? t('ramadan.hoursMinutes', { h, m }) : t('ramadan.minutes', { m });
+}

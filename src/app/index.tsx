@@ -5,6 +5,9 @@ import { useTranslation } from 'react-i18next';
 import { CiniTile } from '@/components/Cini';
 import { Chip, ChipRow, NavGroup, NavRow, Screen, SectionTitle } from '@/components/ui';
 import { activeFilterKeys } from '@/engine/filters';
+import { cityById, fastPhase } from '@/engine/ramadan';
+import { useNow } from '@/hooks/useNow';
+import { formatLeft } from '@/i18n/format';
 import { useUserStore } from '@/store/user';
 import { LAYOUT, TOUCH, colors, font, spacing } from '@/theme';
 import type { Filters, MealType } from '@/types';
@@ -17,6 +20,26 @@ export default function Home() {
   const setFilters = useUserStore((s) => s.setFilters);
   const favCount = useUserStore((s) => s.favorites.length);
   const activeCount = activeFilterKeys(filters).length;
+  const ramadan = useUserStore((s) => s.ramadan);
+  const now = useNow(ramadan.on ? 30000 : null);
+  // In Ramadan mode the row moves to the top and counts down to iftar (or to imsak at night).
+  const phase = ramadan.on ? fastPhase(now, cityById(ramadan.cityId)) : null;
+  const ramadanRow = (last?: boolean) => (
+    <NavRow
+      icon="🌙"
+      title={t('ramadan.title')}
+      sub={
+        phase
+          ? t(phase.kind === 'fasting' ? 'ramadan.toIftar' : 'ramadan.toImsak', {
+              left: formatLeft(now, phase.until, t),
+            })
+          : t('ramadan.homeSub')
+      }
+      onPress={() => router.push('/ramadan')}
+      testID="tile-ramadan"
+      last={last}
+    />
+  );
   // Desktop browsers: the tile becomes a wall panel on the left, everything else on the right.
   const twoColumn = useWindowDimensions().width >= LAYOUT.twoColumnAt;
 
@@ -95,6 +118,7 @@ export default function Home() {
           </ChipRow>
 
           <NavGroup>
+            {ramadan.on ? ramadanRow() : null}
             <NavRow
               icon="🧺"
               title={t('home.pantryTitle')}
@@ -134,8 +158,9 @@ export default function Home() {
               title={t('home.shopping')}
               onPress={() => router.push('/shopping')}
               testID="nav-shopping"
-              last
+              last={ramadan.on}
             />
+            {ramadan.on ? null : ramadanRow(true)}
           </NavGroup>
         </View>
       </View>

@@ -1,12 +1,12 @@
 import { router } from 'expo-router';
-import { useEffect, useState, type ReactNode } from 'react';
-import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { useEffect, useState } from 'react';
+import { StyleSheet, Text, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
 
 import { INGREDIENTS_BY_ID, PRODUCE, RECIPES, RECIPES_BY_ID } from '@data/index';
 
 import { RecipeCard } from '@/components/RecipeCard';
-import { Button, CloseIcon, Screen, SwapIcon } from '@/components/ui';
+import { Button, CloseIcon, IconButton, Screen, SwapIcon } from '@/components/ui';
 import { fillPlan, prunePlan, swapDay, upcomingDays, type FillOptions } from '@/engine/planner';
 import { recipeToShopping } from '@/engine/shopping';
 import { formatPlanDay } from '@/i18n/format';
@@ -134,31 +134,6 @@ export default function PlannerScreen() {
   );
 }
 
-/** Round icon button; the label is spoken by screen readers. */
-function IconButton({
-  icon,
-  label,
-  onPress,
-  testID,
-}: {
-  icon: ReactNode;
-  label: string;
-  onPress: () => void;
-  testID?: string;
-}) {
-  return (
-    <Pressable
-      accessibilityRole="button"
-      accessibilityLabel={label}
-      onPress={onPress}
-      testID={testID}
-      style={({ pressed }) => [styles.icon, pressed && { backgroundColor: colors.surfaceAlt }]}
-    >
-      {icon}
-    </Pressable>
-  );
-}
-
 const styles = StyleSheet.create({
   row: { flexDirection: 'row', gap: spacing.sm },
   flex: { flex: 1 },
@@ -180,15 +155,5 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderStyle: 'dashed',
     borderColor: colors.border,
-  },
-  icon: {
-    width: TOUCH,
-    height: TOUCH,
-    alignItems: 'center',
-    justifyContent: 'center',
-    borderRadius: radius.pill,
-    borderWidth: 1,
-    borderColor: colors.border,
-    backgroundColor: colors.surface,
   },
 });

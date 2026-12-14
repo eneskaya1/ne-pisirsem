@@ -78,6 +78,7 @@ export default function RootLayout() {
         <Stack.Screen name="menu" options={{ title: t('menu.title') }} />
         <Stack.Screen name="planner" options={{ title: t('planner.title') }} />
         <Stack.Screen name="season" options={{ title: t('seasonCal.title') }} />
+        <Stack.Screen name="ramadan" options={{ title: t('ramadan.title') }} />
         <Stack.Screen name="shopping" options={{ title: t('shopping.title') }} />
         <Stack.Screen
           name="cook/[id]"

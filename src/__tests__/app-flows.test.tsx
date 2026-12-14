@@ -18,6 +18,7 @@ beforeEach(async () => {
     pantry: [],
     shopping: [],
     plan: {},
+    ramadan: { on: false, cityId: 'istanbul' },
   });
   useSessionStore.setState({ rejected: {}, seed: 1 });
   await act(() => i18n.changeLanguage('tr'));
@@ -265,6 +266,42 @@ describe('Mevsim takvimi', () => {
   });
 });
 
+describe('Ramazan', () => {
+  afterEach(() => {
+    jest.useRealTimers();
+  });
+
+  it('shows the day’s times, an iftar menu timed to iftar, a sahur menu, and the home countdown', async () => {
+    jest.useFakeTimers({ now: new Date('2026-12-15T13:00:00+03:00') });
+    await renderRouter(APP, { initialUrl: '/' });
+    await fireEvent.press(screen.getByTestId('tile-ramadan'));
+    expect(await screen.findByTestId('ramadan-screen')).toBeTruthy();
+
+    // İstanbul, 15 Dec 2026: Diyanet's akşam is 17:43; we compute 17:44.
+    expect(screen.getByText('17:44')).toBeTruthy();
+    expect(screen.getByTestId('ramadan-countdown').props.children).toBe('İftara 4 sa 44 dk');
+    expect(screen.getByTestId('iftar-plan').props.children).toMatch(/^Bugünkü iftar saat 17:44\./);
+    expect(screen.getByTestId('iftar-corba-recipe')).toBeTruthy();
+    expect(screen.getAllByText(/^En geç saat \d\d:\d\d başla$/).length).toBeGreaterThan(0);
+
+    await fireEvent.press(screen.getByTestId('ramadan-city'));
+    await fireEvent.press(screen.getByTestId('city-ankara'));
+    expect(useUserStore.getState().ramadan.cityId).toBe('ankara');
+    expect(screen.getByText('17:31')).toBeTruthy();
+
+    await fireEvent.press(screen.getByTestId('tab-sahur'));
+    expect(screen.getByTestId('sahur-quick-recipe')).toBeTruthy();
+    expect(screen.getByTestId('sahur-evening-recipe')).toBeTruthy();
+    expect(screen.queryByText('Sucuklu Yumurta')).toBeNull();
+
+    await fireEvent(screen.getByTestId('ramadan-mode'), 'valueChange', true);
+    expect(useUserStore.getState().ramadan.on).toBe(true);
+    await act(() => router.back());
+    expect(await screen.findByText('İftara 4 sa 31 dk')).toBeTruthy();
+    // A long flow; with a cold Jest cache, loading the app alone can take most of the 5 s default.
+  }, 20000);
+});
+
 describe('shopping list', () => {
   it('adds only missing ingredients from a recipe and lets you check items off', async () => {
     useUserStore.setState({ pantry: ['kirmizi-mercimek'] });
@@ -396,6 +433,7 @@ describe('i18n on every screen', () => {
     '/menu',
     '/planner',
     '/season',
+    '/ramadan',
     '/shopping',
     '/cook/manti',
   ];

@@ -26,6 +26,8 @@ export interface MenuOptions {
   history?: CookedEntry[];
   now?: number;
   random?: () => number;
+  /** Only dishes that can be cooked in this many minutes (e.g. the time left before iftar). */
+  maxMinutes?: number;
 }
 
 export interface MenuCheck {
@@ -53,7 +55,7 @@ export function checkMenu(menu: Partial<Menu>): MenuCheck {
   };
 }
 
-function dietOk(r: Recipe, diet: DietFilter | null | undefined): boolean {
+export function dietOk(r: Recipe, diet: DietFilter | null | undefined): boolean {
   if (diet === 'vegan') return r.diet.vegan;
   if (diet === 'vegetarian') return r.diet.vegetarian;
   return true;
@@ -92,6 +94,7 @@ export function buildMenu(recipes: Recipe[], opts: MenuOptions = {}): Menu {
       if (!r.mealType.includes(course) || used.has(r.id)) return false;
       if (opts.exclude?.[course]?.includes(r.id)) return false;
       if (!dietOk(r, opts.diet)) return false;
+      if (opts.maxMinutes !== undefined && totalMinutes(r) > opts.maxMinutes) return false;
       if (picked.some((p) => p.mainIngredient === r.mainIngredient)) return false;
       const heavy = base.heavyCount + (r.weight === 'heavy' ? 1 : 0);
       const points = base.points + WEIGHT_POINTS[r.weight] + remainingAfter * WEIGHT_POINTS.light;

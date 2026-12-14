@@ -96,3 +96,20 @@ Short entries, newest at the bottom.
     produce ("Mevsiminde: kabak, domates"). The **Mevsim takvimi** screen shows a month's produce, marks what just
     arrived ("YENİ"), and lists dishes whose fresh ingredients are all in season. Labels are written in capitals in
     the translations, because automatic uppercasing gives "YENI" instead of the Turkish "YENİ".
+27. **Ramadan mode.** A **Ramazan** screen with today's imsak and iftar for a chosen city (22 province centres),
+    a countdown, an iftar menu and a sahur menu. Turning on **Ramazan modu** moves the row to the top of Home with
+    the countdown. The mode is a switch, not switched on by date: the Hijri calendar and Diyanet's announced start
+    of Ramadan don't follow from a formula we can trust offline.
+    - **Times are computed on the device** (`src/engine/sun.ts`, NOAA solar equations), so they work offline and
+      need no API. Türkiye has been on UTC+3 all year since 2016, so no time-zone data is needed. Calibrated
+      against Diyanet's published tables (read 15 Dec 2026 for İstanbul and Ankara): imsak is the sun at 18° below
+      the horizon, and akşam (iftar) is apparent sunset + 7 minutes. The tests pin six Diyanet dates; all match
+      within one minute. The screen says the times are computed and match the Diyanet calendar within a minute.
+    - **Iftar menu timing follows iftar.** It reuses the five-course menu builder with a new `maxMinutes` limit:
+      the minutes left until today's iftar. Each dish says the latest time to start it ("En geç saat 16:14
+      başla"), and the menu says when to go into the kitchen (iftar − `menuMinutes`). With less than 30 minutes
+      left, the menu is planned for tomorrow's iftar instead, without a limit, and says so.
+    - **Sahur menu** in three parts: something cooked at sahur in at most 30 minutes (breakfast dishes), a light
+      side (light soup or meze-salad, at most 30 minutes), and a breakfast pastry made the evening before. Dishes
+      with sucuk or pastırma and dishes tagged _acılı_ are left out, because they make the fast thirstier; the
+      screen says so. No two parts share a main ingredient.

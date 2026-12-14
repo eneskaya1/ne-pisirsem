@@ -297,7 +297,45 @@ export function Muted({ children, style }: { children: ReactNode; style?: StyleP
   );
 }
 
+/** Round icon button; the label is spoken by screen readers. */
+export function IconButton({
+  icon,
+  label,
+  onPress,
+  testID,
+}: {
+  icon: ReactNode;
+  label: string;
+  onPress: () => void;
+  testID?: string;
+}) {
+  return (
+    <Pressable
+      accessibilityRole="button"
+      accessibilityLabel={label}
+      onPress={onPress}
+      testID={testID}
+      style={({ pressed }) => [
+        styles.iconButton,
+        pressed && { backgroundColor: colors.surfaceAlt },
+      ]}
+    >
+      {icon}
+    </Pressable>
+  );
+}
+
 export const styles = StyleSheet.create({
+  iconButton: {
+    width: TOUCH,
+    height: TOUCH,
+    alignItems: 'center',
+    justifyContent: 'center',
+    borderRadius: radius.pill,
+    borderWidth: 1,
+    borderColor: colors.border,
+    backgroundColor: colors.surface,
+  },
   screen: { flex: 1, backgroundColor: colors.bg },
   scroll: { padding: spacing.lg, paddingBottom: spacing.xxl, gap: spacing.lg },
   column: { width: '100%', alignSelf: 'center' },
