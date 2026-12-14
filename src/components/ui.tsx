@@ -12,7 +12,7 @@ import {
 
 import Svg, { Path } from 'react-native-svg';
 
-import { TOUCH, colors, font, radius, spacing } from '@/theme';
+import { LAYOUT, TOUCH, colors, font, radius, spacing } from '@/theme';
 
 /** Drawn rather than typed: the "›" glyph varies by font. */
 export function Chevron({ color = colors.primary }: { color?: string }) {
@@ -47,21 +47,35 @@ export function CloseIcon({ color = colors.primary }: { color?: string }) {
   );
 }
 
+/**
+ * A screen: scrolling content in a centred reading column, with an optional fixed footer aligned to
+ * the same column. `wide` is for the two-column home on desktop browsers.
+ */
 export function Screen({
   children,
   footer,
   testID,
+  wide,
 }: {
   children: ReactNode;
   footer?: ReactNode;
   testID?: string;
+  wide?: boolean;
 }) {
+  const column = { maxWidth: wide ? LAYOUT.wide : LAYOUT.content };
   return (
     <View style={styles.screen} testID={testID}>
-      <ScrollView contentContainerStyle={styles.scroll} keyboardShouldPersistTaps="handled">
+      <ScrollView
+        contentContainerStyle={[styles.scroll, styles.column, column]}
+        keyboardShouldPersistTaps="handled"
+      >
         {children}
       </ScrollView>
-      {footer ? <View style={styles.footer}>{footer}</View> : null}
+      {footer ? (
+        <View style={styles.footer}>
+          <View style={[styles.footerInner, styles.column, column]}>{footer}</View>
+        </View>
+      ) : null}
     </View>
   );
 }
@@ -152,11 +166,14 @@ export function Chip({
   selected,
   onPress,
   testID,
+  fill,
 }: {
   label: string;
   selected: boolean;
   onPress: () => void;
   testID?: string;
+  /** Stretch to the parent's width with the label centred, for chips laid out as a grid. */
+  fill?: boolean;
 }) {
   return (
     <Pressable
@@ -168,6 +185,7 @@ export function Chip({
       hitSlop={4}
       style={({ pressed }) => [
         styles.chip,
+        fill && styles.chipFill,
         selected && styles.chipSelected,
         pressed && !selected && { backgroundColor: colors.surfaceAlt },
       ]}
@@ -282,14 +300,15 @@ export function Muted({ children, style }: { children: ReactNode; style?: StyleP
 export const styles = StyleSheet.create({
   screen: { flex: 1, backgroundColor: colors.bg },
   scroll: { padding: spacing.lg, paddingBottom: spacing.xxl, gap: spacing.lg },
+  column: { width: '100%', alignSelf: 'center' },
   footer: {
-    padding: spacing.lg,
+    paddingTop: spacing.lg,
     paddingBottom: spacing.xl,
     backgroundColor: colors.bg,
     borderTopWidth: StyleSheet.hairlineWidth,
     borderTopColor: colors.border,
-    gap: spacing.sm,
   },
+  footerInner: { gap: spacing.sm, paddingHorizontal: spacing.lg },
   button: {
     minHeight: TOUCH,
     paddingHorizontal: spacing.lg,
@@ -315,6 +334,7 @@ export const styles = StyleSheet.create({
     borderColor: colors.border,
     backgroundColor: colors.surface,
   },
+  chipFill: { alignItems: 'center', paddingHorizontal: spacing.xs },
   chipSelected: { backgroundColor: colors.accent, borderColor: colors.accent },
   chipText: { color: colors.text },
   chipTextSelected: { color: colors.onPrimary },

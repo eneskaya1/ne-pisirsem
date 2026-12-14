@@ -6,7 +6,7 @@ import { useTranslation } from 'react-i18next';
 import { INGREDIENTS_BY_ID, PRODUCE, RECIPES } from '@data/index';
 
 import { RecipeCard } from '@/components/RecipeCard';
-import { Chip, ChipRow, Screen, SectionTitle } from '@/components/ui';
+import { Chip, Screen, SectionTitle } from '@/components/ui';
 import { monthOf, produceArriving, produceInSeason, seasonalMatch } from '@/engine/season';
 import { useLang } from '@/hooks/useLang';
 import { ingredientName, produceList } from '@/i18n/format';
@@ -32,17 +32,20 @@ export default function SeasonScreen() {
   return (
     <Screen testID="season-screen">
       <Text style={[font.body, { color: colors.textMuted }]}>{t('seasonCal.subtitle')}</Text>
-      <ChipRow>
+      {/* Six by two, like a wall calendar, at every width. */}
+      <View style={styles.months}>
         {MONTHS.map((m) => (
-          <Chip
-            key={m}
-            label={t(`planner.months.${m - 1}`)}
-            selected={m === month}
-            onPress={() => setMonth(m)}
-            testID={`month-${m}`}
-          />
+          <View key={m} style={styles.month}>
+            <Chip
+              fill
+              label={t(`planner.months.${m - 1}`)}
+              selected={m === month}
+              onPress={() => setMonth(m)}
+              testID={`month-${m}`}
+            />
+          </View>
         ))}
-      </ChipRow>
+      </View>
 
       <SectionTitle>
         {t('seasonCal.freshIn', { month: t(`seasonCal.monthsIn.${month - 1}`) })}
@@ -87,6 +90,8 @@ export default function SeasonScreen() {
 }
 
 const styles = StyleSheet.create({
+  months: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm },
+  month: { flexBasis: '14%', flexGrow: 1 },
   pills: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm },
   pill: {
     flexDirection: 'row',

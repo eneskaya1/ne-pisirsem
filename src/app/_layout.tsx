@@ -8,8 +8,10 @@ import { Stack } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
 import { useEffect } from 'react';
+import { Platform } from 'react-native';
 import { useTranslation } from 'react-i18next';
 
+import { BrandTitle, WebHeader } from '@/components/AppHeader';
 import { LanguageToggle } from '@/components/LanguageToggle';
 import { deviceLanguage } from '@/i18n'; // importing also initialises i18next
 import { useUserStore } from '@/store/user';
@@ -54,9 +56,17 @@ export default function RootLayout() {
           contentStyle: { backgroundColor: colors.bg },
           headerBackButtonDisplayMode: 'minimal',
           headerRight: () => <LanguageToggle />,
+          // On the web, a header that lines up with the centred content column.
+          ...(Platform.OS === 'web' ? { header: (props) => <WebHeader {...props} /> } : {}),
         }}
       >
-        <Stack.Screen name="index" options={{ title: t('appName') }} />
+        <Stack.Screen
+          name="index"
+          options={{
+            title: t('appName'),
+            headerTitle: ({ children }) => <BrandTitle>{children}</BrandTitle>,
+          }}
+        />
         <Stack.Screen name="suggest" options={{ title: t('suggest.title') }} />
         <Stack.Screen
           name="filters"

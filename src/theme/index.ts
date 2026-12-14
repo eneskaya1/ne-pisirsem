@@ -19,11 +19,16 @@ export const colors = {
   dangerSoft: '#F7DDDA',
   star: '#C98A12', // rating stars only, decorative
   onPrimary: '#FFFFFF',
-  /** Seljuk star pattern on cobalt tiles: low contrast so white text stays legible. */
-  tileLine: '#2E52A6',
+  /** Star-and-cross tiling on the çini tile: cobalt stars, deep turquoise crosses. Tile only. */
+  tileLine: '#4469BF',
+  tileCross: '#0B5470', // white text 8:1
+  tileInlay: '#5CC5BB', // firuze glaze, as thin lines on cobalt only
   tileFrame: 'rgba(255,255,255,0.28)',
   onTileMuted: '#D4DDF2', // 7.5:1 on primary
 } as const;
+
+/** Reading column for every screen, and the wider two-column home on desktop browsers. */
+export const LAYOUT = { content: 720, wide: 1120, twoColumnAt: 960 } as const;
 
 export const spacing = { xs: 4, sm: 8, md: 12, lg: 16, xl: 24, xxl: 32 } as const;
 
@@ -45,6 +50,9 @@ const F = FONT_FAMILY;
 /** Type scale ≈ 1.25: 13 / 16 / 20 / 25 / 32 / 40. */
 export const font = {
   hero: { fontFamily: F.extrabold, fontSize: 40, lineHeight: 44, letterSpacing: -0.8 },
+  /** The home question, the one oversized line in the app. Desktop uses `questionWide`. */
+  question: { fontFamily: F.extrabold, fontSize: 44, lineHeight: 46, letterSpacing: -1.2 },
+  questionWide: { fontFamily: F.extrabold, fontSize: 64, lineHeight: 64, letterSpacing: -2 },
   display: { fontFamily: F.extrabold, fontSize: 32, lineHeight: 36, letterSpacing: -0.5 },
   title: { fontFamily: F.extrabold, fontSize: 25, lineHeight: 30, letterSpacing: -0.3 },
   heading: { fontFamily: F.semibold, fontSize: 20, lineHeight: 26 },

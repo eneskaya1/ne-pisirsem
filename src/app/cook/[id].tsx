@@ -25,7 +25,7 @@ import { useLang } from '@/hooks/useLang';
 import { cancelTimerAlert, scheduleTimerAlert } from '@/notifications/timerAlerts';
 import { formatClock, formatDuration, formatQuantity, ingredientName } from '@/i18n/format';
 import { useUserStore } from '@/store/user';
-import { TOUCH, colors, font, radius, spacing } from '@/theme';
+import { LAYOUT, TOUCH, colors, font, radius, spacing } from '@/theme';
 
 export default function CookScreen() {
   useKeepAwake();
@@ -277,7 +277,14 @@ export default function CookScreen() {
 }
 
 const styles = StyleSheet.create({
-  safe: { flex: 1, backgroundColor: colors.bg },
+  // Same reading column as every other screen, so a desktop browser doesn't stretch the steps.
+  safe: {
+    flex: 1,
+    backgroundColor: colors.bg,
+    width: '100%',
+    maxWidth: LAYOUT.content,
+    alignSelf: 'center',
+  },
   flex: { flex: 1 },
   row: { flexDirection: 'row', gap: spacing.md, alignSelf: 'stretch' },
   top: {
