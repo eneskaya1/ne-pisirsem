@@ -14,7 +14,10 @@ npm start          # scan the QR code: Camera app on iOS, Expo Go on Android
 
 Phone and computer must be on the same network. If they can't see each other, use `npx expo start --tunnel`.
 An Android emulator works too (`npm run android`). On Windows, double-click **`start-emulator.bat`**: it boots the
-`nepisirsem_api34` emulator (or reuses a running one), waits for Android, then starts Expo and opens the app. The web target is not supported (see DECISIONS.md #20).
+`nepisirsem_api34` emulator (or reuses a running one), waits for Android, then starts Expo and opens the app.
+
+**Web version.** `npm run build:web` exports the app for the browser to `dist/`, ready for GitHub Pages at
+`https://eneskaya1.github.io/ne-pisirsem/`. On the web, your data is saved in the browser (see DECISIONS.md #21).
 
 ## What's inside
 

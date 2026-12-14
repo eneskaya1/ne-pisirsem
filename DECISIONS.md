@@ -58,8 +58,14 @@ Short entries, newest at the bottom.
 20. **Unfiltered suggestions lead with a meal.** With no meal type chosen, dishes that are only a side or dessert
     (salad/meze, pilaf/pasta, tatlı) get `sideDishPenalty` (2). Found on the emulator: the first suggestion was
     muhallebi. Picking "Tatlı" or any meal type removes the penalty.
-21. **No web target.** Expo Go on iOS/Android is the MVP target. `expo-sqlite`'s storage needs extra setup on web
-    (WASM and special HTTP headers), so `npm run web` is not supported and not tested.
+21. **Web build for GitHub Pages (was: no web target).** `npm run build:web` exports a single-page web app to
+    `dist/` for `https://eneskaya1.github.io/ne-pisirsem/` (`experiments.baseUrl` = `/ne-pisirsem`). On the web, user
+    data is kept in `localStorage` (`src/store/storage.web.ts`): `expo-sqlite` on the web needs SharedArrayBuffer and
+    COOP/COEP headers, which GitHub Pages cannot send. `404.html` is a copy of `index.html`, so deep links such as
+    `/recipe/manti` load the app after a refresh, and `.nojekyll` keeps the `_expo/` folder. A single-page export was
+    chosen over static rendering, which would need `generateStaticParams` for every recipe and cooking route for no
+    real gain. Timer alerts use notifications, which are not supported on the web; timers still run on the page.
+    Checked in Chrome on the Android emulator: deep links, the planner and saving across reloads work.
 22. **E2E with Maestro, against Expo Go.** Four flows in `.maestro/` (suggestion to cooking mode, pantry
     matching, menu to shopping list, TR/EN switch) drive the real app on an Android emulator. All four passed on an
     Android 14 emulator (Maestro 2.13.0, about 6 minutes). They are not in CI yet because that needs an emulator
