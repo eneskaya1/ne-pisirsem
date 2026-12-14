@@ -29,3 +29,22 @@ export const SUGGESTION_WEIGHTS = {
 } as const;
 
 export type SuggestionWeights = { -readonly [K in keyof typeof SUGGESTION_WEIGHTS]: number };
+
+/**
+ * Variety penalties for the weekly planner, subtracted from a dish's suggestion score.
+ * They outweigh the random term (1) and the favourite bonus (1.5), so variety wins over taste
+ * unless no varied dish is left. Tune here.
+ */
+export const PLANNER_WEIGHTS = {
+  /** A neighbouring day already has the same kind of meat (meatless dishes never clash). */
+  sameMeatNextDay: 3,
+  /** A neighbouring day already has the same main ingredient. */
+  sameMainNextDay: 3,
+  /** Both this dish and a neighbouring day's dish are heavy. */
+  heavyNextDay: 2,
+  /** Per dish already planned with the same kind of meat in the 7 days, beyond the first. */
+  meatTypeRepeat: 2,
+  /** Adding this meat dish would make more than `maxMeatDays` meat days in the week. */
+  tooManyMeatDays: 2,
+  maxMeatDays: 4,
+} as const;

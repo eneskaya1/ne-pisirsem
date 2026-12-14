@@ -66,3 +66,13 @@ Short entries, newest at the bottom.
     runner. Jest router-level tests still cover the same flows on every `npm run check`.
 23. **Every recipe is `draft`.** Recipes were written from well-known traditional versions, not tested in a kitchen.
     The app shows a small "Taslak tarif" note on each one until someone reviews it.
+24. **Weekly planner: one dinner per evening, rolling 7 days.** The plan is stored as date key → recipe id
+    (`plan` in the user store) and always shows today plus the next six days; past days are pruned. There is no
+    fixed Monday–Sunday week, so the planner never shows days that have already gone by. Each evening gets one
+    dish that makes a dinner on its own (`ana-yemek` or `zeytinyağlı`); a full five-course menu per day is what
+    "Sofra kur" is for. Auto-fill uses each dish's normal suggestion score for that date (season, favourites,
+    ratings, recently cooked) minus variety penalties (`PLANNER_WEIGHTS`): the same meat or main ingredient on
+    the next day, two heavy dishes in a row, a meat type repeated in the week, and more than 4 meat days. A
+    dish appears at most once per week. Penalties instead of hard rules mean a narrow diet filter still fills
+    the week. Over 200 seeds of the real data, no rule is broken. Like menus, the planner only honours the diet
+    filter. Choosing a dish by hand ("add to plan" from a recipe) is not built yet.

@@ -2,6 +2,7 @@ import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 
 import type { Lang } from '@/i18n';
+import type { Plan } from '@/engine/planner';
 import { addToShoppingList, type ShoppingInput } from '@/engine/shopping';
 import { EMPTY_FILTERS, type CookedEntry, type Filters, type ShoppingItem } from '@/types';
 
@@ -14,6 +15,8 @@ export interface UserState {
   history: CookedEntry[];
   pantry: string[];
   shopping: ShoppingItem[];
+  /** Weekly planner: date key → recipe id. */
+  plan: Plan;
 
   setLanguage: (lang: Lang) => void;
   setFilters: (filters: Filters) => void;
@@ -27,6 +30,8 @@ export interface UserState {
   toggleShoppingItem: (id: string) => void;
   removeCheckedShopping: () => void;
   clearShopping: () => void;
+  setPlan: (plan: Plan) => void;
+  removePlanDay: (key: string) => void;
 }
 
 let idCounter = 0;
@@ -41,6 +46,7 @@ export const useUserStore = create<UserState>()(
       history: [],
       pantry: [],
       shopping: [],
+      plan: {},
 
       setLanguage: (language) => set({ language }),
       setFilters: (filters) => set({ filters }),
@@ -68,6 +74,11 @@ export const useUserStore = create<UserState>()(
         })),
       removeCheckedShopping: () => set((s) => ({ shopping: s.shopping.filter((i) => !i.checked) })),
       clearShopping: () => set({ shopping: [] }),
+      setPlan: (plan) => set({ plan }),
+      removePlanDay: (key) =>
+        set((s) => ({
+          plan: Object.fromEntries(Object.entries(s.plan).filter(([k]) => k !== key)),
+        })),
     }),
     {
       name: 'ne-pisirsem/user',

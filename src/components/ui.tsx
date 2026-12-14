@@ -23,6 +23,30 @@ export function Chevron({ color = colors.primary }: { color?: string }) {
   );
 }
 
+/** Circular "swap" arrow, drawn so it looks the same in every font. */
+export function SwapIcon({ color = colors.primary }: { color?: string }) {
+  return (
+    <Svg width={22} height={22} viewBox="0 0 24 24" aria-hidden>
+      <Path
+        d="M20 12a8 8 0 1 1-2.34-5.66M20 4v4.5h-4.5"
+        stroke={color}
+        strokeWidth={2.2}
+        fill="none"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </Svg>
+  );
+}
+
+export function CloseIcon({ color = colors.primary }: { color?: string }) {
+  return (
+    <Svg width={18} height={18} viewBox="0 0 18 18" aria-hidden>
+      <Path d="M3 3l12 12M15 3L3 15" stroke={color} strokeWidth={2.2} strokeLinecap="round" />
+    </Svg>
+  );
+}
+
 export function Screen({
   children,
   footer,

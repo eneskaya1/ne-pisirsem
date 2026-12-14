@@ -17,6 +17,7 @@ beforeEach(async () => {
     history: [],
     pantry: [],
     shopping: [],
+    plan: {},
   });
   useSessionStore.setState({ rejected: {}, seed: 1 });
   await act(() => i18n.changeLanguage('tr'));
@@ -189,6 +190,34 @@ describe('Sofra kur', () => {
   });
 });
 
+describe('Haftalık plan', () => {
+  it('fills the week, swaps and removes a day, and sends it to the shopping list', async () => {
+    await renderRouter(APP, { initialUrl: '/' });
+    await fireEvent.press(screen.getByTestId('tile-planner'));
+    expect(await screen.findByTestId('planner-screen')).toBeTruthy();
+    expect(screen.getByText(/^Bugün · /)).toBeTruthy();
+    expect(screen.getAllByTestId(/^plan-empty-/)).toHaveLength(7);
+
+    await fireEvent.press(screen.getByTestId('planner-fill'));
+    expect(screen.queryAllByTestId(/^plan-empty-/)).toHaveLength(0);
+    const plan = useUserStore.getState().plan;
+    expect(new Set(Object.values(plan)).size).toBe(7);
+
+    await fireEvent.press(screen.getByTestId('plan-swap-2'));
+    const after = useUserStore.getState().plan;
+    const changed = Object.keys(plan).filter((k) => after[k] !== plan[k]);
+    expect(changed).toHaveLength(1);
+
+    await fireEvent.press(screen.getByTestId('plan-remove-0'));
+    expect(screen.getByTestId('plan-empty-0')).toBeTruthy();
+    expect(Object.keys(useUserStore.getState().plan)).toHaveLength(6);
+
+    await fireEvent.press(screen.getByTestId('planner-add-all'));
+    expect(await screen.findByTestId('shopping-screen')).toBeTruthy();
+    expect(useUserStore.getState().shopping.length).toBeGreaterThan(5);
+  });
+});
+
 describe('shopping list', () => {
   it('adds only missing ingredients from a recipe and lets you check items off', async () => {
     useUserStore.setState({ pantry: ['kirmizi-mercimek'] });
@@ -318,6 +347,7 @@ describe('i18n on every screen', () => {
     '/pantry',
     '/favorites',
     '/menu',
+    '/planner',
     '/shopping',
     '/cook/manti',
   ];

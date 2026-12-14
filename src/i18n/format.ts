@@ -89,3 +89,19 @@ export function formatClock(totalSec: number): string {
   const ss = String(s % 60).padStart(2, '0');
   return h ? `${h}:${mm}:${ss}` : `${mm}:${ss}`;
 }
+
+/** "Pazartesi, 14 Ara" / "Monday, 14 Dec"; index 0 is "Bugün" / "Today" and index 1 "Yarın" / "Tomorrow". */
+export function formatPlanDay(
+  day: { weekday: number; month: number; date: number },
+  index: number,
+  t: TFunction,
+): string {
+  const label = t('planner.dayLabel', {
+    weekday: t(`planner.weekdays.${day.weekday}`),
+    date: day.date,
+    month: t(`planner.months.${day.month}`),
+  });
+  if (index === 0) return `${t('planner.today')} · ${label}`;
+  if (index === 1) return `${t('planner.tomorrow')} · ${label}`;
+  return label;
+}
