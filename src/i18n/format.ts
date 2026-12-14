@@ -105,3 +105,10 @@ export function formatPlanDay(
   if (index === 1) return `${t('planner.tomorrow')} · ${label}`;
   return label;
 }
+
+/** "Bu akşam" / "Yarın akşam" / "Çarşamba akşamı" — tonight / tomorrow / Wednesday. */
+export function formatEvening(day: { weekday: number }, index: number, t: TFunction): string {
+  if (index === 0) return t('planner.tonight');
+  if (index === 1) return t('planner.tomorrowEvening');
+  return t('planner.weekdayEvening', { weekday: t(`planner.weekdays.${day.weekday}`) });
+}

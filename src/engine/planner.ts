@@ -152,3 +152,15 @@ export function swapDay(recipes: Recipe[], plan: Plan, key: string, opts: FillOp
   });
   return next[key] ? next : plan;
 }
+
+/** Put a dish on a day. If it was planned on another day, it moves (a dish appears once a week). */
+export function placeInPlan(plan: Plan, key: string, recipeId: string): Plan {
+  const next = Object.fromEntries(Object.entries(plan).filter(([, id]) => id !== recipeId));
+  next[key] = recipeId;
+  return next;
+}
+
+/** The day key a dish is planned on, if any. */
+export function plannedDay(plan: Plan, recipeId: string): string | undefined {
+  return Object.keys(plan).find((k) => plan[k] === recipeId);
+}

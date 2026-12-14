@@ -18,19 +18,19 @@ An Android emulator works too (`npm run android`). On Windows, double-click **`s
 
 ## What's inside
 
-| Feature                                            | Where                                                     |
-| -------------------------------------------------- | --------------------------------------------------------- |
-| One-tap suggestion with reasons                    | Home → **Bugün ne pişirsem?**                             |
-| Shuffle / Not this one                             | Suggestion screen                                         |
-| Filters (8 kinds) + quick chips                    | Home, **Tüm filtreler**                                   |
-| Cook from what you have                            | Home → **Dolapta ne var?**                                |
-| Balanced 5-course menu                             | Home → **Sofra kur**                                      |
-| Weekly dinner plan (auto-fill, swap)                | Home → **Haftalık plan**                                  |
-| Recipe detail + serving scaler                     | Tap any dish                                              |
-| Cooking mode with timers (alerts even when locked) | Recipe → **Pişirmeye başla**                              |
-| Favorites, history, ratings                        | Home → **Favoriler**; recipe → **Pişirdim**               |
-| Shopping list (merged amounts)                     | Recipe / menu → add to list; Home → **Alışveriş listesi** |
-| Turkish / English                                  | **EN / TR** button in every header                        |
+| Feature                                            | Where                                                      |
+| -------------------------------------------------- | ---------------------------------------------------------- |
+| One-tap suggestion with reasons                    | Home → **Bugün ne pişirsem?**                              |
+| Shuffle / Not this one                             | Suggestion screen                                          |
+| Filters (8 kinds) + quick chips                    | Home, **Tüm filtreler**                                    |
+| Cook from what you have                            | Home → **Dolapta ne var?**                                 |
+| Balanced 5-course menu                             | Home → **Sofra kur**                                       |
+| Weekly dinner plan (auto-fill, swap, pick a day)   | Home → **Haftalık plan**; recipe → **Haftalık plana ekle** |
+| Recipe detail + serving scaler                     | Tap any dish                                               |
+| Cooking mode with timers (alerts even when locked) | Recipe → **Pişirmeye başla**                               |
+| Favorites, history, ratings                        | Home → **Favoriler**; recipe → **Pişirdim**                |
+| Shopping list (merged amounts)                     | Recipe / menu → add to list; Home → **Alışveriş listesi**  |
+| Turkish / English                                  | **EN / TR** button in every header                         |
 
 Data: 73 draft recipes across 8 meal types and all 7 regions, plus a 96-entry ingredient dictionary with synonyms.
 

@@ -5,13 +5,15 @@ import { useTranslation } from 'react-i18next';
 
 import { INGREDIENTS_BY_ID, RECIPES_BY_ID } from '@data/index';
 
+import { PlanDayModal } from '@/components/PlanDayModal';
 import { RatingModal } from '@/components/RatingModal';
 import { RecipeCard, RecipeThumb } from '@/components/RecipeCard';
 import { Button, Card, EmptyState, Screen, SectionTitle } from '@/components/ui';
+import { isDinner, placeInPlan, upcomingDays } from '@/engine/planner';
 import { recipeToShopping } from '@/engine/shopping';
 import { metricHint, scaleAmount } from '@/engine/units';
 import { useLang } from '@/hooks/useLang';
-import { formatQuantity, ingredientName, recipeDescription } from '@/i18n/format';
+import { formatEvening, formatQuantity, ingredientName, recipeDescription } from '@/i18n/format';
 import { useUserStore } from '@/store/user';
 import { TOUCH, colors, font, radius, spacing } from '@/theme';
 
@@ -27,6 +29,11 @@ export default function RecipeScreen() {
   const addToShopping = useUserStore((s) => s.addToShopping);
   const [servings, setServings] = useState(recipe?.servings ?? 4);
   const [rating, setRating] = useState(false);
+  const plan = useUserStore((s) => s.plan);
+  const setPlan = useUserStore((s) => s.setPlan);
+  const removePlanDay = useUserStore((s) => s.removePlanDay);
+  const [now] = useState(() => Date.now());
+  const [picking, setPicking] = useState(false);
   const [toast, setToast] = useState<string | null>(null);
 
   useEffect(() => {
@@ -47,6 +54,9 @@ export default function RecipeScreen() {
 
   const pairs = recipe.pairsWith.map((p) => RECIPES_BY_ID.get(p)).filter((r) => r !== undefined);
   const tips = lang === 'en' ? recipe.tips_en : recipe.tips_tr;
+  const days = upcomingDays(now);
+  const plannedIndex = days.findIndex((d) => plan[d.key] === recipe.id);
+  const plannedOn = plannedIndex >= 0 ? days[plannedIndex] : undefined;
 
   return (
     <Screen
@@ -122,6 +132,20 @@ export default function RecipeScreen() {
           <Fact label={t('recipe.region')} value={t(`region.${recipe.region}`)} last />
         </View>
       </View>
+
+      {isDinner(recipe) ? (
+        <Button
+          variant={plannedOn ? 'accent' : 'secondary'}
+          icon="🗓️"
+          label={
+            plannedOn
+              ? t('planner.plannedFor', { when: formatEvening(plannedOn, plannedIndex, t) })
+              : t('planner.addToPlan')
+          }
+          onPress={() => setPicking(true)}
+          testID="add-to-plan"
+        />
+      ) : null}
 
       <Card>
         <View style={styles.ingHeader}>
@@ -237,6 +261,24 @@ export default function RecipeScreen() {
           ))}
         </View>
       ) : null}
+
+      <PlanDayModal
+        visible={picking}
+        days={days}
+        plan={plan}
+        recipeId={recipe.id}
+        onPick={(day, i) => {
+          setPlan(placeInPlan(plan, day.key, recipe.id));
+          setPicking(false);
+          setToast(t('planner.planned', { when: formatEvening(day, i, t) }));
+        }}
+        onRemove={() => {
+          if (plannedOn) removePlanDay(plannedOn.key);
+          setPicking(false);
+          setToast(t('planner.unplanned'));
+        }}
+        onCancel={() => setPicking(false)}
+      />
 
       <RatingModal
         visible={rating}

@@ -7,6 +7,8 @@ import {
   dayKey,
   fillPlan,
   isDinner,
+  placeInPlan,
+  plannedDay,
   prunePlan,
   swapDay,
   upcomingDays,
@@ -159,5 +161,18 @@ describe('varietyPenalty', () => {
     const meats = ['kuzu', 'tavuk', 'balik', 'kiyma'] as const;
     const w = meats.map((m) => makeRecipe({ id: m, meatType: m, mainIngredient: m }));
     expect(varietyPenalty(beef2, 6, [...w, null, null, null])).toBe(2);
+  });
+});
+
+describe('placeInPlan', () => {
+  it('puts a dish on a day, replacing what was there', () => {
+    expect(placeInPlan({ a: 'x', b: 'y' }, 'b', 'z')).toEqual({ a: 'x', b: 'z' });
+  });
+
+  it('moves a dish that was already planned on another day', () => {
+    const next = placeInPlan({ a: 'x', b: 'y' }, 'c', 'x');
+    expect(next).toEqual({ b: 'y', c: 'x' });
+    expect(plannedDay(next, 'x')).toBe('c');
+    expect(plannedDay(next, 'nope')).toBeUndefined();
   });
 });

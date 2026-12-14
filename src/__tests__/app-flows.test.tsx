@@ -218,6 +218,34 @@ describe('Haftalık plan', () => {
   });
 });
 
+describe('add to plan from a recipe', () => {
+  it('plans a dish for an evening, moves it, and removes it', async () => {
+    await renderRouter(APP, { initialUrl: '/recipe/karniyarik' });
+    expect(screen.getByText('Haftalık plana ekle')).toBeTruthy();
+    await fireEvent.press(screen.getByTestId('add-to-plan'));
+    expect(screen.getByTestId('plan-day-modal')).toBeTruthy();
+    await fireEvent.press(screen.getByTestId('pick-day-0'));
+    expect(Object.values(useUserStore.getState().plan)).toEqual(['karniyarik']);
+    expect(screen.getByText('Planda: Bu akşam')).toBeTruthy();
+    expect(screen.getByText('Bu akşam için plana eklendi')).toBeTruthy();
+
+    await fireEvent.press(screen.getByTestId('add-to-plan'));
+    await fireEvent.press(screen.getByTestId('pick-day-1'));
+    expect(Object.values(useUserStore.getState().plan)).toEqual(['karniyarik']);
+    expect(screen.getByText('Planda: Yarın akşam')).toBeTruthy();
+
+    await fireEvent.press(screen.getByTestId('add-to-plan'));
+    await fireEvent.press(screen.getByTestId('unplan'));
+    expect(useUserStore.getState().plan).toEqual({});
+    expect(screen.getByText('Haftalık plana ekle')).toBeTruthy();
+  });
+
+  it('is only offered for dishes that make a dinner', async () => {
+    await renderRouter(APP, { initialUrl: '/recipe/sutlac' });
+    expect(screen.queryByTestId('add-to-plan')).toBeNull();
+  });
+});
+
 describe('shopping list', () => {
   it('adds only missing ingredients from a recipe and lets you check items off', async () => {
     useUserStore.setState({ pantry: ['kirmizi-mercimek'] });

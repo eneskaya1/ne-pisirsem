@@ -75,4 +75,8 @@ Short entries, newest at the bottom.
     the next day, two heavy dishes in a row, a meat type repeated in the week, and more than 4 meat days. A
     dish appears at most once per week. Penalties instead of hard rules mean a narrow diet filter still fills
     the week. Over 200 seeds of the real data, no rule is broken. Like menus, the planner only honours the diet
-    filter. Choosing a dish by hand ("add to plan" from a recipe) is not built yet.
+    filter.
+25. **Adding a dish to the plan by hand.** Dinner dishes (the same set auto-fill uses) get a "Haftalık plana ekle"
+    button that opens a day picker showing each evening's current dish. Picking a day replaces that evening's dish.
+    If the dish was already planned on another day it moves, so it still appears once a week. Desserts, soups and
+    sides have no button; a full meal around a dish is what "Sofra kur" is for.
